@@ -1,3 +1,5 @@
+>This content is **Microsoft confidential** and should not be shared with anyone outside the organization that has the NDA in place with Microsoft.
+
 In order to successfully complete the tutorials, you will need to setup your Mac or PC with the right
 tools.
 

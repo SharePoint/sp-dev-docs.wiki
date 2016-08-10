@@ -1,3 +1,5 @@
+>This content is **Microsoft confidential** and should not be shared with anyone outside the organization that has the NDA in place with Microsoft.
+
 <!-- TOC insertAnchor:true withLinks:true updateOnSave:false-->
 
 * [Overview](#overview)

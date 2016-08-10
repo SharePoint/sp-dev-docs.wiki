@@ -20,6 +20,7 @@
   * [Notes on Azure Deployment](https://github.com/OfficeDev/SharePointUXFramework/wiki/Notes-on-Azure-Deployment)
   * [How to get RequestDigest on your page](https://github.com/OfficeDev/SharePointUXFramework/wiki/Working-with-the-original-__RequestDigest)
 * [SharePoint webhooks](sharepoint-webhooks)
+  * [Basic Tutorial](Webhooks-Basic-Tutorial)
   * [Create a subscription](create-subscription.md)
   * [Get subscription](get-subscription.md)
   * [Update subscription](update-subscription.md)

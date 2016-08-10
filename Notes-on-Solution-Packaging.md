@@ -1,3 +1,5 @@
+>This content is **Microsoft confidential** and should not be shared with anyone outside the organization that has the NDA in place with Microsoft.
+
 ## Packaging
 
 The **package-solution** gulp task looks at **/config/package-solution.json** for various configuration details, including some generic filepaths, as well as defining the relationship between components (_WebParts_ & _Applications_) in a package.

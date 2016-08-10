@@ -1,3 +1,5 @@
+>This content is **Microsoft confidential** and should not be shared with anyone outside the organization that has the NDA in place with Microsoft.
+
 # Overview
 SharePoint [webhooks](http://en.wikipedia.org/wiki/Webhook) allow developers to build service integration which subscribe to receive notifications on specific events that occur in SharePoint. When one of those events are triggered, SharePoint will send a HTTP POST payload to the subscriber. 
 

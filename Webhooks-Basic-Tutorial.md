@@ -24,7 +24,7 @@ To access SharePoint online, it's important to grant the AAD app permissions to 
 
 > Read [here](https://azure.microsoft.com/en-us/documentation/articles/active-directory-integrating-applications/#adding-an-application) for more information on adding an AAD application and granting permissions to applications. 
 
-Enter the following endpoint as the Reply (Redirect) URL for the app. This is the endpoint to which AAD will send the authentication response, including the acess token if authentication was successful.
+Enter the following endpoint as the Reply (Redirect) URL for the app. This is the endpoint to which AAD will send the authentication response, including the access token if authentication was successful.
 ```html
 https://www.getpostman.com/oauth2/callback
 ```
@@ -48,7 +48,7 @@ We will use Visual Studio Web API project to build the webhook receiver.
 
 > NOTE: You can Un-check the *Host in the cloud* option as we will not deploy the project to the cloud.
 
-8. Visual Studio will create your project.
+* Visual Studio will create your project.
 
 ### Webhook receiver
 
@@ -108,8 +108,24 @@ Lets add a client state value with which we will verify the incoming requests:
 <add key="webhookclientstate" value="A0A354EC-97D4-4D83-9DDB-144077ADB449"/>
 ```
 
+#### Enable tracing
+This first step is optional:
+* Also in the *web.config* file, enable tracing by adding the following key inside the `<system.web>` element in the `<configuration>` section:
+
+```xml
+<trace enabled="true"/>
+```
+
+Adding a trace writer to the controller configuration (we'll use the one from `System.Diagnostics`) is required:
+* Switch to *Solution Explorer* in Visual Studio.
+* Open *WebApiConfig.cs*, which is in the *App_Start* folder.
+* Add the following line inside the `Register` method:
+```cs
+config.EnableSystemDiagnosticsTracing();
+```
+
 #### SharePoint webhook controller
-Now its time to build the webhook receiver which will hanlde the incoming requests from SharePoint and act/respond accordinly.
+Now its time to build the webhook receiver which will handle the incoming requests from SharePoint and act/respond accordingly.
 
 * Switch to *Solution Explorer* in Visual Studio.
 * Right click on the *Controllers* folder and select *Add->Controller*.
@@ -227,11 +243,11 @@ public HttpResponseMessage HandleRequest()
 ```
 * Save the file
 
-## Step 4: Debug the webhook receiver
+## Step 3: Debug the webhook receiver
 * Press *F5* to debug the webhook receiver
-* Once you have the browser open, copy the port number in which it is served from the address bar. For example: `http://localhost:port-numnber`
+* Once you have the browser open, copy the port number in which it is served from the address bar. For example: `http://localhost:port-number`
 
-## Step 5: Run ngrok proxy
+## Step 4: Run ngrok proxy
 * Open your favorite console
 * Navigate to the extracted ngrok folder
 * Type the following with the *port-number* from the previous step to start ngrok:
@@ -242,7 +258,7 @@ public HttpResponseMessage HandleRequest()
 * You should see ngrok running.
 * Copy the *Forwarding* HTTPS address. We will use this address as our service proxy for SharePoint to send requests. 
 
-## Step 3: Add webhook subscription using Postman
+## Step 5: Add webhook subscription using Postman
 
 ### Get new access token
 Postman makes it really simple to work with APIs. The first step is to configure Postman to authenticate with AAD so we can send API requests to SharePoint. We will use the AAD app we registered in Step 1.
@@ -251,7 +267,7 @@ Postman makes it really simple to work with APIs. The first step is to configure
 * You will be presented with a _Sidebar_ and _Request Editor_
 * Click _Authorization_ tab in the _Request Editor_
 * Select _OAuth 2.0_ in the Type dropdown
-* Click the *Gewt New Access Token* button
+* Click the *Get New Access Token* button
 * In the dialog window, enter the following: 
     * Auth URL: 
        * ```https://login.microsoftonline.com/common/oauth2/authorize?resource=https%3A%2F%2Fpaste-your-sharepoint-site-collection-url-without-https ```
@@ -269,12 +285,12 @@ Postman makes it really simple to work with APIs. The first step is to configure
 * Click the _Request Token_ to sign in, consent and get the token for the session.
 * Once the token is successfully retrieved, you should see _access\_token_ variable added to the _Authorization_ tab
 * Select the option to _Add token to header_.
-* Double click on the _acces\_token_ variable to add the token to the header for the request.
+* Double click on the _access\_token_ variable to add the token to the header for the request.
 
 ![postman get new access token](./images/postman-get-new-access-token.png)
 
 ### Get Documents list Id
-We will manage webhooks for the default document library which is provisioned by default in your default site collection under the name `Documents`. Lets get the Id of this list by issuing a GET request:
+We will manage webhooks for the default document library which is provisioned by default in your default site collection under the name `Documents`. Lets get the Id of this list by issuing a `GET` request:
 
 * Enter the following request URL
 
@@ -319,11 +335,11 @@ https://site-collection/_api/web/lists('list-id')/subscriptions
 
 ![postman add webhook body](./images/postman-add-webhook-body.png)
 
-> Make sure the expirationDateTime is at least 6 months from today. 
+> Make sure the expirationDateTime is at most 6 months from today. 
 
 * Make sure you are debugging the webhook receiver as we did in Step 4.
 * Click *Send* to execute the request.
-* If the request is successfull, you should see the response from SharePoint that provides the subscription details. Example response below:
+* If the request is successful, you should see the response from SharePoint that provides the subscription details. Example response below:
 
 ```json
 {
@@ -359,12 +375,12 @@ if (queryStringParams.AllKeys.Contains("validationtoken"))
 }
 ```
 
-## Step 4: Get subscription details
+## Step 6: Get subscription details
 Switch to Postman client. Lets now execute queries to get the subscription details.
 
 To get the details of all the subscriptions, enter and execute the following query in Postman:
 
-* Change the request to *GET* from *POST*
+* Change the request to `GET` from `POST`
 * Enter the following as the request:
 
 ```
@@ -395,7 +411,7 @@ You can execute the following query to get details of the specific subscription:
 https://site-collection/_api/web/lists('list-id')/subscriptions('subscription-id')
 ```
 
-## Step 5: Test webhook notification
+## Step 7: Test webhook notification
 Lets now add a file to the Documents library and test if we get a notification from SharePoint in our webhook receiver.
 
 * Switch to Visual Studio.

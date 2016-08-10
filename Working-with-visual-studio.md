@@ -1,3 +1,5 @@
+> This content is Microsoft confidential and should not be shared with anyone outside the organization that has the NDA in place with Microsoft.
+
 SharePoint Framework is client-side driven and uses a variety of open source tools to enable SharePoint development. It relies heavily on node and npm to provide you with a local/debug runtime environment and a robust package eco-system respectively. Tools like gulp, webpack etc., depend on the availability of node runtime environment. 
 
 ## Node.js Tools for Visual Studio 
