@@ -1,4 +1,4 @@
-* [SharePoint Framework](../wiki/home)
+* [SharePoint Framework](../wiki/Home)
 * Getting Started
   * [Setup your machine](../wiki/Setup-your-machine)
   * [Tutorial 1: HelloWorld WebPart](../wiki/HelloWorld-WebPart)
