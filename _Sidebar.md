@@ -18,7 +18,7 @@
   * [FAQ](../FAQ)
 * SharePoint APIs
   * SharePoint Webhooks
-     * [Overview](../sharepoint-webhooks)
+     * [Overview](../SharePoint-Webhooks)
      * [Basic Tutorial](../Webhooks-Basic-Tutorial)
      * [Create a subscription](../create-subscription)
      * [Get subscription](../get-subscription)
