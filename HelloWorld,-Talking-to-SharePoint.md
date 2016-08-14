@@ -1,31 +1,10 @@
 >This content is **Microsoft confidential** and should not be shared with anyone outside the organization that has the NDA in place with Microsoft.
 
-<!-- TOC depthFrom:1 depthTo:6 insertAnchor:true orderedList:false updateOnSave:false withLinks:true -->
-
-* [Overview](#overview)
-* [Step 1: Project Directory](#step-1-project-directory)
-* [Step 2: Getting Access to Page Context](#step-2-getting-access-to-page-context)
-* [Step 3: Define list model](#step-3-define-list-model)
-* [Step 4: Retreive lists from mock store](#step-4-retreive-lists-from-mock-store)
-   * [Build the MockHttpClient](#build-the-mockhttpclient)
-   * [Method to retrieve mock data](#method-to-retrieve-mock-data)
-* [Step 5: Retrieve lists from SharePoint site](#step-5-retrieve-lists-from-sharepoint-site)
-   * [Method to retrieve list from SharePoint](#method-to-retrieve-list-from-sharepoint)
-* [Step 6: Method to render lists information](#step-6-method-to-render-lists-information)
-   * [HostType Module](#hosttype-module)
-   * [renderList Method](#renderlist-method)
-* [Step 7: Retrieve list data](#step-7-retrieve-list-data)
-* [Next Steps](#next-steps)
-
-<!-- /TOC -->
-
-<a id="markdown-overview" name="overview"></a>
 ## Overview
 In this tutorial, we will continue with the web part project we created in the previous tutorial [HelloWorld Web Part](https://github.com/OfficeDev/SharePointUXFramework/wiki/HelloWorld-WebPart)
 
 Each step below will build on the previous so you will need to go through each step one by one to successfully complete this lab.
 
-<a id="markdown-step-1-project-directory" name="step-1-project-directory"></a>
 ## Step 1: Project Directory
 You should still have the `gulp serve` command running in your console.
 
@@ -36,7 +15,6 @@ cd helloworld-webpart
 gulp serve
 ```
 
-<a id="markdown-step-2-getting-access-to-page-context" name="step-2-getting-access-to-page-context"></a>
 ## Step 2: Getting Access to Page Context
 When the workbench is hosted locally, you do not have the SharePoint page context. This enables you to test your web part in many different ways. For example, you can concentrate on building the web part's UI and use mock data to simulate SharePoint interaction when you don't have the SharePoint context.
 
@@ -113,7 +91,6 @@ You should now see the site URL in the web part as page context is available to 
 
 ![SharePoint page context in SharePoint site](./images/sp-lists-spsiteurl-wp.png)
 
-<a id="markdown-step-3-define-list-model" name="step-3-define-list-model"></a>
 ## Step 3: Define list model
 Lets define our models before proceeding. As we will retrieve the lists, we need two models. 
 
@@ -134,11 +111,9 @@ export interface ISPList {
 
 The `ISPList` holds the SharePoint list info we are connecting to. 
 
-<a id="markdown-step-4-retreive-lists-from-mock-store" name="step-4-retreive-lists-from-mock-store"></a>
 ## Step 4: Retreive lists from mock store
 We should make sure the local workbench also works. So, we can build a mock that returns mock data.
 
-<a id="markdown-build-the-mockhttpclient" name="build-the-mockhttpclient"></a>
 ### Build the MockHttpClient
 If it doesn't exist already, create a new folder `tests` in `src\webparts\helloWorld`.
 
@@ -169,7 +144,6 @@ Things to note in the code above:
 * We export the `MokcHttpClient` class as a default module which will enable us to import in other files.
 * We build the initial `ISPList` mock array and return.
 
-<a id="markdown-method-to-retrieve-mock-data" name="method-to-retrieve-mock-data"></a>
 ### Method to retrieve mock data
 We can now use the `MockHttpClient` class we defined above in our `HelloWorldWebPart` class.
 
@@ -202,7 +176,6 @@ private _getMockListData(): Promise<ISPLists> {
 
 Save the file.
 
-<a id="markdown-step-5-retrieve-lists-from-sharepoint-site" name="step-5-retrieve-lists-from-sharepoint-site"></a>
 ## Step 5: Retrieve lists from SharePoint site
 Lets now write the code to retrieve lists from the current site. We will use SharePoint REST APIs to retrieve the lists from the site, which is:
 
@@ -210,7 +183,6 @@ Lets now write the code to retrieve lists from the current site. We will use Sha
 https://yourtenantprefix.sharepoint.com/sites/devkitchen/_api/web/lists
 ```
 
-<a id="markdown-method-to-retrieve-list-from-sharepoint" name="method-to-retrieve-list-from-sharepoint"></a>
 ### Method to retrieve list from SharePoint
 Lets now add the following private method to retrieve lists from SharePoint:
 
@@ -233,10 +205,8 @@ Switch to console running `gulp serve` and check to see if you have any errors. 
 
 Switch back to `HelloWorldWebPart` class in Visual Studio Code.
 
-<a id="markdown-step-6-method-to-render-lists-information" name="step-6-method-to-render-lists-information"></a>
 ## Step 6: Method to render lists information
 
-<a id="markdown-hosttype-module" name="hosttype-module"></a>
 ### HostType Module
 SharePoint Workbench gives you the flexibility to test web parts in your local environment and from a SharePoint site. SharePoint Framework aids this capability by helping you understand
 which environment your web part is running from using the `HostType` module. 
@@ -287,7 +257,6 @@ Things to note in the `_renderListAsync` method:
 
 Save the file.
 
-<a id="markdown-renderlist-method" name="renderlist-method"></a>
 ### renderList Method
 Now its time to render the list data with the value fetched from the REST API.
 
@@ -312,7 +281,6 @@ private _renderList(items: ISPList[]): void {
 
 Save the file.
 
-<a id="markdown-step-7-retrieve-list-data" name="step-7-retrieve-list-data"></a>
 ## Step 7: Retrieve list data
 Navigate to the `render` method and copy the following at the end of the `render` method:
 
@@ -361,7 +329,6 @@ You should see lists returned from the current site:
 
 ![Render lists data from SharePoint](./images/sp-lists-render-spsite.png)
 
-<a id="markdown-next-steps" name="next-steps"></a>
 ## Next Steps
 
 Switch to the console and stop `gulp serve`. Just press `Ctrl+C` to terminate the gulp task.
