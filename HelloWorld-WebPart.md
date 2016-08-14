@@ -38,7 +38,7 @@ yo @microsoft/sharepoint
     
 You will be prompted with a series of questions:
 * Accept the default `helloworld-webpart` as your solution name and press `Enter`.
-* Select "Use the current folder" to place the files.
+* Select `Use the current folder` to place the files.
 
 The next set of prompts will ask specific information about your web part:
 * Accept the default `HelloWorld` as your web part name and press `Enter`.
@@ -55,7 +55,7 @@ Once the scaffold is complete, you should see the following message indicating a
 
 ### Using your favorite Code Editor/IDE  
 Since the SharePoint client-side solution is HTML/TypeScript based, you can use any code editor or IDE that supports client-side development to build your web part, such as:
-* [Visual Studio Code]https://code.visualstudio.com/)
+* [Visual Studio Code](https://code.visualstudio.com/)
 * [Sublime](https://www.sublimetext.com/)
 * [Atom](https://atom.io)
 * [Webstorm](https://www.jetbrains.com/webstorm)
