@@ -15,14 +15,16 @@ You can use a Mac or PC to complete the tutorials.
 
 If you are running on a PC, you need to install a couple more things - Visual Studio and Python.
 
-* If you are using Visual Studio: 
-  * [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409)
-  * Latest Visual Studio 2015 Update
-    - [Visual Studio Update 3](https://www.visualstudio.com/en-us/news/releasenotes/vs2015-update3-vs)
-  * [NodeJS Tools for Visual Studio](https://aka.ms/getntvs) 
+  * If you are using Visual Studio: 
+    * [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409)
+    * Latest Visual Studio 2015 Update
+      - [Visual Studio Update 3](https://www.visualstudio.com/en-us/news/releasenotes/vs2015-update3-vs)
+    * [NodeJS Tools for Visual Studio](https://aka.ms/getntvs) 
 
-* [Python 2.7.x](https://www.python.org/downloads/)
+  * [Python 2.7.x](https://www.python.org/downloads/)
 
+
+Here are some tools that might come in handy as well.
 * Optional Tools:
   * [Fiddler](http://www.telerik.com/fiddler)
   * [Postman plugin for Chrome](https://www.getpostman.com/docs/introduction)
