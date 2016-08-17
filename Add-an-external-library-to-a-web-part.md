@@ -212,7 +212,17 @@ Add or create tpyings for this class. In this case, we will create `Contoso.d.ts
 
 **contoso.d.ts**
 ```typescript
-ADD TYPINGS
+declare module "contoso" {
+  interface IEventList {
+    alert(): void;
+  }
+  interface IContoso {
+    getEvents(): string[];
+    EventList: IEventList;
+  }
+  var contoso: IContoso;
+  export = contoso;
+}
 ```
 
 Update the `config.json` file. Add two entries to `externals`:
@@ -225,6 +235,7 @@ Update the `config.json` file. Add two entries to `externals`:
         },
         "contoso-ui": {
             "path": "/src/ContosoUI.js",
+            "globalName": "Contoso",
             "globalDependencies": ["contoso"]
         }
 }
@@ -233,7 +244,7 @@ Update the `config.json` file. Add two entries to `externals`:
 Add imports for Contoso and ContosoUI
    
 ```typescript
-import contoso from 'contoso';
+import contoso = require('contoso');
 require('contoso-ui');
 ```
 
