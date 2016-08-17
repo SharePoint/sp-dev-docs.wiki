@@ -118,8 +118,8 @@ public render() {
   let previewProps: IDocumentCardPreviewProps = {
     previewImages: [
       {
-        previewImageSrc: require('./../../../src/webparts/documentCardExample/document-preview.png'),
-        iconSrc: require('./../../../src/webparts/documentCardExample/icon-ppt.png'),
+        previewImageSrc: require('document-preview.png'),
+        iconSrc: require('icon-ppt.png'),
         imageFit: ImageFit.cover,
         width: 318,
         height: 196,
@@ -136,7 +136,7 @@ public render() {
           activity='Created Feb 23, 2016'
           people={
             [
-              { name: 'Kat Larrson', profileImageSrc: require('./../../../src/webparts/documentCardExample/avatar-kat.png') }
+              { name: 'Kat Larrson', profileImageSrc: require('avatar-kat.png') }
             ]
           }
         />
