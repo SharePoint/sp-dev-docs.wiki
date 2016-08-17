@@ -61,7 +61,7 @@ Since the SharePoint client-side solution is HTML/TypeScript based, you can use 
 * [Webstorm](https://www.jetbrains.com/webstorm)
 
 #### Using Visual Studio 2015
-The client-side solution also comes with the NodeJS project file for your web part project that you can just open directly in Visual Studio. For this preview, support for SharePoint clinte-side projects in Visual Studio is available through NodeJS Tools for Visual Studio.
+The client-side solution also comes with the NodeJS project file for your web part project that you can just open directly in Visual Studio. For this preview, support for SharePoint client-side projects in Visual Studio is available through NodeJS Tools for Visual Studio. See [separate tutorial](./Working-with-visual-studio) with Visual Studio 2015 support.
    
 ## Step 4: Preview web part
 Open the project folder in Visual Studio Code. 
