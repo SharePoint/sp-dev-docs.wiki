@@ -14,7 +14,7 @@ Client-side web parts will:
 
 ## Step 1: Setup your dev environment
 
-Follow the instructions [here](https://github.com/OfficeDev/SharePointUXFramework/wiki/Setup-your-machine) if you haven't setup your machine for building web parts.
+Follow the instructions [here](./Setup-your-machine) if you haven't setup your machine for building web parts.
 
 ## Step 2: Project Directory
 Create a new project directory in your favorite location:
@@ -61,7 +61,7 @@ Since the SharePoint client-side solution is HTML/TypeScript based, you can use 
 * [Webstorm](https://www.jetbrains.com/webstorm)
 
 #### Using Visual Studio 2015
-The client-side solution also comes with the NodeJS project file for your web part project that you can just open directly in Visual Studio. For this preview, support for SharePoint clinte-side projects in Visual Studio is available through NodeJS Tools for Visual Studio.
+The client-side solution also comes with the NodeJS project file for your web part project that you can just open directly in Visual Studio. For this preview, support for SharePoint client-side projects in Visual Studio is available through NodeJS Tools for Visual Studio. See [separate tutorial](./Working-with-visual-studio) with Visual Studio 2015 support.
    
 ## Step 4: Preview web part
 Open the project folder in Visual Studio Code. 
@@ -202,7 +202,7 @@ Once the properties are defined, you can then access them in your web part using
 <p class="ms-font-l ms-fontColor-white">${this.properties.description}</p>
 ```
 
-Visit the [Integrating Property Pane with a Web Part](https://github.com/OfficeDev/SharePointUXFramework/wiki/Integrating-Property-Pane) topic to get to know more about how to work with property pane and property pane field types.
+Visit the [Integrating Property Pane with a Web Part](./Integrating-Property-Pane) topic to get to know more about how to work with property pane and property pane field types.
 
 Replace the `propertyPaneSettings` method with the code below which shows how to add property types other than TextField. 
 

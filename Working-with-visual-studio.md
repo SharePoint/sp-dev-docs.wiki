@@ -40,7 +40,7 @@ yo @microsoft/sharepoint
 There are two ways to open your client-side project in Visual Studio. Ideally, we would only have one. To make sure you get the best experience with Visual Studio, use whichever steps works best for you.
 
 ### Import Project into Visual Studio
-If opening the `.njsproj` doesn't work for you, you can try importing the client-side solution project into Visual Studio.
+If opening the `.njsproj` doesn't work for you, you can try importing the client-side solution project into Visual Studio. We are working on getting project file properly created directly from scaffolding.
 
 Open Visual Studio and Create a New Project
 
@@ -48,11 +48,11 @@ In the *New Project* dialog, select the *Templates->Other languages->TypeScript-
 
 Name the project the same name as your SharePoint client-side project, that is, *hello-vs-webpart*, and choose the location of the client-side project as the location, and click *OK*.
 
-<img src="https://github.com/OfficeDev/SharePointUXFramework/blob/master/assets/images/hello-vs-webpart-new-project-ts-nodejs.PNG" width="600" height="400" alt="New TypeScript Node.js Project">
+![New TypeScript Node.js Project](./images/hello-vs-webpart-new-project-ts-nodejs.PNG) 
 
 In the project wizard, choose the client-side project folder as the folder containing your Node.js code, and click *Next* to continue.
 
-<img src="https://github.com/OfficeDev/SharePointUXFramework/blob/master/assets/images/hellow-vs-webpart-step1-wizard.PNG" width="500" height="400" alt="Node.js Project Wizard">
+![Node.js Project Wizard"](./images/hellow-vs-webpart-step1-wizard.PNG) 
 
 In the next step, Click *Next* to continue.
 
@@ -60,16 +60,16 @@ In the next step, Visual Studio should show the same client-side project folder 
 
 Click *Finish* to import the client-side project into Visual Studio.
 
-<img src="https://github.com/OfficeDev/SharePointUXFramework/blob/master/assets/images/hello-vs-webpart-finish-wizard.PNG" width="500" height="400" alt="Node.js Project Wizard">
+![Node.js Project Wizard"](./images/hello-vs-webpart-finish-wizard.PNG) 
 
 ## Explore the Project
 Now that Visual Studio has imported your client-side project, take a moment to explore the project in Visual Studio.
 
-<img src="https://github.com/OfficeDev/SharePointUXFramework/blob/master/assets/images/hello-vs-webpart-soln-explorer.PNG" height="400" alt="Node.js Project Solution Explorer">
+![Node.js Project Wizard"](./images/hello-vs-webpart-soln-explorer.PNG) 
 
 Notice how you got a npm package explorer as well (found by extending npm node in the project):
 
-<img src="https://github.com/OfficeDev/SharePointUXFramework/blob/master/assets/images/hello-vs-webpart-npm-explorer.PNG" height="300" alt="Node.js NPM Package Explorer">
+![Node.js NPM Package Explorer"](./images/hello-vs-webpart-npm-explorer.PNG) 
 
 ### Modify gulpfile.js
 Open *gulpfile.js* in the root of the project and change the initial declaration of the variables from *let* to *var*.
@@ -86,7 +86,7 @@ For launching the project from within Visual Studio (F5), go to the project prop
 - **Script (startup file)**: node_modules\gulp\bin\gulp.js
 - **Script arguments**: serve
 
-<img src="https://github.com/OfficeDev/SharePointUXFramework/blob/master/assets/images/hello-vs-webpart-update-properties.PNG" width="700" height="400" alt="Update project settings">
+![Update project settings"](./images/hello-vs-webpart-update-properties.PNG) 
 
 ### Build and Debug Project
 Your client-side project is now setup to work with Visual Studio.
@@ -117,7 +117,7 @@ You will use Visual Studio's Task Runner to explore and execute the available co
 - Press *Ctrl+Alt+BkSpace*, or,
 - Navigate to the following menu item: *View->Other Windows->Task Runner Explorer*
 
-<img src="https://github.com/OfficeDev/SharePointUXFramework/blob/master/assets/images/hello-vs-webpart-task-runner.PNG"   width="400" height="300" alt="Update project settings">
+![Update project settings"](./images/hello-vs-webpart-task-runner.PNG) 
 
 Task Runner Explorer makes is easier to view available gulp commands and run them when needed. Just right click on a gulp command to reveal the context menu to run a specific command. 
 

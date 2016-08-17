@@ -1,7 +1,7 @@
 >The SharePoint Framework is currently in Preview, and is subject to change based on customer feedback. While we’re in preview, SharePoint Framework web parts are not supported for use in production environments.
 
 ## Overview
-To get started designing web parts you will need to understand some foundational basics of Office UI Fabric which can be leveraged to determine a starting point for iconography, font ramp, color usage, animation and the responsive grid. Building from this foundation is a good starting point even if your goal is to depart visually in order to match your own company’s brand or look and feel.  
+To get started designing web parts you will need to understand some foundation basics of Office UI Fabric which can be leveraged to determine a starting point for iconography, font ramp, color usage, animation and the responsive grid. Building from this foundation is a good starting point even if your goal is to depart visually in order to match your own company’s brand or look and feel.  
 
 ## Office UI Fabric React Components
 Along with Office UI Fabric, Office UI Fabric React Components can be used to build your web parts. Fabric React is a responsive, mobile-first collection of robust components designed to make it quick and simple for you to create web experiences using the Office Design Language. 
@@ -16,7 +16,7 @@ Example- To-Do List web part:
 Pages in the new SharePoint authoring experience utilize the Office UI Fabric responsive grid to help ensure that each page will look great. 
 
 ### Max width:
-It is recommended that all web parts should be designed with a 100% max width to ensure that they will reflow and function properly on any page. The page width and column widths is defined by the page template but can be modified by the author to get their desired layout. If a max pixel value is set in the web part there could be unexpected results in both functionality and layout when the page is seen at different widths.
+It is recommended that all web parts should be designed with a 100% max width to ensure that they will re-flow and function properly on any page. The page width and column widths is defined by the page template but can be modified by the author to get their desired layout. If a max pixel value is set in the web part there could be unexpected results in both functionality and layout when the page is seen at different widths.
 
 ![Max width web part responsive behavior](./images/design-wp-responsive-max-width.png)
 

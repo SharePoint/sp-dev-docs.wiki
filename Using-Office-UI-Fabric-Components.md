@@ -170,9 +170,9 @@ Save the file.
 
 ## Step 5: Copy the image assets
 Copy the following images from GitHub to `src\webparts\documentCardExample` folder.
-* [avatar-kat.png](https://github.com/OfficeDev/SharePointUXFramework/blob/master/assets/avatar-kat.png)
-* [icon-ppt.png](https://github.com/OfficeDev/SharePointUXFramework/blob/master/assets/icon-ppt.png)
-* [document-preview.png](https://github.com/OfficeDev/SharePointUXFramework/blob/master/assets/document-preview.png)
+* [avatar-kat.png](https://github.com/SharePoint/sp-dev-docs/tree/master/assets/avatar-kat.png)
+* [icon-ppt.png](https://github.com/SharePoint/sp-dev-docs/tree/master/assets/icon-ppt.png)
+* [document-preview.png](https://github.com/SharePoint/sp-dev-docs/tree/master/assets/document-preview.png)
 
 ## Step 6: Preview the web part in workbench
 Switch to the console and type the following to preview your web part in workbench:
