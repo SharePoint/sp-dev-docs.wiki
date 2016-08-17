@@ -8,7 +8,7 @@ Depending on your scenario, you would want to:
 * [Load a non-AMD script?](#loading-a-non-amd-module)
 * [Load a library with a dependency on another library?] (#loading-a-library-that-has-a-dependency-on-another-library)
 * [Load SharePoint JSOM?] (#loading-sharepoint-jsom)
-* [Load a localized resource] (#load-localized-resources)
+* [Load a localized resource?] (#load-localized-resources)
 
 ## Bundling a script
 By default, the web part bundler will automatically include any library that is a dependency of the
