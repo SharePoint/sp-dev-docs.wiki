@@ -1,4 +1,4 @@
->This content is **Microsoft confidential** and should not be shared with anyone outside the organization that has the NDA in place with Microsoft.
+>The SharePoint Framework is currently in Preview, and is subject to change based on customer feedback. While we’re in preview, SharePoint Framework web parts are not supported for use in production environments.
 
 ## Packaging
 
