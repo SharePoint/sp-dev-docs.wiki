@@ -7,8 +7,6 @@ To get started designing web parts you will need to understand some foundational
 Along with Office UI Fabric, Office UI Fabric React Components can be used to build your web parts. Fabric React is a responsive, mobile-first collection of robust components designed to make it quick and simple for you to create web experiences using the Office Design Language. 
 In the To-Do List example below many Fabric components are leveraged in construct the To-Do List property pane that lets the page author configure a web part.
 * [Office UI Fabric styles](http://dev.office.com/fabric/styles)
-* [Office UI Fabric React Components](http://odsp-ext.azurewebsites.net/fabric-react)
- * *This project has not yet been announced! Please do not share this link.*
 
 Example- To-Do List web part:
 
