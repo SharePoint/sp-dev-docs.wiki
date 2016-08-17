@@ -1,0 +1,1 @@
+[SharePoint Framework Preview License Agreement](https://github.com/SharePoint/sp-dev-docs/blob/master/Microsoft%20Sharepoint%20Framework%20Preview%20EULA.DOCX?raw=true) || [SharePoint StackExchange](http://sharepoint.stackexchange.com/) || [Uservoice](https://sharepoint.uservoice.com/forums/329220-sharepoint-dev-platform)
