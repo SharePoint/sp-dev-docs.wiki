@@ -284,7 +284,7 @@ Open `IHelloWorldWebPartProps.ts` and replace the existing code with the below:
 export interface IHelloWorldWebPartProps {
     description: string;
     test: string;
-    test1: string;
+    test1: boolean;
     test2: string;
     test3: boolean;
 }
