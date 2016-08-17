@@ -13,6 +13,8 @@ You can use a Mac or PC to complete the tutorials.
 
 * [Visual Studio Code](https://code.visualstudio.com/)
 
+If you are running on a PC, you need to install a couple more things - Visual Studio and Python.
+
 * If you are using Visual Studio: 
   * [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409)
   * Latest Visual Studio 2015 Update
