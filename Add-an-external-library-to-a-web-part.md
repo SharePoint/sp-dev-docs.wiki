@@ -302,7 +302,7 @@ require('sharepoint');
 ```
 
 ## Load localized resources
-Loading localized resources is simple. There is a map in `config.json` called `localizedResources` with which you can describe how to load localized resources.
+Loading localized resources is simple. There is a map in `config.json` called `localizedResources` with which you can describe how to load localized resources. Paths in this map are relative to the `lib` folder and must not contain a leading slash (`/`).
 
 In this example, we have a folder `src/strings/`. In this folder are several JavaScript files with names such as `en-us.js`, `fr-fr.js`, `de-de.js`. Because each of these files must be loadable by the module loader, they must contain a CommonJS wrapper. For example, in `en-us.js`:
 
