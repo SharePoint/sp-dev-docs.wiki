@@ -256,8 +256,35 @@ Add entries to the `config.json`:
 
 ```json
 {
-  "sp-init"
+  "sp-init": {
+    "path": "https://CONTOSO.sharepoint.com/_layouts/15/init.js",
+    "globalName": "$_global_init"
+  },
+  "microsoft-ajax": {
+    "path": "https://CONTOSO.sharepoint.com/_layouts/15/MicrosoftAjax.js",
+    "globalName": "Sys",
+    "globalDependencies": [ "sp-init" ]
+  },
+  "sp-runtime": {
+    "path": "https://CONTOSO.sharepoint.com/_layouts/15/SP.Runtime.js",
+    "globalName": "SP",
+    "globalDependencies": [ "microsoft-ajax" ]
+  },
+  "sharepoint": {
+    "path": "https://CONTOSO.sharepoint.com/_layouts/15/SP.js",
+    "globalName": "SP",
+    "globalDependencies": [ "sp-runtime" ]
+  }
 }
+```
+
+In your WebPart, add the require statements:
+
+```typescript
+require('sp-init');
+require('microsoft-ajax');
+require('sp-runtime');
+require('sharepoint');
 ```
 
 ## Load localized resources
