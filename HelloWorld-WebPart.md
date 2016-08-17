@@ -202,7 +202,7 @@ Once the properties are defined, you can then access them in your web part using
 <p class="ms-font-l ms-fontColor-white">${this.properties.description}</p>
 ```
 
-Visit the [Integrating Property Pane with a Web Part](https://github.com/OfficeDev/SharePointUXFramework/wiki/Integrating-Property-Pane) topic to get to know more about how to work with property pane and property pane field types.
+Visit the [Integrating Property Pane with a Web Part](./Integrating-Property-Pane) topic to get to know more about how to work with property pane and property pane field types.
 
 Replace the `propertyPaneSettings` method with the code below which shows how to add property types other than TextField. 
 
