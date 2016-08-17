@@ -40,7 +40,7 @@ yo @microsoft/sharepoint
 There are two ways to open your client-side project in Visual Studio. Ideally, we would only have one. To make sure you get the best experience with Visual Studio, use whichever steps works best for you.
 
 ### Import Project into Visual Studio
-If opening the `.njsproj` doesn't work for you, you can try importing the client-side solution project into Visual Studio.
+If opening the `.njsproj` doesn't work for you, you can try importing the client-side solution project into Visual Studio. We are working on getting project file properly created directly from scaffolding.
 
 Open Visual Studio and Create a New Project
 
