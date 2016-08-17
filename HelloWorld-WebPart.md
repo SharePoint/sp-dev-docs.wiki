@@ -14,7 +14,7 @@ Client-side web parts will:
 
 ## Step 1: Setup your dev environment
 
-Follow the instructions [here](https://github.com/OfficeDev/SharePointUXFramework/wiki/Setup-your-machine) if you haven't setup your machine for building web parts.
+Follow the instructions [here](./Setup-your-machine) if you haven't setup your machine for building web parts.
 
 ## Step 2: Project Directory
 Create a new project directory in your favorite location:
