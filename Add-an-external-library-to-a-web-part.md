@@ -302,15 +302,28 @@ require('sharepoint');
 ```
 
 ## Load localized resources
-Loading localized resources is simple. There is a map in `config.json` called `localizedScripts` with which you can describe how to load localized resources.
+Loading localized resources is simple. There is a map in `config.json` called `localizedResources` with which you can describe how to load localized resources.
 
-In this example, we have a folder `src/strings/`. In this folder are several TypeScript files with names such as `en-us.ts`, `fr-fr.ts`, `de-de.ts`. Each file exports an object such as:
+In this example, we have a folder `src/strings/`. In this folder are several JavaScript files with names such as `en-us.js`, `fr-fr.js`, `de-de.js`. Because each of these files must be loadable by the module loader, they must contain a CommonJS wrapper. For example, in `en-us.js`:
 
-Edit the `config.json` file. Add an entry to `localizedScripts`:
+```JavaScript
+define([], function () {
+  var strings = {
+    webpartTitle: "My web part title",
+    initialPrompt: "Initial prompt",
+    exitPrompt: "Exit"
+  };
+
+  strings.default = strings;
+  return strings;
+});
+```
+
+Edit the `config.json` file. Add an entry to `localizedResources`. The `{locale}` is a placeholder token for the locale name:
 
 ```json
 {
-  "strings": "/lib/${culture}.js"
+  "strings": "strings/{locale}.js"
 }
 ```
     
