@@ -2,12 +2,13 @@
 In your web part, you will likely want to include one or more JavaScript libraries.
 
 Depending on your scenario, you would want to:
-* [Load a small library in a single web part](#bundling-a-script)
-* [Share a library among multiple web part](#sharing-a-library-among-multiple-webparts)
-* [Load a library from a CDN](#loading-a-script-from-a-cdn)
-* [Load a non-AMD script](#loading-a-non-amd-module)
-* [Load a library with a dependency on another library] (#loading-a-library-that-has-a-dependency-on-another-library)
-* [Load SharePoint JSOM?] (#loading-the-jsom)
+* [Load a small library in a single web part?](#bundling-a-script)
+* [Share a library among multiple web part?](#sharing-a-library-among-multiple-webparts)
+* [Load a library from a CDN?](#loading-a-script-from-a-cdn)
+* [Load a non-AMD script?](#loading-a-non-amd-module)
+* [Load a library with a dependency on another library?] (#loading-a-library-that-has-a-dependency-on-another-library)
+* [Load SharePoint JSOM?] (#loading-sharepoint-jsom)
+* [Load a localized resource] (#load-localized-resources)
 
 ## Bundling a script
 By default, the web part bundler will automatically include any library that is a dependency of the
