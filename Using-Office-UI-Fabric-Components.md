@@ -180,7 +180,7 @@ Add the following code at the top of the file to require the webpack public path
 require('set-webpack-public-path!');
 ```
 
->NOTE: Including and referencing assets like images will be improved post DK3 builds. This is the current state which requires the public path plugin.
+>NOTE: Including and referencing assets like images will be improved post Developer Preview builds. This is the current state which requires the public path plugin.
 
 Save the file.
 
