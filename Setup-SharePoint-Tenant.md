@@ -1,6 +1,10 @@
 >The SharePoint Framework is currently in Preview, and is subject to change based on customer feedback. While we’re in preview, SharePoint Framework web parts are not supported for use in production environments.
 
-In order to build and deploy web parts in SharePoint during initial preview, you will need an Office 365 Developer Tenant.  Note that for now, the tenant needs to be a developer tenant, not just the site collection.
+In order to build and deploy web parts in SharePoint during initial preview, you will need an Office 365 Developer Tenant.  Note that for now, the tenant needs to be a **developer tenant**, not just the site collection. 
+
+If you are getting following error, it means that you are not using dev tenant, rather first release or normal tenant.
+
+> The requested operation is part of an experimental feature that is not supported in the current environment. The requested operation is part of an experimental feature that is not supported in the current environment. 
 
 ## Sign up for Office 365 Developer Tenant
 You can skip to the [next section](#create-app-catalog-site) if you already have an Office 365 developer tenant.
