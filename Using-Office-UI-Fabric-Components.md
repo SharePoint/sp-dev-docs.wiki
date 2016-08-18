@@ -110,7 +110,7 @@ npm i office-ui-fabric-react --save
 ## Step 4: Add the DocumentCard component
 Now that we have the fabric react components installed, lets go and add the component in our web part. 
 
-Open `DocumentCardExample.tsx` from `src\webparts\documentCardExample` folder. 
+Open `DocumentCardExample.tsx` from `src\webparts\components\documentCardExample` folder. 
 
 Add the following `import` statement to to the top of the file to import fabric react components that we want to use.
 
