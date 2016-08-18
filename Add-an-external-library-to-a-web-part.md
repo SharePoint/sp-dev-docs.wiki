@@ -307,15 +307,12 @@ Loading localized resources is simple. There is a map in `config.json` called `l
 In this example, we have a folder `src/strings/`. In this folder are several JavaScript files with names such as `en-us.js`, `fr-fr.js`, `de-de.js`. Because each of these files must be loadable by the module loader, they must contain a CommonJS wrapper. For example, in `en-us.js`:
 
 ```JavaScript
-define([], function () {
-  var strings = {
-    webpartTitle: "My web part title",
-    initialPrompt: "Initial prompt",
-    exitPrompt: "Exit"
-  };
-
-  strings.default = strings;
-  return strings;
+define([], function() {
+  return {
+    "PropertyPaneDescription": "Description",
+    "BasicGroupName": "Group Name",
+    "DescriptionFieldLabel": "Description Field"
+  }
 });
 ```
 
@@ -330,21 +327,22 @@ Edit the `config.json` file. Add an entry to `localizedResources`. The `{locale}
 Add typings for your strings. In this case, we have a file `MyStrings.d.ts`:
 
 ```typescript
-    declare module "strings" {
-        interface IStrings {
-            webpartTitle: string;
-            initialPrompt: string;
-            exitPrompt: string;
-        }
-        var strings: IStrings;
-        export default strings;
-    }
+declare interface IStrings {
+  webpartTitle: string;
+  initialPrompt: string;
+  exitPrompt: string;
+}
+
+declare module 'mystrings' {
+  const strings: IStrings;
+  export = strings;
+}
 ```
     
 Add imports for the strings in your project:
 
 ```typescript
-import strings from 'strings';
+import * as strings from 'strings';
 ```
     
 Use the strings in your project:
