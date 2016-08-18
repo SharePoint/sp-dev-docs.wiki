@@ -61,7 +61,7 @@ public render(mode: DisplayMode, data?: IWebPartData): void {
   ReactDom.render(element, this.domElement);
 }
 ```
-Open `DocumentCardExample.tsx` from `src\webparts\documentCardExample` folder. 
+Open `DocumentCardExample.tsx` from `src\webparts\documentCardExample\components` folder. 
 
 This is the main react component that was added by yeoman to your project that renders in the web part DOM.
 
