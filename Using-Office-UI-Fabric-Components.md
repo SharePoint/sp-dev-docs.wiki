@@ -107,7 +107,7 @@ Switch to the console window and type the following to install the Office UI Fab
 npm i office-ui-fabric-react --save
 ```
 
-> If you are getting an exception in Windows while installing Fabric Components as follows: "Error: EPERM: operation not permitted,...", please re-open your console app using administrative permissions. This is due permission denied while performing file rename as part of the npm package installation.
+> If you are using Windows, you might get following exception during this installation: "Error: EPERM: operation not permitted,...". To solve the issue, please re-open your console application using administrative permissions, by right clicking the short-cut and selecting "Run as administrator". This is due permission denied while performing file rename as part of the npm package installation.
 
 ## Step 4: Add the DocumentCard component
 Now that we have the fabric react components installed, lets go and add the component in our web part. 
