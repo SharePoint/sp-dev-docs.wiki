@@ -34,10 +34,6 @@ yo @microsoft/sharepoint
 You will be prompted with a series of questions:
 * Accept the default `documentcardexample-webpart` as your solution name and press `Enter`.
 * Select "Use the current folder" to place the files.
-* Type your Dev Kitchen alias provided to you and press `Enter`
-  * We will refer `youralias` as your alias throughout this tutorial. Replace `youralias` with the alias provided to you.
-  * This should be entered in all lowercase letters.
-
 The next set of prompts will ask specific information about your web part:
 * Type `DocumentCardExample` as your web part name and press `Enter`.
 * Accept the default `DocumentCardExample description` as your web part description and press `Enter`.
