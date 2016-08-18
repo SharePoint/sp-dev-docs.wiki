@@ -39,7 +39,7 @@ The next set of prompts will ask specific information about your web part:
 * Accept the default `DocumentCardExample description` as your web part description and press `Enter`.
 * Select `React` as the framework you would like to use and press `Enter`.
 
-At this point, yeoman will install the required dependencies and scaffold the solution files. This might take a few minutes. Yeoman will scaffold the project to include your `HelloWorld` web part as well.
+At this point, yeoman will install the required dependencies and scaffold the solution files. This might take a few minutes. Yeoman will scaffold the project to include your `DocumentCardExample` web part as well.
 
 Once the scaffold is complete, in the console, type the following to open the web part project in Visual Studio Code:
 
