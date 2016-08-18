@@ -120,8 +120,7 @@ import {
   DocumentCardPreview,
   DocumentCardTitle,
   DocumentCardActivity,
-  IDocumentCardPreviewProps,
-  ImageFit
+  IDocumentCardPreviewProps
 } from 'office-ui-fabric-react/lib/DocumentCard';
 ```
 
@@ -136,7 +135,6 @@ public render() {
       {
         previewImageSrc: require('document-preview.png'),
         iconSrc: require('icon-ppt.png'),
-        imageFit: ImageFit.cover,
         width: 318,
         height: 196,
         accentColor: '#ce4b1f'
