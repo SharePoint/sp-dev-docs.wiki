@@ -61,7 +61,7 @@ Since the SharePoint client-side solution is HTML/TypeScript based, you can use 
 * [Webstorm](https://www.jetbrains.com/webstorm)
 
 #### Using Visual Studio 2015
-The client-side solution also comes with the NodeJS project file for your web part project that you can just open directly in Visual Studio. For this preview, support for SharePoint client-side projects in Visual Studio is available through NodeJS Tools for Visual Studio. See [separate tutorial](./Working-with-visual-studio) with Visual Studio 2015 support.
+For this preview, support for SharePoint client-side projects in Visual Studio is available through NodeJS Tools for Visual Studio. See [separate tutorial](./Working-with-visual-studio) with Visual Studio 2015 support.
    
 ## Step 4: Preview web part
 Open the project folder in Visual Studio Code. 
@@ -91,6 +91,9 @@ Switch to your console, make sure you are still in the `helloworld-webpart` dire
 ```
 gulp serve
 ```
+
+>If you see an error `cannot find module es6-promise`, please execute the command in the project folder to install the es-promise npm module: `npm i es6-promise` and then do `gulp serve` again.
+
 
 > Visual Studio Code provides built-in support for gulp and other task runners. You can press `Ctrl+Shift+B` if you are in Windows or `Cmd+Shift+B` if you are in Mac within Visual Studio Code to debug and preview your web part. 
 
