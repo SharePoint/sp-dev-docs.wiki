@@ -20,3 +20,4 @@
   * [How to get RequestDigest on your page](../wiki/Working-with-the-original-__RequestDigest)
   * [Notes on client-side solution package](../wiki/Notes-on-Solution-Packaging)
   * [Notes on Angular](../wiki/Working-with-Angular)
+  * [Known issues](../wiki/Known-issues)
