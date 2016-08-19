@@ -4,6 +4,8 @@ In order to build and deploy web parts in SharePoint during initial preview, you
 
 > If you are getting following exception when moving to workbench.aspx page, it means that you are not using dev tenant, rather first release or normal tenant: "The requested operation is part of an experimental feature that is not supported in the current environment. The requested operation is part of an experimental feature that is not supported in the current environment." 
 
+> Notice that some old dev tenants have been reported to have challenges with the review, so we recommend to provision new dev tenant for testing. 
+
 ## Sign up for Office 365 Developer Tenant
 You can skip to the [next section](#create-app-catalog-site) if you already have an Office 365 developer tenant.
 
