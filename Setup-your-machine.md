@@ -38,8 +38,7 @@ You need to install compiler tools using the following command:
 sudo yum install make automake gcc gcc-c++ kernel-devel
 ```
 
-
-
+### Optional tools
 Here are some tools that might come in handy as well.
 * Optional Tools:
   * [Fiddler](http://www.telerik.com/fiddler)
