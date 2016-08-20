@@ -2,8 +2,8 @@
 
 In order to successfully complete the tutorials, you will need to setup your Mac or PC with the right tools.
 
-## Mac or PC
-You can use a Mac or PC to complete the tutorials.
+## Mac or PC or Linux
+You can use a Mac or PC or Linux to complete the tutorials.
 
 ## Install Dev Tools
 
@@ -13,7 +13,8 @@ You can use a Mac or PC to complete the tutorials.
 
 * [Visual Studio Code](https://code.visualstudio.com/)
 
-If you are running on a PC, you need to install a couple more things - Visual Studio and Python.
+### If you are using a PC
+You need to install a couple more things - Visual Studio and Python.
 
   * If you are using Visual Studio: 
     * [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409)
@@ -22,6 +23,21 @@ If you are running on a PC, you need to install a couple more things - Visual St
     * [NodeJS Tools for Visual Studio](https://aka.ms/getntvs) 
 
   * [Python 2.7.x](https://www.python.org/downloads/)
+
+### If you are using Ubuntu
+You need to install compiler tools using the following command:
+
+```
+sudo apt-get build-essential
+```
+
+### If you are using fedora
+You need to install compiler tools using the following command:
+
+```
+sudo yum install make automake gcc gcc-c++ kernel-devel
+```
+
 
 
 Here are some tools that might come in handy as well.
