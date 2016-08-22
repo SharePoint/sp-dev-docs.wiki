@@ -45,6 +45,7 @@ Here are some tools that might come in handy as well.
   * [Postman plugin for Chrome](https://www.getpostman.com/docs/introduction)
   * [Cmder for Windows](http://cmder.net/)
   * [Oh My Zsh for Mac](http://ohmyz.sh/)
+  * [Git source control tools](https://git-scm.com/)
 
 ## Install Yeoman and Gulp
 Now that you have setup your dev environment, it is time to install [Yeoman](http://yeoman.io/). Yeoman helps you to kick start new projects, prescribing best practices and tools to help you stay productive.
