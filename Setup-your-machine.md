@@ -16,14 +16,18 @@ You can use a Mac or PC or Linux to complete the tutorials.
 ### If you are using a PC
 You need to install a couple more things - Visual Studio and Python.
 
+windows-build-tools will install Visual C++ Build Tools 2015, provided free of charge by Microsoft. These tools are required to compile popular native modules. It will also install Python 2.7, configuring your machine and npm appropriately. 
+...
+  npm install --global --production windows-build-tools
+...
+
   * If you are using Visual Studio: 
     * [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409)
     * Latest Visual Studio 2015 Update
       - [Visual Studio Update 3](https://www.visualstudio.com/en-us/news/releasenotes/vs2015-update3-vs)
     * [NodeJS Tools for Visual Studio](https://aka.ms/getntvs) 
 
-  * [Python 2.7.x](https://www.python.org/downloads/)
-     * Make sure the python folder and the python scripts folder were added in the PATH system environment variable. The python folder will be where you installed python, for example `c:\python` and the scripts folder will be `c:\python\scripts`
+
 
 ### If you are using Ubuntu
 You need to install compiler tools using the following command:
