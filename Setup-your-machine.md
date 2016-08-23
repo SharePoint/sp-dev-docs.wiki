@@ -17,6 +17,7 @@ You can use a Mac or PC or Linux to complete the tutorials.
 You need to install a couple more things - Visual Studio and Python.
 
 windows-build-tools will install Visual C++ Build Tools 2015, provided free of charge by Microsoft. These tools are required to compile popular native modules. It will also install Python 2.7, configuring your machine and npm appropriately. 
+
 ...
   npm install --global --production windows-build-tools
 ...
