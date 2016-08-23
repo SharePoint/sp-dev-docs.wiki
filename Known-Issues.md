@@ -20,7 +20,7 @@ In Windows, you may get the following error:
 Failed at the phantomjs-prebuilt@2.1.6 install script 'node install.js'.
 ```
 
-This is because `phantomjs` is not able to find python to run the script. To fix this issue, you will need to add `python` directory to the PATH system environment variable and then close and reopen a new console session.
+This is because `phantomjs` is not able to find python to run the script. To fix this issue, you will need to add python directory and the python scripts directory to the PATH system environment variable and then close and reopen a new console session. For example, the python folder will be where you installed python `c:\python` and the scripts folder then will be `c:\python\scripts`
 
 ## Issues running gulp serve
 
