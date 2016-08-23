@@ -58,7 +58,7 @@ As an example, in the screenshot below, we have used `spfxsamples` as the endpoi
 
 >If you get an error that the CDN endpoint name is already taken, try a different name.
 
-<img src="./images/deploy-create-cdn-endpoint.png" alt="Create CDN endpoint" width="300" height="400" /
+<img src="./images/deploy-create-cdn-endpoint.png" alt="Create CDN endpoint" width="300" height="400" />
 
 The CDN endpoint will be created with the following URL:
 
