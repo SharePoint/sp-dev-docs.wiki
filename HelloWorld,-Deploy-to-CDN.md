@@ -50,7 +50,7 @@ As an example, in the screenshot below, we have used `spfxwebparts` as the CDN p
 
 >If you get an error that the CDN profile name is already taken, try a different name.
 
-<img src="./images/deploy-create-cdn-profile.png" width="300" height="400" />
+<img src="./images/deploy-create-cdn-profile.png" alt="Create a new CDN profile" width="300" height="400" />
 
 Now, create a CDN endpoint as described in this [step](https://azure.microsoft.com/en-us/documentation/articles/cdn-create-a-storage-account-with-cdn/#step-3-create-a-new-cdn-endpoint)
 
@@ -58,7 +58,7 @@ As an example, in the screenshot below, we have used `spfxsamples` as the endpoi
 
 >If you get an error that the CDN endpoint name is already taken, try a different name.
 
-![Create CDN endpoint](./images/deploy-create-cdn-endpoint.png)
+<img src="./images/deploy-create-cdn-endpoint.png" alt="Create CDN endpoint" width="300" height="400" /
 
 The CDN endpoint will be created with the following URL:
 
