@@ -139,7 +139,7 @@ Switch to the console of the `HelloWorld` project directory.
 Type the gulp task to deploy the assets to your storage account:
 
 ```
-gulp deploy-azure-storage --ship
+gulp deploy-azure-storage
 ```
 
 This will deploy the web part bundle along with other assets like JavaScript, CSS files etc., to CDN.
