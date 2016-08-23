@@ -109,7 +109,7 @@ Now that we have deployed and installed the client-side solution, lets add the w
 
 Remember that our resources such as JavaScripts, CSS etc., are available in the local machine.  
 
-Switch to Visual Studio Code and open `<your-webpart-guid>.manifest.json` in `src\webparts\helloWorld\dist` folder.
+Switch to Visual Studio Code and open `<your-webpart-guid>.manifest.json` in `\dist` folder.
 
 Notice the `internalModuleBaseUrls` property in the `loaderConfig` entry:
 
