@@ -18,9 +18,7 @@ You need to install a couple more things - Visual Studio and Python.
 
 windows-build-tools will install Visual C++ Build Tools 2015, provided free of charge by Microsoft. These tools are required to compile popular native modules. It will also install Python 2.7, configuring your machine and npm appropriately. 
 
-...
-  npm install --global --production windows-build-tools
-...
+   npm install --global --production windows-build-tools
 
   * If you are using Visual Studio: 
     * [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409)
