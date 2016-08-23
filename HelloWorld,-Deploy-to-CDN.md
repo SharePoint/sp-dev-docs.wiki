@@ -131,7 +131,7 @@ Build target: SHIP
 [21:23:01] Starting 'default'...
 ```
 
-The minified assets can be found under the `tmp\deploy` directory.
+The minified assets can be found under the `temp\deploy` directory.
 
 ## Step 5: Deploy assets to Azure Storage
 Switch to the console of the `HelloWorld` project directory.
