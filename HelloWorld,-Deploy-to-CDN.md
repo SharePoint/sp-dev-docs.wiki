@@ -34,7 +34,7 @@ Click the `+ Container` and create a new container with the following:
 * Name: `helloworld-webpart`
 * Access type: Container
 
-![Option to create blob container](./images/deploy-option-blob-container.png)
+>![Option to create blob container](./images/deploy-option-blob-container.png)
 
 ### Storage account access key
 In the storage account dashboard, click on `Access Key` in the dashboard and copy one of the access keys.
@@ -50,7 +50,7 @@ As an example, in the screenshot below, we have used `spfxwebparts` as the CDN p
 
 >If you get an error that the CDN profile name is already taken, try a different name.
 
-![Create a new CDN profile](./images/deploy-create-cdn-profile.png)
+<img src="./images/deploy-create-cdn-profile.png" width="300" height="400" />
 
 Now, create a CDN endpoint as described in this [step](https://azure.microsoft.com/en-us/documentation/articles/cdn-create-a-storage-account-with-cdn/#step-3-create-a-new-cdn-endpoint)
 
