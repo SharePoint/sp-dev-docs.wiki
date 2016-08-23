@@ -23,6 +23,7 @@ You need to install a couple more things - Visual Studio and Python.
     * [NodeJS Tools for Visual Studio](https://aka.ms/getntvs) 
 
   * [Python 2.7.x](https://www.python.org/downloads/)
+     * Make sure the python folder and the python scripts folder were added in the PATH system environment variable. The python folder will be where you installed python, for example `c:\python` and the scripts folder will be `c:\python\scripts`
 
 ### If you are using Ubuntu
 You need to install compiler tools using the following command:
