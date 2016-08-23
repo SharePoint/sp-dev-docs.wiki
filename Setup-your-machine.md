@@ -15,7 +15,7 @@ You can use a Mac or PC or Linux to complete the tutorials.
 
 * Make sure you are running V3 of npm by running the following command
 
-    npm -g install npm@next
+     npm -g install npm@next
 
 ### If you are using a PC
 You need to install a couple more things - Visual Studio and Python.
