@@ -111,36 +111,33 @@ In reactive mode, on every change, a change event is triggered. Reactive behavio
 While reactive mode suffices many scenarios, at times you will need non-reactive behavior. Non-reactive does not update the web part automatically unless the user confirms the changes.
 
 ## Custom field example
+Note - this is still fairly rudimentary
+
+
+Add the following type to the `@microsoft/sp-client-preview` imports
+
+```ts
+PropertyPaneCustomField
+```
 
 Add the following field definiton in a **groupFields** array.
 
 ```ts 
-{
-  type: IPropertyPaneFieldType.Custom,
-  targetProperty: 'custom',
-  properties: {
-    onRender: this._customFieldRender.bind(this),
-    value: undefined,
-    context: undefined
-  }
+                PropertyPaneCustomField(undefined, {
+                  onRender: this._onPanelCustomControlRender
+                })
+```
+
+
+Add the following private method to render the custom control
+
+```ts
+private _onPanelCustomControlRender(customDomElement : HTMLDivElement): void {
+    customDomElement.innerHTML = '<input id="password" type="password" name="password" class="ms-TextField-field">';
 }
 ```
 
-Add the following types to the `@microsoft/sp-client-platform` imports
-
-```ts
-IPropertyPaneFieldType,
-IOnCustomPropertyFieldChanged
-```
-
-Add the following private method to render the custom field
-
-```ts
-private _customFieldRender(elem: HTMLElement, context: any, onChanged?: IOnCustomPropertyFieldChanged): void {
-    elem.innerHTML = '<input id="password" type="password" name="password" class="ms-TextField-field">';
-}
-```
-
+For now, it is up to you to know what fields your control is representing, and read/write the properties back to the webpart properties when they are changed.
  
 
 
