@@ -132,7 +132,7 @@ Add the following field definiton in a **groupFields** array.
 Add the following private method to render the custom control
 
 ```ts
-private _onPanelCustomControlRender(customDomElement : HTMLDivElement): void {
+private _onPanelCustomControlRender(customDomElement: HTMLDivElement): void {
     customDomElement.innerHTML = '<input id="password" type="password" name="password" class="ms-TextField-field">';
 }
 ```
