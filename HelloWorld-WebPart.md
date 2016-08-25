@@ -47,7 +47,7 @@ The next set of prompts will ask specific information about your web part:
 
 ![Yeoman SharePoint generator prompts to create a web part client-side solution](./images/yeoman-sp-prompts.png)
 
-At this point, yeoman will install the required dependencies and scaffold the solution files along with the `HelloWorld` web paart. This might take a few minutes. 
+At this point, yeoman will install the required dependencies and scaffold the solution files along with the `HelloWorld` web part. This might take a few minutes. 
 
 Once the scaffold is complete, you should see the following message indicating a successful scaffold:
 
