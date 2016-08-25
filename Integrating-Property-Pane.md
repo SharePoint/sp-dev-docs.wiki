@@ -110,6 +110,43 @@ In reactive mode, on every change, a change event is triggered. Reactive behavio
 
 While reactive mode suffices many scenarios, at times you will need non-reactive behavior. Non-reactive does not update the web part automatically unless the user confirms the changes.
 
+## Binding a dropdown to a SharePoint list
+Here is a way to get a dropdown to be populated with the lists on the current web.  You need to follow tutorial #2 (https://github.com/SharePoint/sp-dev-docs/wiki/HelloWorld,-Talking-to-SharePoint) first.
+
+To populate the choices that the dropdown shows, you work with the IPropertyPaneDropdownOption object.  Add the following type to the `@microsoft/sp-client-preview` imports
+
+```ts
+IPropertyPaneDropdownOption
+```
+
+Next, add some code to the OnInit base method to grab the list of webs.  Ideally we would only fetch this information if we were in edit mode, but for demonstration purposes, we'll just grab it here.  Note that we don't really want to stop the processing of the webpart based on the return of the list fetch, so we don't return the promise from the REST call.  If we were fetching data that was required to render the actual webpart, it would make more sense to return the promise, and wait for the data to return before continuing with the webpart lifecycle.  What we're doing in this method is populating the key/text pairs to display in the dropdown. 
+
+```ts
+private _dropdownOptions: IPropertyPaneDropdownOption[] = [];
+public onInit<T>(): Promise<T> {
+  this._getListData()
+    .then((response) => {
+
+      this._dropdownOptions = response.value.map((list: ISPList) => {
+        return {
+          key: list.Id,
+          text: list.Title
+        };
+      });
+    });
+    return Promise.resolve();
+}
+```
+
+Lastly, we need to update the property pane configuration.
+
+```ts
+            PropertyPaneDropdown('test2', {
+              label: 'Dropdown',
+              options: this._dropdownOptions
+            }),
+```
+
 ## Custom field example
 Note - this is still fairly rudimentary
 
