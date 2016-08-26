@@ -18,7 +18,7 @@ You can use a Mac or PC or Linux to complete the tutorials.
      npm -g install npm@next
 
 ### If you are using a PC
-You need to install a couple more things - Visual Studio and Python.
+You need to install a couple more things.
 
 windows-build-tools npm package will install Visual C++ Build Tools 2015, provided free of charge by Microsoft. These tools are required to compile popular native modules. It will also install Python 2.7, configuring your machine and npm appropriately. 
 
