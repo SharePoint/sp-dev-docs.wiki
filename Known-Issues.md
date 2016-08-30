@@ -2,6 +2,7 @@
 
 ### node-gyp rebuild error:
 
+#### Tools version 2.0
 You may get the following error when you do `yo @microsoft/sharepoint`
 
 ```
@@ -12,6 +13,15 @@ MSBUILD : error MSB4132: The tools version "2.0" is unrecognized. Available tool
 ```
 
 While the console reports an error, it is safe to ignore this error. The dependency `bufferutil` tries to use MSBUILD to compile their tools and if not available, it uses its JavaScript tool instead, though it gives you an error.
+
+#### MSB4019: Microsoft.Cpp.Default.Props was not found
+
+You may see the following error:
+```
+error MSB4019: the imported project C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.Cpp.Default.props was not found
+```
+
+According to https://github.com/Microsoft/nodejs-guidelines/blob/master/windows-environment.md this occurs when older versions of Visual Studio or C++ Build tools were already installed.  The solution was to set the environment variable VCTargetsPath to C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V140 (or a similar path).
 
 ### Phantomjs error
 In Windows, you may get the following error:
