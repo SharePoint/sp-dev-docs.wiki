@@ -131,8 +131,8 @@ In this example, we will use the DocumentCard component.
 Delete the current `render` method and add the following updated `render` method:
 
 ```ts
-public render() {
-  let previewProps: IDocumentCardPreviewProps = {
+public render(): JSX.Element {
+  const previewProps: IDocumentCardPreviewProps = {
     previewImages: [
       {
         previewImageSrc: require('document-preview.png'),
@@ -141,7 +141,7 @@ public render() {
         height: 196,
         accentColor: '#ce4b1f'
       }
-    ],
+    ]
   };
 
   return (
@@ -159,6 +159,13 @@ public render() {
       </DocumentCard>
   );
 }
+```
+
+Delete the following lines:
+
+```typescript
+import { css } from 'office-ui-fabric-react';
+import styles from '../DocumentCard.module.scss';
 ```
 
 Save the file.
