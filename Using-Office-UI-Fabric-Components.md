@@ -165,7 +165,7 @@ Delete the following lines:
 
 ```typescript
 import { css } from 'office-ui-fabric-react';
-import styles from '../DocumentCard.module.scss';
+import styles from '../DocumentCardExample.module.scss';
 ```
 
 Save the file.
