@@ -36,6 +36,8 @@ The SharePoint Framework is currently available for use in Classic Pages within 
 		
 (Of course, you can also get started with our SharePoint Workbench to create and test your web parts locally, on your machine.)
 
+## Drop 2 is available.  [See the release notes here](https://github.com/SharePoint/sp-dev-docs/wiki/Release-Notes-Drop-2)
+
 ## Have Fun
 
 We look forward to seeing what you build!  Please tweet us at @OfficeDev.
