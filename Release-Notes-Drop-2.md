@@ -74,3 +74,21 @@ IPropertyPaneData::onConfigurationEvent replaces previous on* calls
  
 IWebPartData::description
 WebPartConfigurationEvent enum cleaned up
+
+## Partial list of issues resolved
++ Relax lint rules, use opt-in rules
++ ModuleLoader: set defaultJSExtensions to false
++ Updating gulp-core-build to point at the @microsoft scope.
++ Fix NonAMD loader logic and update typings
++ Stop loc-import from creating extra loc files
++ Change SPSite id to guid
++ Add email property to SPUser
++ Fixing debug locale in globalize compile task.
++ Added isRightToLeft Property to PageContext's CultureInfo class
++ [MultiPartGenerator]Updated generator to allow multiple instances of a webpart
++ Fixing minor bug in debug localization.
++ Downgrade tslint severity from a warning based on customer feedback
++ Add Permissions to PageContext
++ Fixing default localization logic.
++ Fix casing of paths
++ Fix the localized string name in yeoman template.
