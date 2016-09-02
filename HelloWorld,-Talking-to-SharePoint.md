@@ -163,18 +163,11 @@ Add the following private method to mock list retrieval inside the `HelloWorldWe
 
 ```ts
 private _getMockListData(): Promise<ISPLists> {
-    return MockHttpClient.get(this.context.pageContext.web.absoluteUrl).then(() => {
-        const listData: ISPLists = {
-            value:
-            [
-                { Title: 'Mock List One', Id: '1' },
-                { Title: 'Mock List Two', Id: '2' },
-                { Title: 'Mock List Three', Id: '3' }
-            ]
-            };
-
-        return listData;
-    }) as Promise<ISPLists>;
+    return MockHttpClient.get(this.context.pageContext.web.absoluteUrl)
+        .then((data: ISPList[]) => {
+             var listData: ISPLists = { value: data };
+             return listData;
+         }) as Promise<ISPLists>;
 }
 ```
 
