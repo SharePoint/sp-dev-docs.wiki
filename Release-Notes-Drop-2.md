@@ -43,8 +43,8 @@ This will update all the packages then optimize the node_modules folder size.
 ## General project cleanup
 + Deleted the config/text.json file as it is no longer needed
 + Added *.spapp to .gitignore
-+ Removed the .njsproj file
- 
+
+
 #Detailed API changes
 ##Changes in sp-client-base
  
