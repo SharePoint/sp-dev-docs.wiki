@@ -38,7 +38,7 @@ This will update all the packages then optimize the node_modules folder size.
 ## Changes to config files
 1 -  Introduction of gulp serve via “https”. To enable, update config/serve.json to include: `"https": "true"` and update the initialPage property to point to https
 
-2 -  The TSLint file was completely updated, You should update your config/tslint.json file.  [here is a Gist of the new file](https://gist.github.com/nickpape-msft/b3a0e0a4d64c029794eb4d2318d54308).
+2 -  The TSLint file was completely updated, You should update your config/tslint.json file with [this Gist of the new file](https://gist.github.com/nickpape-msft/b3a0e0a4d64c029794eb4d2318d54308).
 
 ## General project cleanup
 + Deleted the config/text.json file as it is no longer needed
