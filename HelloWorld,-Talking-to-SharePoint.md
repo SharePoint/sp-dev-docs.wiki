@@ -5,6 +5,8 @@ In this tutorial, we will continue with the web part project we created in the p
 
 Each step below will build on the previous so you will need to go through each step one by one to successfully complete this tutorial.
 
+**Note, if you are running gulp serve with https, you'll need to accept the certificate from the local workbench before the sharepoint workbench will work.**
+
 ## Step 1: Project directory
 You should still have the `gulp serve` command running in your console.
 
