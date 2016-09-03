@@ -68,7 +68,7 @@ http://spfxsamples.azureedge.net
 Since we associated the CDN endpoint with our storage account, you can also access the BLOB container by the folowing URL:
 
 ```
-http://spfxsamples.azureedge.net/helloworld-webpart/
+//spfxsamples.azureedge.net/helloworld-webpart/
 ```
 However, we have not yet deployed the files. 
 
