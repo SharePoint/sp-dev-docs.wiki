@@ -36,7 +36,7 @@ windows-build-tools npm package will install Visual C++ Build Tools 2015, provid
 You need to install compiler tools using the following command:
 
 ```
-sudo apt-get build-essential
+sudo apt-get install build-essential
 ```
 
 ### If you are using fedora
