@@ -3,6 +3,7 @@
   * [API Docs](https://sharepoint.github.io/)
   * [Release Notes Drop 1](../wiki/Drop-1)
   * [Release Notes Drop 2](../wiki/Release-Notes-Drop-2)
+  * [Release Notes Drop 3](../wiki/Release-Notes-Drop-3)
   * [Getting familiar with the tools and libraries](../wiki/Getting-familiar-with-the-tools-and-libraries)
 * Getting Started
   * [Setup your developer tenant](../wiki/Setup-SharePoint-Tenant)
