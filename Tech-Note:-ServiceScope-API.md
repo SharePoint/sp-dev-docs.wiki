@@ -6,7 +6,7 @@ is SPFx's implementation of the
 
 In this document, a "service" is a TypeScript object that will be discovered indirectly by the objects that want to consume it (a.k.a. "inversion of control").  Typically the service implements an interface contract that could have alternative implementations (e.g. a mock implementation for unit testing) or alternative instances (e.g. two different cache instances), however this is not required or definitive.  The main point of ServiceScope is to allow the service to be constructed/configured in one place, and then passed down to a consumer in other place, without complicating the intermediary objects that it must pass through along the way.
 
-# Step 1: Implementing a service
+# Example 1: Implementing a service
 
 If your service can have multiple implementations, you would typically start by defining a interface contract like this:
 
@@ -60,13 +60,14 @@ export const timeProviderServiceKey: ServiceKey<ITimeProvider>
 
 Note that the key is associated with a default implementation.  Currently, this is mandatory.  Guaranteeing a default implementation avoids runtime errors that would otherwise occur when the component is loaded in an environment that does not know how to provide a service.  If consumers had to check each service to see if it is available, their implementation would be much more complicated.
 
-# Step 2: Consuming a service
+# Example 2: Consuming a service
 
 For a given application, there is one "root" instance of ServiceScope, defined like this:
 
 ```typescript
 // DO NOT DO THIS IN PRODUCTION CODE
 const serviceScope: ServiceScope = ServiceScope.startNewRoot();
+serviceScope.finish();
 ```
 
 In a unit test, you can use code like this to create an isolated scope.  **A web part should NOT create its own root scope.**  Instead, it should rely on the `BaseClientSideWebPart.context.serviceScope` property that is passed down from the application, like this:
@@ -99,25 +100,54 @@ Some notes:
 - A complex application can have multiple nesting ServiceScope objects, and subtle bugs can occur if it is unclear which scope should be used by a given function.  To avoid confusion about this, MyConsumer does NOT save its `serviceScope` parameter.  Instead, all calls to `serviceScope.consume()` occur immediately in the constructor, and then the parameter is discarded.  Where possible, this is the safest approach.
 - In certain initialization scenarios (see below), the ServiceScope may not be in a "finished" state when a class constructor is being called.  The `ServiceScope.whenFinished()` API defers consuming until the ServiceScope is ready.  NOTE:  The `this._timeProvider` variable will still be guaranteed to be initialized by the time you call doSomething(), if you follow the best practice of avoiding nontrivial operations inside class constructors.
 
-# Step 3: Replacing/customizing a service
+# Example 3: Creating a nested scope
+
+In the above example, because we did not explicitly construct the TimeProvider, `serviceScope.consume(timeProviderServiceKey)` will return the default implementation.  If a service is missing, it will be automatically created and registered at the "root" scope.
+
+Suppose we want to replace the TimeProvider with a different object, e.g. an instance of a class "MockTimeProvider".  Once `ServiceScope.finish()` is called, we cannot add any more items.  (This restriction prevents other hard-to-detect bugs.)  Instead, we need to create a new child scope, like this:
+
+```typescript
+export default class MockTimeProvider implements ITimeProvider {
+  constructor(serviceScope: ServiceScope) {
+    // (this constructor is currently unused, but it is required by the
+    // ServiceKey.create() contract)
+  }
+
+  public getDate(): Date {
+    return new Date('1/1/2016');
+  }
+
+  public getTimestamp(): number {
+    return 0;
+  }
+}
+
+const childScope: ServiceScope = serviceScope.startNewChild();
+const mockTimeProvider: MockTimeProvider = childScope.createAndProvide(timeProviderServiceKey, MockTimeProvider);
+childScope.finish();
+
+/*
+NOTE: The createAndProvide() call above is a shorthand for this longer expression:
+
+const mockTimeProvider: MockTimeProvider = new MockTimeProvider(childScope);
+childScope.createAndProvide(timeProviderServiceKey, mockTimeProvider);
+*/
+```
+
+Now we can pass the childScope down the chain to other consumers.  When they call `childScope.consume(timeProviderServiceKey);` they will receive the `mockTimeProvider` object.
 
 
-
-
-
-# When NOT to use ServiceScope?
+# When NOT to design services
 
 Consider these alternatives to using ServiceScope:
 
-- **Explicit dependencies**:  If your DataFetcher class requires an HttpClient object and 
+- **Explicit dependencies**:  If your "DataFetcher" class requires an "HttpClient" object and a "TimeProvider" object, simply pass it as a constructor parameter.
 
-- **Service Contexts**: 
+- **Service Contexts**: If your "DataFetcher" class depends on 10 different classes, define an interface called IDataFetcherContext with 10 parameters, and pass this object around.
 
+The above approaches are very simple to code, and make your class's dependencies very obvious to consumers.  You should really only be using ServiceScope when these techniques become burdensome, which happens mainly with "plumbing" infrastructure for a decoupled environment.  Because ServiceScope requires consumers to know which keys are available and write extra boilerplate code, the **SPFx** public API's take the approach of defining explicit service context objects (e.g. see [BaseClientSideWebPart.context](https://sharepoint.github.io/interfaces/_sp_client_preview_.iwebpartcontext.html)), while still including an `IWebPartContext.serviceScope` property for advanced scenarios.
 
-
-
-
-# Why we created ServiceScope
+# Background Philosophy
 
 ServiceScope provides a formalized way for components to register and consume dependencies
 ("services"), and to enable different implementations to be registered in different scopes.
