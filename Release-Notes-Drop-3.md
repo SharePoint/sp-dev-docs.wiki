@@ -1,7 +1,7 @@
 Expect September to be relatively quiet, but we'll still release minor updates throughout the month.  Drop 3 of the framework has a few changes to the property pane APIs in the sp-client-preview package, and some small fixes to the build toolchain.
 
 #Getting the new bits
-Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.1.1.  To get the latest version, run `npm i -g @microsoft/generator-sharepoint@latest`
+Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.1.2.  To get the latest version, run `npm i -g @microsoft/generator-sharepoint@latest`
 
 #Updating your existing projects
 
