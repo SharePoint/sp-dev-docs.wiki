@@ -4,9 +4,9 @@ is SPFx's implementation of the
 
 # What is a "service"?
 
-In this document, a "service" is a TypeScript object that will be discovered indirectly by the objects that want to consume it (a.k.a. "inversion of control").  Typically the service implements an interface contract that could have alternative implementations (e.g. mock implementations for unit tests), however this is not required.  The main purpose of ServiceScope is to allow the service to be constructed/configured in one place, and then passed down to a consumer in other place, without affecting the intermediary objects that it must pass through.
+In this document, a "service" is a TypeScript object that will be discovered indirectly by the objects that want to consume it (a.k.a. "inversion of control").  Typically the service implements an interface contract that could have alternative implementations (e.g. a mock implementation for unit testing) or alternative instances (e.g. two different cache instances), however this is not required or definitive.  The main point of ServiceScope is to allow the service to be constructed/configured in one place, and then passed down to a consumer in other place, without complicating the intermediary objects that it must pass through along the way.
 
-# How to define a ServiceScope
+# Step 1: Implementing a service
 
 If your service can have multiple implementations, you would typically start by defining a interface contract like this:
 
@@ -51,14 +51,59 @@ export default class TimeProvider implements ITimeProvider {
 }
 ```
 
-Lastly, you define a service "key", which will be used to register the service with ServiceScope:
+Lastly, you define a service "key", which consumers will use to lookup the service:
 
 ```typescript
-export const dateProviderServiceKey: ServiceKey<ITimeProvider>
+export const timeProviderServiceKey: ServiceKey<ITimeProvider>
   = ServiceKey.create<ITimeProvider>('sp-client-base:TimeProvider', TimeProvider);
 ```
 
-Note that the key provides a default implementation.  Currently, the default implementation is required.
+Note that the key is associated with a default implementation.  Currently, this is mandatory.  Guaranteeing a default implementation avoids runtime errors that would otherwise occur when the component is loaded in an environment that does not know how to provide a service.  If consumers had to check each service to see if it is available, their implementation would be much more complicated.
+
+# Step 2: Consuming a service
+
+For a given application, there is one "root" instance of ServiceScope, defined like this:
+
+```typescript
+// DO NOT DO THIS IN PRODUCTION CODE
+const serviceScope: ServiceScope = ServiceScope.startNewRoot();
+```
+
+In a unit test, you can use code like this to create an isolated scope.  **A web part should NOT create its own root scope.**  Instead, it should rely on the `BaseClientSideWebPart.context.serviceScope` property that is passed down from the application, like this:
+
+```typescript
+// DO NOT DO THIS IN PRODUCTION CODE
+const serviceScope: ServiceScope = this.context.serviceScope;
+```
+
+To consume your service, you use the key, like this:
+
+```typescript
+class MyConsumer {
+  private _timeProvider: ITimeProvider;
+
+  constructor(serviceScope: ServiceScope) {
+    serviceScope.whenFinished(() => {
+      this._timeProvider = serviceScope.consume(timeProviderServiceKey);
+    });
+  }
+
+  public doSomething(): void {
+    console.log('The date is :' + this._timeProvider.getDate());
+  }
+}
+```
+
+Some notes:
+- Calls to `ServiceScope.consume()` represent implicit dependencies of your class, which are important information from a design perspective.  As such, these calls should be isolated in a single place, rather than scattered throughout your implementation.
+- A complex application can have multiple nesting ServiceScope objects, and subtle bugs can occur if it is unclear which scope should be used by a given function.  To avoid confusion about this, MyConsumer does NOT save its `serviceScope` parameter.  Instead, all calls to `serviceScope.consume()` occur immediately in the constructor, and then the parameter is discarded.  Where possible, this is the safest approach.
+- In certain initialization scenarios (see below), the ServiceScope may not be in a "finished" state when a class constructor is being called.  The `ServiceScope.whenFinished()` API defers consuming until the ServiceScope is ready.  NOTE:  The `this._timeProvider` variable will still be guaranteed to be initialized by the time you call doSomething(), if you follow the best practice of avoiding nontrivial operations inside class constructors.
+
+# Step 3: Replacing/customizing a service
+
+
+
+
 
 # When NOT to use ServiceScope?
 
@@ -78,7 +123,7 @@ ServiceScope provides a formalized way for components to register and consume de
 ("services"), and to enable different implementations to be registered in different scopes.
 This improves modularity by decoupling components from their dependencies in an extensible way.
 
-Wuppose that various components need access to an IPageManager instance.  We could
+For example, suppose that various components need access to an IPageManager instance.  We could
 simply make the PageManager a singleton (i.e. global variable), but this will not work e.g. if
 we need to create a pop-up dialog that requires a second PageManager instance.  A better solution
 would be to add the PageManager as a constructor parameter for each component that requires it,
