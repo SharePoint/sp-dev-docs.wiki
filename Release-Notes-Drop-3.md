@@ -22,23 +22,8 @@ This will update all the packages then optimize the node_modules folder size.
 4 - Run `gulp` to build your updated project
 
 # API Changes
-## sp-client-preview changes
-### BaseClientSideWebPart
-- `BaseClientSideWebPart::onAfterPropertyPaneChangesApplied` has been removed
-- `BaseClientSiteWebPart::onPropertyPaneConfigurationStart` as been removed
-- `BaseClientSideWebPart::propertyPaneRenderedByWebPart` has been removed
-- `BaseClientSideWebPart::onPropertyPaneConfigurationComplete` has been renamed to `onPropertyConfigurationComplete`
-- `BaseClientSideWebPart::onPropertyPaneSave` has been added 
 
-### IPropertyPaneData
-- `IPropertyPaneData::onConfigurationEvent` has been removed, replaced by
-- `IPropertyPaneData::onClose`
-- `IPropertyPaneData::onConfigurationComplete`
-- `IPropertyPaneData::onLostFocus`
-- `IPropertyPaneData::onSave`
-
-### WebPartConfigurationEvent 
-The entries for this enum have been tweaked
+OK, slight bit of confusion in our build / release pipeline.  We grabbed the diff's from the daily build for the day, not the check pointed build that was released on the day.  We will update this post shortly with the right information.
 
 # Tooling Changes
 + `combokeys` added to typings in generated project (makes it easier to use the `@microsoft/sp-module-loader`)
