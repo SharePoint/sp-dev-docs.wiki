@@ -4,7 +4,7 @@ is SPFx's implementation of the
 
 # What is a "service"?
 
-In this document, a "service" is a TypeScript object that will be discovered indirectly by the objects that want to consume it (a.k.a. "inversion of control").  Typically the service implements an interface contract that could have alternative implementations (e.g. a mock implementation for unit testing) or alternative instances (e.g. two different cache instances), however this is not required or definitive.  The main point of ServiceScope is to allow the service to be constructed/configured in one place, and then passed down to a consumer in other place, without complicating the intermediary objects that it must pass through along the way.
+In this document, a "service" is a TypeScript object that will be discovered indirectly by the objects that want to consume it (a.k.a. "inversion of control").  Typically the service implements an interface contract that could have alternative implementations (e.g. a mock implementation for unit testing) or alternative instances (e.g. two different caches), however this is not required or definitive.  The main point of ServiceScope is to allow a service to be constructed/configured by one module, and then consumed by a component in a separate module, without becoming a dependency of the intermediary objects that it must pass through along the way.
 
 # Example 1: Implementing a service
 
@@ -58,7 +58,7 @@ export const timeProviderServiceKey: ServiceKey<ITimeProvider>
   = ServiceKey.create<ITimeProvider>('sp-client-base:TimeProvider', TimeProvider);
 ```
 
-Note that the key is associated with a default implementation.  Currently, this is mandatory.  Guaranteeing a default implementation avoids runtime errors that would otherwise occur when the component is loaded in an environment that does not know how to provide a service.  If consumers had to check each service to see if it is available, their implementation would be much more complicated.
+Note that the key references the TimeProvider class so that it can construct a default instance if needed.  Currently, this coupling is mandatory; by guaranteeing a default implementation, consumers don't have to worry about runtime errors that would otherwise occur in an environment that does not provide a TimeProvider.  If consumers always had to check whether their service is really available, their implementation would be much more complicated.
 
 # Example 2: Consuming a service
 
@@ -73,7 +73,7 @@ serviceScope.finish();
 In a unit test, you can use code like this to create an isolated scope.  **A web part should NOT create its own root scope.**  Instead, it should rely on the `BaseClientSideWebPart.context.serviceScope` property that is passed down from the application, like this:
 
 ```typescript
-// DO NOT DO THIS IN PRODUCTION CODE
+// DO THIS INSTEAD
 const serviceScope: ServiceScope = this.context.serviceScope;
 ```
 
@@ -96,9 +96,11 @@ class MyConsumer {
 ```
 
 Some notes:
-- Calls to `ServiceScope.consume()` represent implicit dependencies of your class, which are important information from a design perspective.  As such, these calls should be isolated in a single place, rather than scattered throughout your implementation.
-- A complex application can have multiple nesting ServiceScope objects, and subtle bugs can occur if it is unclear which scope should be used by a given function.  To avoid confusion about this, MyConsumer does NOT save its `serviceScope` parameter.  Instead, all calls to `serviceScope.consume()` occur immediately in the constructor, and then the parameter is discarded.  Where possible, this is the safest approach.
-- In certain initialization scenarios (see below), the ServiceScope may not be in a "finished" state when a class constructor is being called.  The `ServiceScope.whenFinished()` API defers consuming until the ServiceScope is ready.  NOTE:  The `this._timeProvider` variable will still be guaranteed to be initialized by the time you call doSomething(), if you follow the best practice of avoiding nontrivial operations inside class constructors.
+- Calls to `ServiceScope.consume()` represent implicit dependencies of your class, which are important information from a design perspective.  As such, these calls should be consolidated in a standard place, rather than scattered throughout your source file.
+
+- A complex application may have multiple ServiceScope objects, which can lead to subtle bugs if it's unclear which ServiceScope object a function should use.  To avoid these problems, MyConsumer does NOT save its `serviceScope` in a class member.  Instead, all calls to `serviceScope.consume()` occur immediately in the constructor, and then the constructor parameter is discarded.  Where possible, this is the safest approach.
+
+- The constructor uses `ServiceScope.whenFinished()` to wrap the calls to `consume()`.  This pattern is part of a two-stage initialization that avoids certain problems (e.g. handling of circular dependencies).  NOTE: If you follow the best practice of avoiding nontrivial operations inside class constructor, the `this._timeProvider` variable will still be guaranteed to be initialized by the time you call doSomething().
 
 # Example 3: Creating a nested scope
 
@@ -141,11 +143,11 @@ Now we can pass the childScope down the chain to other consumers.  When they cal
 
 Consider these alternatives to using ServiceScope:
 
-- **Explicit dependencies**:  If your "DataFetcher" class requires an "HttpClient" object and a "TimeProvider" object, simply pass it as a constructor parameter.
+- **Explicit dependencies**:  If your "DataFetcher" class requires an "HttpClient" object and a "TimeProvider" object, simply make them into constructor parameters.
 
-- **Service Contexts**: If your "DataFetcher" class depends on 10 different classes, define an interface called IDataFetcherContext with 10 parameters, and pass this object around.
+- **Service Contexts**: If your "DataFetcher" class depends on 10 different classes, define an interface called IDataFetcherContext with 10 explicit properties, and pass this object around.
 
-The above approaches are very simple to code, and make your class's dependencies very obvious to consumers.  You should really only be using ServiceScope when these techniques become burdensome, which happens mainly with "plumbing" infrastructure for a decoupled environment.  Because ServiceScope requires consumers to know which keys are available and write extra boilerplate code, the **SPFx** public API's take the approach of defining explicit service context objects (e.g. see [BaseClientSideWebPart.context](https://sharepoint.github.io/interfaces/_sp_client_preview_.iwebpartcontext.html)), while still including an `IWebPartContext.serviceScope` property for advanced scenarios.
+The above approaches are very simple to code, and make your class's dependencies immediately obvious to developers.  You should really only be using ServiceScope when these techniques become burdensome, which occurs mainly with "plumbing" infrastructure for a library used by decoupled components.  If you use ServiceScope, it will require consumers to know which service keys are available, and then to write special boilerplate code.  To make our developer experience easier, the **SPFx** public API's take the approach of defining explicit service context objects (e.g. see [BaseClientSideWebPart.context](https://sharepoint.github.io/interfaces/_sp_client_preview_.iwebpartcontext.html)), while still including an `IWebPartContext.serviceScope` property for advanced scenarios.
 
 # Background Philosophy
 
