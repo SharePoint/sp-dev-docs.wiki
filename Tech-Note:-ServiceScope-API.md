@@ -149,45 +149,62 @@ The above approaches are very simple to code, and make your class's dependencies
 
 # Background Philosophy
 
-ServiceScope provides a formalized way for components to register and consume dependencies
-("services"), and to enable different implementations to be registered in different scopes.
-This improves modularity by decoupling components from their dependencies in an extensible way.
+Here's a little more detail about how we arrived at the ServiceScope design:
 
-For example, suppose that various components need access to an IPageManager instance.  We could
+Suppose that various components need access to an IPageManager instance.  We could
 simply make the PageManager a singleton (i.e. global variable), but this will not work e.g. if
 we need to create a pop-up dialog that requires a second PageManager instance.  A better solution
 would be to add the PageManager as a constructor parameter for each component that requires it,
 however then we immediately face the problem that any code that calls these constructors
 also needs a PageManager parameter.  In an application with many such dependencies, business
 logic that ties together many subsystems would eventually pick up a constructor parameter
-for every possible dependency, which is unwieldy.  A natural solution would be to move all the
-dependencies into a class with name like "ApplicationContext", and then pass this around as our
-constructor parameter.  This enables the PageManager to be passed to classes that need it
+for every possible dependency, which is unwieldy.
+
+A natural solution would be to move all the dependencies into a "service context" class with name
+like "ApplicationContext", and then pass this around as a single constructor parameter.
+This enables the PageManager to be passed to classes that need it
 without cluttering the intermediary classes that don't.  However, it still has a design problem
 that "ApplicationContext" has hard-coded dependencies on many unrelated things.  A more flexible
-approach is to make it a dictionary that can look up items for consumers/providers who know the
-right lookup key (i.e. ServiceKey).  This is the popular "service locator" design pattern,
-familiar from the SPContext API in classic SharePoint.
+approach is to make it a key/value dictionary that can look up items for consumers who know the
+right lookup key (i.e. ServiceKey).  This is the popular [service locator](https://en.wikipedia.org/wiki/Service_locator_pattern) design pattern,
+familiar from the [SPContext API](https://msdn.microsoft.com/en-us/library/microsoft.sharepoint.spcontext.current(v=office.15).aspx) in classic SharePoint.
 
-ServiceScope takes this idea a step further in two important ways:  First, it provides a scoping
-mechanism so that e.g. if we had two different pages, they could each consume a unique PageManager
-instance while still sharing other common dependencies.  Secondly, it allows for a ServiceKey
-to provide a default implementation of the dependency.  This is important for API stability in
-our modular client-side environment:  For example, suppose that version 2.0 of our application
-introduced a new IDiagnosticTracing interface that a version 2.0 component will expect to consume.
-If the version 2.0 component gets loaded by an older 1.0 application, it would fail.  We could
-fix this by requiring each consumer to check for any missing dependencies and handle that case,
-but it would require a lot of checks.  A better solution is to ensure that a default implementation
-always exists, perhaps just a trivial behavior, so that components don't have to worry about it.
+ServiceScope takes this idea a step further in several important ways:  
 
-Usage: ServiceScope instances are created by calling either ServiceScope.startNewRoot() or
-ServiceScope.startNewChild().  They are initially in an "unfinished" state, during which provide()
-can be called to register service keys, but consume() is forbidden.  After ServiceScope.finish()
-is called, consume() is allowed and provide() is now forbidden.  These semantics ensure that
-ServiceScope.consume() always returns the same result for the same key, and does not depend on
-order of initialization.  It also allows us to support circular dependencies without worrying
+- **Scoping mechanism**: It provides a scoping mechanism so that e.g. if we had two
+active pages (e.g. when showing a pop-up dialog), they could each consume a unique PageManager
+instance while still sharing other common dependencies.
+
+- **Default implementations**: It allows for a ServiceKey to provide a default 
+implementation of the dependency.   This is important for API stability in our modular
+client-side environment:  For example, suppose that version 2.0 of our application
+introduced a new IDiagnosticTracing interface that a version 2.0 component will
+expect to consume.  If the version 2.0 component gets loaded by an older 1.0 application,
+it would fail.  We could fix this by requiring each consumer to check for any missing
+dependencies and handle that case, but it would require a lot of checks.  A better
+solution is to ensure that a default implementation always exists, perhaps just a
+trivial behavior, so that components don't have to worry about it.
+
+- **Two-stage initialization**: ServiceScope instances are created by calling either
+ServiceScope.startNewRoot() or ServiceScope.startNewChild().  They are initially in
+an "unfinished" state, during which provide() can be called to register service keys,
+but consume() is forbidden.  After ServiceScope.finish() is called, consume() is
+allowed and provide() is now forbidden.  These semantics ensure that ServiceScope.consume()
+always returns the same result for the same key, and does not depend on order
+of initialization.  It also allows us to support circular dependencies without worrying
 about infinite loops, even when working with external components that were implemented by
 third parties.  To avoid mistakes, it's best to always call consume() inside a callback from
 serviceScope.whenFinished().
 
+Compared to other inversion of control models (e.g. dependency injection), ServiceScope
+provides some additional distinguishing features:
 
+- **Easy to debug:**  Control flow is linear and predictable, and does not rely on
+decorators, reflection, or black box engines
+- **Type safe:**  Leverages TypeScript IntelliSense for methods such as ServiceScope.consume()
+- **Stable API contracts:** SharePoint can introduce new service dependencies without
+  having to break API contracts (e.g. by changing a class constructor)
+- **Circular dependencies:**  General advice is to avoid circular dependencies, but this
+  is difficult to achieve in a plug-in model (e.g. where your web part will be mixed together
+  at runtime with other components that you never tested).  ServiceScope's two-stage
+  initialization makes circular dependencies reliable and safe.
