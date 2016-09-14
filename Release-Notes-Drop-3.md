@@ -43,5 +43,4 @@ The entries for this enum have been tweaked
 # Tooling Changes
 + `combokeys` added to typings in generated project (makes it easier to use the `@microsoft/sp-module-loader`)
 + `gulp --tasks`no longer returns an error.  Should make integration with IDEs like WebStorm easier
-+ Adding `--no-install` to yo @microsoft\sharepoint will skip the install step.
 + The title and description of component feature XML is now correct.
