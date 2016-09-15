@@ -212,3 +212,5 @@ decorators, reflection, or "black boxes" such as graph solvers
   is difficult to achieve in a plug-in model (e.g. where your web part will be mixed together
   at runtime with other components that you never tested).  ServiceScope's two-stage
   initialization guarantees safe and predictable behavior when circular dependencies arise
+
+There is some further reading in the issue that sparked the writing of this document here - https://github.com/SharePoint/sp-dev-docs/issues/179
