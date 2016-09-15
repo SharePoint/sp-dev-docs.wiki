@@ -1,4 +1,4 @@
-We received some questions about the [ServiceScope API](https://sharepoint.github.io/classes/_sp_client_base_.servicescope.html), which 
+We received [some questions](https://github.com/SharePoint/sp-dev-docs/issues/179) about the [ServiceScope API](https://sharepoint.github.io/classes/_sp_client_base_.servicescope.html), which 
 is SPFx's implementation of the
 [service locator pattern](https://en.wikipedia.org/wiki/Service_locator_pattern).  This tech note provides some guidance for when/how to use this API.
 
