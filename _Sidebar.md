@@ -5,6 +5,7 @@
   * [Release Notes Drop 1](../wiki/Drop-1)
   * [Release Notes Drop 2](../wiki/Release-Notes-Drop-2)
   * [Release Notes Drop 3](../wiki/Release-Notes-Drop-3)
+  * [Release Notes Drop 4](../wiki/Release-Notes-Drop-4-and-MDL2)
 * Getting Started
   * [Getting familiar with the tools and libraries](http://dev.office.com/sharepoint/docs/spfx/tools-and-libraries)
   * [Setup your developer tenant](http://dev.office.com/sharepoint/docs/spfx/set-up-your-developer-tenant)
