@@ -1,6 +1,31 @@
-With the Ignite conference coming up, there's not a lot of visible code changes in the SPFx framework.  That's not to say we haven't been making changes, just that they haven't been rolled out.  We'll try something different with the next drop, releasing the change notes before the changes roll out, then update the npm packages when the code starts to hit the live servers.
+With the Ignite conference coming up, there's not a lot of visible code changes in the SPFx framework.  That's not to say we haven't been making changes, just that they haven't been rolled out.  We'll try something different with the next drop, releasing the change notes before the changes roll, then update the npm packages when the code starts to hit the live servers.
 
 However, what has shipped quite recently is what the Fabric folks are calling MDL2 - Modern Design Language 2.  Eric - one of the Design Developer Leads, has written up the following notes regarding it, and how to migrate your code.  Note that this will be a one-time migration.  Once we are out of preview, we will maintain backwards compatibility.
+
+#Getting the new bits
+Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.2.0.  To get the latest version, run `npm i -g @microsoft/generator-sharepoint@latest`
+
+#Updating your existing projects
+
+## Getting your node modules set up correctly
+1 - Open package.json and set the versions of the following packages:
+
++ `"@microsoft/sp-client-base": "~0.3.0"`
+
++ `"@microsoft/sp-client-preview": "~0.4.0"`
+
++ `"@microsoft/sp-build-web": "~0.6.0"`
+
++ `"@microsoft/sp-module-interfaces": "~0.3.0"`
+
++ `"@microsoft/sp-webpart-workbench": "~0.4.0"`
+
+2 - Run `npm update` then `npm prune` then `npm dedupe`  
+This will update all the packages then optimize the node_modules folder size.
+
+3 - Run `gulp nuke` to clean up any old build artifacts
+
+4 - Run `gulp` to build your updated project
 
 # Design language refresh for the SharePoint Framework
 
