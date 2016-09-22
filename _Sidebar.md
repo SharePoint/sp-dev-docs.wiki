@@ -23,6 +23,7 @@
   * [Add an external library to a web part](http://dev.office.com/sharepoint/docs/spfx/web-parts/basics/add-an-external-library)
   * [How to get RequestDigest on your page](http://dev.office.com/sharepoint/docs/spfx/web-parts/basics/working-with-requestdigest)
   * [Notes on client-side solution package](http://dev.office.com/sharepoint/docs/spfx/web-parts/basics/notes-on-solution-packaging)
+  * [Working with the Logging API](https://github.com/SharePoint/sp-dev-docs/wiki/Working-with-the-Logging-API)
   * [Known issues](http://dev.office.com/sharepoint/docs/spfx/web-parts/basics/known-issues)
 * Tech Notes
   * [ServiceScope API](../wiki/Tech-Note:-ServiceScope-API)
