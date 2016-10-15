@@ -26,4 +26,8 @@ Turns out we can use the APIs we already have.  Here's what you do
 
 3 - Return the correct properties for the data you currently have.  Put nice messages for the data that is being fetched, and replace them with the correct controls when the data comes back.
 
-Give that flow a try and let us know in the issues list if you encounter strangeness.
+Give that flow a try and let us know in the issues list if you encounter strangeness.  We are aware of two issues that we are working on:
+
+1. Once the promise is resolved web part calls configure start and this call will make property pane render the first page, though user was on some other page. Started working on a fix.
+
+2. Major one - when web part 1 is waiting on a promise and user switches web parts, property pane for the new web part will be shown. However the moment when the promise comes back and triggers a configure start call. Property pane switches back to show properties of web part 1. Working on this fix too.
