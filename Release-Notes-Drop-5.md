@@ -10,9 +10,9 @@ Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.3
 1 - Open package.json and set the versions of the following packages:
 + "@microsoft/sp-client-base": "~0.4.0",
 
-+ "@microsoft/sp-webpart-base": "~0.2.0",
++ "@microsoft/sp-webpart-base": "~0.1.0",
 
-+ "@microsoft/sp-client-preview": "~0.6.0"
++ "@microsoft/sp-client-preview": "~0.5.0"
 
 + "@microsoft/sp-build-web": "~0.7.0",
 
@@ -33,7 +33,7 @@ This will update all the packages then optimize the node_modules folder size.
 TypeScript 2 went live, and we've migrated the build tools and the framework over to it.  The conversion went surprisingly smoothly.  TypeScript 2 notes are available here - https://www.typescriptlang.org/docs/release-notes/typescript-2.0.html
 
 ## BaseClientSideWebPart
-We've created the final location for the BaseClientSideWebPart component - (sp-webpart-base/BaseClientSideWebPart).  We'll leave a copy in the original location (sp-client-preview/BaseClientSideWebPart) for a few weeks before deleting it so you can have some time to migrate your code.
+We've created the final location for the BaseClientSideWebPart component - (sp-webpart-base/BaseClientSideWebPart).  We'll leave a copy in the original location (sp-client-preview/BaseClientSideWebPart) for a few weeks before deleting it so you can have some time to migrate your code.  The version in sp-client-preview will not change (at least not much), but the one in sp-webpart-base will.  Be prepared to make more changes on each drop if you are using the newer versions.
 + renderedFromDefaultProperties has been renamed renderedFromPersistedData
 + onPropertyChange(propertyPath: string, newValue: any) has been renamed onPropertyChanged(propertyPath: string, oldValue: any, newValue: any)
 
