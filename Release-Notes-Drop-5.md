@@ -30,7 +30,7 @@ This will update all the packages then optimize the node_modules folder size.
 # What changed in this drop?
 
 ## TypeScript 2
-TypeScript 2 went live, and we've migrated the build tools and the framework over to it.  The converstion went suprisingly smoothly.  TypeScript 2 notes are available here - https://www.typescriptlang.org/docs/release-notes/typescript-2.0.html
+TypeScript 2 went live, and we've migrated the build tools and the framework over to it.  The conversion went surprisingly smoothly.  TypeScript 2 notes are available here - https://www.typescriptlang.org/docs/release-notes/typescript-2.0.html
 
 ## BaseClientSideWebPart
 We've created the final location for the BaseClientSideWebPart component - (sp-webpart-base/BaseClientSideWebPart).  We'll leave a copy in the original location (sp-client-preview/BaseClientSideWebPart) for a few weeks before deleting it so you can have some time to migrate your code.
@@ -75,12 +75,12 @@ We've Upgraded office-ui-fabric-react to 0.52.0 (it appears this was NOT in the 
 
 
 @microsoft/sp-build-web
-•	  Including new "dev-deploy" task for deploying code under development to a private CDN to be shared among colleagues.
-•	  Including new "trust-dev-cert" and "untrust-dev-cert" tasks.
-•	  Updating gulp serve manifests to point to localhost instead of the local hostname.
-•	  Fixing task readme links.
-•	  Improve the error message during manifest validation
-•	  Update CopyTask schema to include the new `shouldFlatten` option
++ Including new "dev-deploy" task for deploying code under development to a private CDN to be shared among colleagues.
++ Including new "trust-dev-cert" and "untrust-dev-cert" tasks.
++ Updating gulp serve manifests to point to localhost instead of the local hostname.
++ Fixing task readme links.
++ Improve the error message during manifest validation
++ Update CopyTask schema to include the new `shouldFlatten` option
 
 ## Generator
 + The knockout template now compiles.
