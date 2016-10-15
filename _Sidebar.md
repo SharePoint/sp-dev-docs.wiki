@@ -14,3 +14,4 @@
   * [Known issues](http://dev.office.com/sharepoint/docs/spfx/web-parts/basics/known-issues)
 * Tech Notes
   * [ServiceScope API](../wiki/Tech-Note:-ServiceScope-API)
+  * [Fetching data for the property pane](../wiki/Async-data-fetch-in-the-property-pane)
