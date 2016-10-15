@@ -74,7 +74,7 @@ We've Upgraded office-ui-fabric-react to 0.52.0 (it appears this was NOT in the 
 + Change baseURL to `https://baseURL` to reduce confusion while debugging
 
 
-@microsoft/sp-build-web
+## sp-build-web
 + Including new "dev-deploy" task for deploying code under development to a private CDN to be shared among colleagues.
 + Including new "trust-dev-cert" and "untrust-dev-cert" tasks.
 + Updating gulp serve manifests to point to localhost instead of the local hostname.
