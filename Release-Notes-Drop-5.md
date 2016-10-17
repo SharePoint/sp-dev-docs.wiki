@@ -18,26 +18,32 @@ Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.2
 
 + "@microsoft/sp-webpart-workbench": "~0.5.0"
 
-2 - Add to package.json beside the references to sp-client-preview
-
-+ "@microsoft/sp-webpart-base": "~0.1.0",
-
-3 - Run `npm update` then `npm prune` then `npm dedupe`  
+2 - Run `npm update` then `npm prune` then `npm dedupe`  
 This will update all the packages then optimize the node_modules folder size.
 
-4 - Run `gulp nuke` to clean up any old build artifacts
+3 - Run `gulp nuke` to clean up any old build artifacts
 
-5 - run `gulp trust-dev-cert` to install and trust a developer certificate on your machine (optional, but recommended)
+4 - run `gulp trust-dev-cert` to install and trust a developer certificate on your machine (optional, but recommended.  You only need to do this once per machine, not once per project)
 
-6 - Run `gulp` to build your updated project
+5 - Run `gulp` to build your updated project
 
 # What changed in this drop?
 
 ## TypeScript 2
 TypeScript 2 went live, and we've migrated the build tools and the framework over to it.  The conversion went surprisingly smoothly.  TypeScript 2 notes are available here - https://www.typescriptlang.org/docs/release-notes/typescript-2.0.html
 
-## BaseClientSideWebPart
-We've created the final location for the BaseClientSideWebPart component - (sp-webpart-base/BaseClientSideWebPart).  We'll leave a copy in the original location (sp-client-preview/BaseClientSideWebPart) for a few weeks before deleting it so you can have some time to migrate your code.  The version in sp-client-preview will not change (at least not much), but the one in sp-webpart-base will.  Be prepared to make more changes on each drop if you are using the newer versions.
+## New BaseClientSideWebPart package location (and some changes)
+We've created the final location for the BaseClientSideWebPart component - (sp-webpart-base/BaseClientSideWebPart).  We'll leave a copy in the original location (sp-client-preview/BaseClientSideWebPart) for a few weeks before deleting it so you can have some time to migrate your code.  The version in sp-client-preview will not change (at least not much), but the one in sp-webpart-base will.  Be prepared to make more changes on each drop if you are using the newer versions.  In the next drop we will make this the default code, but we'll stick with the older implementation as the default for this drop.
+
+### How to use it
+In order to move to the newer implementation, you need to do a few things.
+
++ 1 - Add the package via `npm i @microsoft/sp-webpart-base`
++ 2 - Update the dependencies section of your package.json file to reference it by adding the following after sp-client-base `    "@microsoft/sp-webpart-base":"~0.1.0",`
++ 3 - Update the config.json file in the config folder to add it to the externals section under sp-client-preview `    "@microsoft/sp-webpart-base": "node_modules/@microsoft/sp-webpart-base/dist/sp-webpart-base.js",`
++ 4 - Update your webpart source code to move the import references from @microsoft/sp-client-preview to @microsoft/sp-webpart-base
+
+Changes to the package are as follows
 + renderedFromDefaultProperties has been renamed renderedFromPersistedData
 + onPropertyChange(propertyPath: string, newValue: any) has been renamed onPropertyChanged(propertyPath: string, oldValue: any, newValue: any)
 
