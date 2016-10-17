@@ -38,7 +38,7 @@ We've created the final location for the BaseClientSideWebPart component - (sp-w
 ### How to use it
 In order to move to the newer implementation, you need to do a few things.
 
-+ 1 - Add the package via `npm i --save @microsoft/sp-webpart-base` .  This should update the dependencies section of your package.json file to reference `"@microsoft/sp-webpart-base":"~0.1.0"` in the dependencies section.
++ 1 - Add the package via `npm i --save @microsoft/sp-webpart-base` .  This should update the dependencies section of your package.json file to reference `"@microsoft/sp-webpart-base":"~0.1.0"`.
 
 + 2 - Update the config.json file in the config folder to add it to the externals section under sp-client-preview `    "@microsoft/sp-webpart-base": "node_modules/@microsoft/sp-webpart-base/dist/sp-webpart-base.js",`
 
