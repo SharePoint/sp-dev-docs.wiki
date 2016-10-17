@@ -2,15 +2,13 @@ Ignite is over!  That means we get to make bigger changes in this drop, and we'v
 
 
 # Getting the new bits
-Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.3.0.  To get the latest version, run `npm i -g @microsoft/generator-sharepoint@latest`
+Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.2.1.  To get the latest version, run `npm i -g @microsoft/generator-sharepoint@latest`
 
 # Updating your existing projects
 
 ## Getting your node modules set up correctly
 1 - Open package.json and set the versions of the following packages:
 + "@microsoft/sp-client-base": "~0.4.0",
-
-+ "@microsoft/sp-webpart-base": "~0.1.0",
 
 + "@microsoft/sp-client-preview": "~0.5.0"
 
@@ -20,14 +18,18 @@ Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.3
 
 + "@microsoft/sp-webpart-workbench": "~0.5.0"
 
-2 - Run `npm update` then `npm prune` then `npm dedupe`  
+2 - Add to package.json beside the references to sp-client-preview
+
++ "@microsoft/sp-webpart-base": "~0.1.0",
+
+3 - Run `npm update` then `npm prune` then `npm dedupe`  
 This will update all the packages then optimize the node_modules folder size.
 
-3 - Run `gulp nuke` to clean up any old build artifacts
+4 - Run `gulp nuke` to clean up any old build artifacts
 
-4 - run `gulp trust-dev-cert` to install and trust a developer certificate on your machine (optional, but recommended)
+5 - run `gulp trust-dev-cert` to install and trust a developer certificate on your machine (optional, but recommended)
 
-5 - Run `gulp` to build your updated project
+6 - Run `gulp` to build your updated project
 
 # What changed in this drop?
 
