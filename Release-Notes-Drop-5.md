@@ -25,7 +25,9 @@ This will update all the packages then optimize the node_modules folder size.
 
 3 - Run `gulp nuke` to clean up any old build artifacts
 
-4 - Run `gulp` to build your updated project
+4 - run `gulp trust-dev-cert` to install and trust a developer certificate on your machine (optional, but recommended)
+
+5 - Run `gulp` to build your updated project
 
 # What changed in this drop?
 
@@ -51,6 +53,7 @@ We've Upgraded office-ui-fabric-react to 0.52.0 (it appears this was NOT in the 
 + Added more fields to workbench page context
 + Change redirect logic to point at localhost, rather than hostname
 + Utilize newest version of Office UI Fabric
++ added a new command `gulp trust-dev-cert` that will install a certificate on your dev box to avoid the untrusted warnings / http/https issues that pop up.
 
 
 ## sp-client-preview
@@ -83,5 +86,5 @@ We've Upgraded office-ui-fabric-react to 0.52.0 (it appears this was NOT in the 
 + Update CopyTask schema to include the new `shouldFlatten` option
 
 ## Generator
-+ The knockout template now compiles.
++ The knockout template now compiles.  However there are still issues with the template, as documented [here]  (https://github.com/SharePoint/sp-dev-docs/issues/233).
 
