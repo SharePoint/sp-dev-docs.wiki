@@ -53,7 +53,7 @@ We've Upgraded office-ui-fabric-react to 0.52.0 (it appears this was NOT in the 
 + Added more fields to workbench page context
 + Change redirect logic to point at localhost, rather than hostname
 + Utilize newest version of Office UI Fabric
-+ added a new command `gulp trust-dev-cert` that will install a certificate on your dev box to avoid the untrusted warnings / http/https issues that pop up.
++ Added a new command `gulp trust-dev-cert` that will install a certificate on your dev box to avoid the untrusted warnings or possible http/https issues
 + There is also a corresponding `gulp untrust-dev-cert` to remove the certificate.
 
 
