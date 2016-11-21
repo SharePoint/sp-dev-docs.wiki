@@ -90,3 +90,5 @@ Removing the SPPageContextInfo window variable and augmenting the PageContext cl
 Introducing decorators to make it clear what methods and classes should be virtual and sealed.
 
 We've given a bunch of thought around versioning and serializing and deserializing webpart data.  There will be some updated APIs to help with this.
+
+Updating and documenting how to do common build extensibility scenarios (like controlling webpack)
