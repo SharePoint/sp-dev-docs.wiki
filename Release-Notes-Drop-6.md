@@ -42,7 +42,7 @@ There are three main things that were tweaked in this drop, mostly around how th
 
 1 - There are specific calls to show the property pane `openPropertyPane`, and to refresh it `refreshPropertyPane`.  Use these rather than the previous `congfigureStart`
 
-2 - When creating custom fields in the property pane, you can now pass a context object in.  When onDispose and onRender area called, we will pass that context object to you.  Should make it easier to create generic field code that can be used on more than one field, rather than having to hard code the field property in the OnRender method itself.
+2 - When creating custom fields in the property pane, you can now pass a context object in.  When onDispose and onRender are called, we will pass that context object to you.  Should make it easier to create generic field code that can be used on more than one field, rather than having to hard code the field property in the OnRender method itself.
 
 3 - We've also done a bunch of general cleanup in the sp-webpart-base package to the point where it makes sense to make it the new default.  We'll remove the previous logic from sp-client-preview in the next drop.
 
