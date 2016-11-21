@@ -38,9 +38,12 @@ This will update all the packages then optimize the node_modules folder size.
 5 - Run `gulp` to build your updated project
 
 # What changed in this drop?
-There are two main things that were tweaked in this drop, mostly around how the property pane is handled
+There are three main things that were tweaked in this drop, mostly around how the property pane is handled
+
 1 - There are specific calls to show the property pane `openPropertyPane`, and to refresh it `refreshPropertyPane`.  Use these rather than the previous `congfigureStart`
+
 2 - When creating custom fields in the property pane, you can now pass a context object in.  When onDispose and onRender area called, we will pass that context object to you.  Should make it easier to create generic field code that can be used on more than one field, rather than having to hard code the field property in the OnRender method itself.
+
 3 - We've also done a bunch of general cleanup in the sp-webpart-base package to the point where it makes sense to make it the new default.  We'll remove the previous logic from sp-client-preview in the next drop.
 
 ## sp-webpart-base
