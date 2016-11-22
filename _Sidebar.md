@@ -7,7 +7,7 @@
   * [Release Notes Drop 3](../wiki/Release-Notes-Drop-3)
   * [Release Notes Drop 4 and MDL2](../wiki/Release-Notes-Drop-4-and-MDL2)
   * [Release Notes Drop 5](../wiki/Release-Notes-Drop-5)
-  * [Release Notes Drop 5](../wiki/Release-Notes-Drop-6)
+  * [Release Notes Drop 6](../wiki/Release-Notes-Drop-6)
 
 * Getting Started
   * [See dev.office.com/sharepoint](http://dev.office.com/sharepoint/docs/spfx/web-parts/get-started/build-a-hello-world-web-part)
