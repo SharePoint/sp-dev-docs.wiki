@@ -39,7 +39,7 @@ This will update all the packages then optimize the node_modules folder size.
 
 5 - Edit your config\tslint.json file and remove the last line (`"a11y-role": true`) and make sure there is no trailing comma left on the line above
 
-6 - Edit your src\webparts\WebPartName.manifest.json file, and add an entry `"alias": "WebPartNameGoesHere",` before componentType.  Clearly, you should replace that with the right alias name.
+6 - Edit your src\webparts\WebPartName.manifest.json file, and add an entry `"alias": "WebPartNameGoesHere",` before componentType.  Clearly, you should replace that with the right alias name. This name is used in things like telemetry and logging.
 
 7 - Run `gulp` to build your updated project
 
