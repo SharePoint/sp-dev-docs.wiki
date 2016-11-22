@@ -8,21 +8,23 @@ Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.2
 
 ## Getting your node modules set up correctly
 1 - Open package.json and set the versions of the following packages:
-+ "@microsoft/sp-client-base": "~0.5.0",
++ "@microsoft/sp-client-base": "~0.5.1",
 
-+ "@microsoft/sp-build-web": "~0.8.0",
++ "@microsoft/sp-build-web": "~0.8.1",
 
-+ "@microsoft/sp-module-interfaces": "~0.5.0",
++ "@microsoft/sp-client-preview": "~0.7.1"
 
-+ "@microsoft/sp-webpart-workbench": "~0.6.0"
++ "@microsoft/sp-module-interfaces": "~0.5.1",
+
++ "@microsoft/sp-webpart-workbench": "~0.6.1"
 
 if you are referencing sp-webpart-base
-+ "@microsoft/sp-webpart-base": "~0.2.0"
++ "@microsoft/sp-webpart-base": "~0.2.1"
 
 2 - If you are only using the WebPart components from sp-client-preview, you should remove the reference to it from
     package.json and config.json.  These next steps were copied from the Drop 5 notes.
 
-+ i - Add the package via `npm i --save @microsoft/sp-webpart-base` .  This should update the dependencies section of your package.json file to reference `"@microsoft/sp-webpart-base":"~0.2.0"`.
++ i - Add the package via `npm i --save @microsoft/sp-webpart-base` .  This should update the dependencies section of your package.json file to reference `"@microsoft/sp-webpart-base":"~0.2.1"`.
 
 + ii - Update the config.json file in the config folder to add it to the externals section under sp-client-preview `    "@microsoft/sp-webpart-base": "node_modules/@microsoft/sp-webpart-base/dist/sp-webpart-base.js",`
 
