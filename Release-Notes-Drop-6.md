@@ -28,7 +28,7 @@ if you are referencing sp-webpart-base
 
 + iii - Update your webpart source code to move the import references from @microsoft/sp-client-preview to @microsoft/sp-webpart-base
 
-2 - Run `npm update` then `npm prune` then `npm dedupe`  
+2 - delete your NodeModules folder and run `npm i`  
 This will update all the packages then optimize the node_modules folder size.
 
 3 - Run `gulp clean` to clean up any old build artifacts
@@ -76,7 +76,7 @@ Added `openPropertyPane: () => void`
 Added `refreshPropertyPane: () => void`
 
 ### class LegacyEnvironment
-Added the class itself
+Added the class itself.  Note that you shouldn't really use this class.  We added it for this drop to support the deprecation of the Environment variable on IWebPartContext.  You should instead `import{Environment} from '@microsoft/sp-client-base'` and then reference Environment.Type
 
 Added `public type: EnvironmentType`
 
@@ -84,6 +84,10 @@ Added `public type: EnvironmentType`
 Switched to use sp-webpart-base as the main webpart API
 
 Fixed the known Knockout issues
+                
+@microsoft/sp-client-base::PageContext replaced with @microsoft/sp-page-context::PageContext
+@microsoft/sp-client-base ODataTypes replaced with @microsoft/sp-odata-types ODataTypes
+
 
 # What's coming up?
 Reworking HttpClient, removing it from sp-client-preview and creating it's own top level package
