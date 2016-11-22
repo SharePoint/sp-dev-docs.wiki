@@ -33,11 +33,15 @@ if you are referencing sp-webpart-base
 2 - delete your NodeModules folder and run `npm i`  
 This will update all the packages then optimize the node_modules folder size.
 
-3 - Run `gulp clean` to clean up any old build artifacts
+3 - Run `gulp nuke` to clean up any old build artifacts
 
 4 - run `gulp trust-dev-cert` to install and trust a developer certificate on your machine (optional, but recommended.  You only need to do this once per machine, not once per project)
 
-5 - Run `gulp` to build your updated project
+5 - Edit your config\tslint.json file and remove the last line (`"a11y-role": true`) and make sure there is no trailing comma left on the line above
+
+6 - Edit your src\webparts\WebPartName.manifest.json file, and add an entry `"alias": "WebPartNameGoesHere",` before componentType.  Clearly, you should replace that with the right alias name.
+
+7 - Run `gulp` to build your updated project
 
 # What changed in this drop?
 There are three main things that were tweaked in this drop, mostly around how the property pane is handled
