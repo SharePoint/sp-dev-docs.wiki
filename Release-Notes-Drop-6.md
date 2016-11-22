@@ -2,7 +2,7 @@ Wow, it's been a while since we've updated the drop.  We've been working a bunch
 
 
 # Getting the new bits
-Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.2.2.  To get the latest version, run `npm i -g @microsoft/generator-sharepoint@latest`
+Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.3.2.  To get the latest version, run `npm i -g @microsoft/generator-sharepoint@latest`
 
 # Updating your existing projects
 
