@@ -86,6 +86,27 @@ Added the class itself.  Note that you shouldn't really use this class.  We adde
 
 Added `public type: EnvironmentType`
 
+Here is how the new code looks.
+
+Import `Environment` and `EnvironmentType` from sp-client-base:
+
+```
+import {
+  Environment,
+  EnvironmentType
+} from '@microsoft/sp-client-base'
+```
+
+Then in your code, you can use the following to check if local or SharePoint, which is the same as earlier except that it is no longer part of the context:
+
+```
+if(Environment.type == EnvironmentType.Local) {
+    alert('local');
+} else if(Environment.type == EnvironmentType.SharePoint) {
+  alert('SharePoint');
+}
+```
+
 ## Yeoman Generator
 Switched to use sp-webpart-base as the main webpart API
 
