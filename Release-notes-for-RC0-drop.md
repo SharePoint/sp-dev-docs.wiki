@@ -4,7 +4,7 @@ However, there are a few things that cropped up at the last minute that will nee
 + There are a few issues with classic pages.  First - the serialization format is going to change, so webparts you configure today will probably break.  Note that your webpart code won't need to change, only that you will need to delete the webpart and recreate it.  Additionally, we are removing the need to have a webpart file in the package.  The Yeoman generator is currently still adding the webpart to the app package.  This will be removed shortly.  
 
 # Should you get the new bits yet?
-We're doing this drop a bit differently.  In the past we've gone out of our way to make sure that webparts work from one build to the next, and because of this, we've generally waited until all of the service was updated before releasing the code on NPM / making an announcement.  However we've had to make some breaking changes this time due to the scope of the changes.  Here's what you can do to get started.
+We're doing this drop a bit differently.  In the past we've gone out of our way to make sure that webparts work from one build to the next, and because of this, we've generally waited until all of the service was updated before releasing the code on NPM / making an announcement.  However we've had to make some breaking changes this time due to the scope of the changes.  The updates should start rolling across the service on Dec 13th, and should be finished by the end of that week. Here's what you can do to get started.
 
 + You can grab the latest code from npm right away and build and test locally.
 + You can also take a look at the workbench in your service (now conveniently located at sites/_layouts/15/workbench.aspx) without gulp serve running.  If there is a nice UI saying "run gulp serve", you are on the RC0 release.  Grab the code and start coding.  If it has the old message popping up, you are not on the RC0 release.
@@ -102,16 +102,22 @@ import { assert } from 'chai';
 
 ## update your webpart code
 + 'protected get propertyPaneSettings(): IPropertyPaneSettings' should now be 'protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration '
-+ 
++ Take a look at the updated page context variable (this.context).  Some functionality you may have been using has been moved around.  Things like updating the refreshing pane have shifted a bit.
++ The move to @types might make things a bit tricky with duplicate typings showing up.  You'll want to remove the older typings that were added via tsd and them via npm i @types/typenamehere --save
++ The HttpContext has changed a bit, moving packages (@microsoft/sp-http) and names (now SPHttpContext).  We've also introduced the notion of configurations, so you'll need to pass one of those in.  The lab that connects to SharePoint should be updated to show to do this, but in case the update hasn't made it to the site yet, do something the following:
+
+    `import {SPHttpClient, SPHttpClientConfigurations} from '@microsoft/sp-http';`
+
+    `return this.context.spHttpClient.get(this.context.pageContext.web.absoluteUrl + '/_api/web/lists?$filter=Hidden eq false', SPHttpClientConfigurations.v1)`
 
 ## rebuild
 + Run `gulp clean` to clean up any old build artifacts
 
 + Run `gulp` to build your updated project
-
+ 
 # What changed in this drop?
-Quite a few changes in this drop.  We've stripped all of the @alpha and @internal classes and functions out of the d.ts files.  It should be much less confusing knowing what is safe to call.
-We've also migrated from typings to @types for the typescript typings, and introduced decorators to help describe our interfaces to support things like virtual, sealed and override
+Quite a few changes in this drop.  
+We've migrated from typings to @types for the typescript typings, and introduced decorators to help describe our interfaces to support things like virtual, sealed and override
 
 
 ## sp-client-base package
