@@ -1,7 +1,16 @@
-Here is the RC0 drop.  As far as we are aware, this is what the final release will look like.  The classes are in the final packages, the APIs are in the right classes, the serialization model is fleshed out, etc.  As far as we know, there should not be breaking changes from now on.
+Here is the RC0 drop.  As far as we are aware, this is pretty much what the final release will look like.  The classes are in the final packages, the APIs are in the right classes, the serialization model is fleshed out, etc.  As far as we know, there should not be breaking changes from now on.
 However, there are a few things that cropped up at the last minute that will need to be fixed before we hit GA (General Availability)
 + The internal and alpha APIs are still showing up.  The intellisense should show that they are internal/alpha.  Don't use them.  They will be removed soon.
 + There are a few issues with classic pages.  First - the serialization format is going to change, so webparts you configure today will probably break.  Note that your webpart code won't need to change, only that you will need to delete the webpart and recreate it.  Additionally, we are removing the need to have a webpart file in the package.  The Yeoman generator is currently still adding the webpart to the app package.  This will be removed shortly.  
+
+# Should you get the new bits yet?
+We're doing this drop a bit differently.  In the past we've gone out of our way to make sure that webparts work from one build to the next, and because of this, we've generally waited until all of the service was updated before releasing the code on NPM / making an announcement.  However we've had to make some breaking changes this time due to the scope of the changes.  Here's what you can do to get started.
+
++ You can grab the latest code from npm right away and build and test locally.
++ You can also take a look at the workbench in your service (now conveniently located at sites/_layouts/15/workbench.aspx) without gulp serve running.  If there is a nice UI saying "run gulp serve", you are on the RC0 release.  Grab the code and start coding.  If it has the old message popping up, you are not on the RC0 release.
++ If your webpart starts failing, you've probably been upgraded.  Grab the RC0 release and start coding.
+
+We're working on getting all of the documentation updated and rolled out.  This may lag a bit.  If you see references to sp-module-loader or sp-client-preview, chances are that update is pending and should be released soon.  If you are seeing references to sp-loader, sp-webpart-base and sp-http, that content has been upgraded.  If you see anything strange or have any questions that can't be answered in 140 characters, log an issue in the issues list on this github.
 
 # Getting the new bits
 Make sure that your `@microsoft/generator-sharepoint` npm package is version 0.4.0.  To get the latest version, run `npm i -g @microsoft/generator-sharepoint@latest`
