@@ -141,7 +141,7 @@ You should really no longer need this package for most work, as we've pulled all
 + removed IWebPartData (this has been updated with the IHtmlProperties class.  Updated version is in sp-webpart-base)
 
 ## sp-core-library package
-This is a new package that contains core functionality 
+This is a new package that contains library functions that enable the framework's core functionality
 + Added DisplayMode (edit, display)
 + Added EnvironmentType (Information about the current environment the code is running in)
 + Added Guid 
