@@ -108,7 +108,7 @@ import { assert } from 'chai';
 + The move to @types might make things a bit tricky with duplicate typings showing up.  You'll want to remove the older typings that were added via tsd and them via npm i @types/typenamehere --save
 + The HttpContext has changed a bit, moving packages (@microsoft/sp-http) and names (now SPHttpContext).  We've also introduced the notion of configurations, so you'll need to pass one of those in.  The lab that connects to SharePoint should be updated to show to do this, but in case the update hasn't made it to the site yet, do something the following:
 
-    `import {SPHttpClient, SPHttpClientConfigurations} from '@microsoft/sp-http';`
+    `import { SPHttpClient } from '@microsoft/sp-http';`
 
     `return this.context.spHttpClient.get(this.context.pageContext.web.absoluteUrl + '/_api/web/lists?$filter=Hidden eq false', SPHttpClient.configurations.v1)`
 
