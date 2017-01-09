@@ -110,7 +110,7 @@ import { assert } from 'chai';
 
     `import {SPHttpClient, SPHttpClientConfigurations} from '@microsoft/sp-http';`
 
-    `return this.context.spHttpClient.get(this.context.pageContext.web.absoluteUrl + '/_api/web/lists?$filter=Hidden eq false', SPHttpClientConfigurations.v1)`
+    `return this.context.spHttpClient.get(this.context.pageContext.web.absoluteUrl + '/_api/web/lists?$filter=Hidden eq false', SPHttpClient.configurations.v1)`
 
 ## rebuild
 + Run `gulp clean` to clean up any old build artifacts
