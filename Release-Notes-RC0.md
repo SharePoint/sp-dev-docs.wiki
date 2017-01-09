@@ -87,8 +87,8 @@ We've changed the way we handle the some property types.  Most people weren't us
 + don't forget that you'll need a , on the preceeding line.
 
 
-## Update NodeModules
-+ delete your NodeModules folder and run `npm i`  
+## Update node_modules
++ delete your node_modules folder and run `npm i`  
 
 + This will update all the packages then optimize the node_modules folder size.
 
@@ -108,9 +108,9 @@ import { assert } from 'chai';
 + The move to @types might make things a bit tricky with duplicate typings showing up.  You'll want to remove the older typings that were added via tsd and them via npm i @types/typenamehere --save
 + The HttpContext has changed a bit, moving packages (@microsoft/sp-http) and names (now SPHttpContext).  We've also introduced the notion of configurations, so you'll need to pass one of those in.  The lab that connects to SharePoint should be updated to show to do this, but in case the update hasn't made it to the site yet, do something the following:
 
-    `import { SPHttpClient } from '@microsoft/sp-http';`
+    `import {SPHttpClient, SPHttpClientConfigurations} from '@microsoft/sp-http';`
 
-    `return this.context.spHttpClient.get(this.context.pageContext.web.absoluteUrl + '/_api/web/lists?$filter=Hidden eq false', SPHttpClient.configurations.v1)`
+    `return this.context.spHttpClient.get(this.context.pageContext.web.absoluteUrl + '/_api/web/lists?$filter=Hidden eq false', SPHttpClientConfigurations.v1)`
 
 ## rebuild
 + Run `gulp clean` to clean up any old build artifacts
@@ -120,11 +120,11 @@ import { assert } from 'chai';
 # What changed in this drop?
 Quite a few changes in this drop.  
 We've migrated from typings to @types for the typescript typings, and introduced decorators to help describe our interfaces to support things like virtual, sealed and override
-
+We've renamed the .spapp extension to .sppkg when you build your package
 
 ## sp-client-base package
 + removed a large number of internal interfaces
-+ removed HttpClient and all it's related classes. (sp-http has updated versions)
++ removed HttpClient and all its related classes. (sp-http has updated versions)
 + removed the Compare class
 + removed CultureInfo class (sp-page-context has an updated version)
 + removed IOData* classes (sp-odata-types has updated versions)
@@ -182,7 +182,7 @@ This contains most of the manifest definition code
 + Marked IODataUser as public
 
 ## sp-page-context package
-This package (and it's classes) now contain the majority of the information that was previously in the spPageContextInfo object.  the spPageContextInfo window variable will be going away.  You should interact with the page context object to get the relevant information.
+This package (and its classes) now contain the majority of the information that was previously in the spPageContextInfo object.  the spPageContextInfo window variable will be going away.  You should interact with the page context object to get the relevant information.
 + Added SPPermission class
 
 ### SpListItem class
@@ -300,7 +300,7 @@ We've changed how the value-added properties are handled.  In the past, you woul
       return {
         'imageSource': {isImageSource: true},
         'captionText': {isHtmlString: true},
-        'targetUrl': {is}
+        'targetUrl': {isLink: true}
       };
     }
 
