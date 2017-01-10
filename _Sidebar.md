@@ -1,6 +1,6 @@
 * [SharePoint Framework](../wiki/Home)
   * [Why SPFx?](../wiki/Why-SPFx)
-  * [API Docs](https://dev.office.com/sharepoint/reference/spdx/sp-webpart-base-module)
+  * [API Docs](https://dev.office.com/sharepoint/reference/spdx/internal-modules)
 * Release Notes
   * [Release Notes Drop 1](../wiki/Drop-1)
   * [Release Notes Drop 2](../wiki/Release-Notes-Drop-2)
