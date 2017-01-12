@@ -1,5 +1,5 @@
 ## Extending webpack in the build pipeline used in SPFX
-As part of the SPFX tooling, we have tried to stick closely to using common open source tooling.  We've wrapped some of it up into a build pipeline that we use internally, and have published it to github (https://github.com/Microsoft/web-build-tools).  One common request that has been made is to extend the webpack step of the build.  Here's how to do this.
+As part of the SPFX tooling, we have tried to stick closely to using common open source tooling.  We've wrapped some of it up into a build pipeline that we use internally, and have [published it to GitHub] (https://github.com/Microsoft/web-build-tools).  One common request that has been made is to extend the webpack step of the build.  Here's how to do this.
 ### using the Markdown-loader package
 As an example, let's use the markdown-loader package available here (https://www.npmjs.com/package/markdown-loader).  It's a library that allows you to reference an .md file and output it as HTML.
 #### Step 1 - grab the package
