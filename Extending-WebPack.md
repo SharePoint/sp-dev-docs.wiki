@@ -14,10 +14,11 @@ There are a number of useful loaders:
 Writing loaders is a straightforward process which is [documented here](https://webpack.github.io/docs/loaders.html#writing-a-loader).
 
 ### Using the Markdown-loader package
-As an example, let's use the markdown-loader package available here (https://www.npmjs.com/package/markdown-loader).  It's a library that allows you to reference an .md file and output it as HTML.
-#### Step 1 - grab the package
+As an example, let's use the [markdown-loader package](https://www.npmjs.com/package/markdown-loader).  It's a loader which allows you to reference an .md file and output it as HTML.
+
+#### Step 1 - Install the package
 Let's reference markdown-loader in our project.
-` npm i --save markdown-loader `
+`npm i --save markdown-loader `
 #### Step 2 - set up webpack 
 In the documentation of markdown-loader, it shows how to extend the webpack configuration. 
 
