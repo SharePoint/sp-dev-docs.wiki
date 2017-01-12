@@ -85,9 +85,9 @@ Create a file `copy-static-assets.json` in the `config` directory to tell the bu
 }
 ```
 
-This says "copy everything in the source directory with a .md extension to the lib directory, and keep the same directory structure.
+This says "copy everything in the source directory with a .md extension to the lib directory, and keep the same directory structure."
 
-Next, clean up your require statement to look like
+Next, clean up your require statement to look like:
 
 ```TypeScript
 const html: string = require("./readme.md");
