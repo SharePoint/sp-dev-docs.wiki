@@ -51,35 +51,38 @@ build.configureWebpack.mergeConfig({
 Notice that we simply push the loader config onto the list of existing loaders in the toolchain. It's important to ensure that your `additionalConfiguration` function ends with the `return generatedConfiguration` line, as this function allows you to completely replace the Webpack configuration. Completely replacing the Webpack configuration is not recommended except in very advanced scenarios, however.
 
 #### Step 3 - update your code
-Create a file (say readme.md) in your src/webparts/helloworld folder (or whatever your folder name is) with some markdown in it.
-Next, add the following require line at the top of you HelloWorldWebPart.ts file after your imports statements
+Create a file (say `readme.md`) in your `src/webparts/helloworld` folder (or whatever your folder name is) with some markdown in it.
+
+Next, add the following require line at the top of you `HelloWorldWebPart.ts` file after your imports statements
 
 
-`
-var html : any = require("../../../src/webparts/helloworld/readme.md");
-`
+```TypeScript
+const html : string = require("../../../src/webparts/helloworld/readme.md");
+```
 
 and reference it in your render method:
 
-    public render(): void {
-
-        this.domElement.innerHTML = html;
-
-    }
+``` TypeScript
+public render(): void {
+  this.domElement.innerHTML = html;
+}
+```
 
 
 #### Step 4 - go!
 run `gulp serve` and see your new part in action.
 
 #### Step 5 - one more thing
-So that require statement is pretty ugly.  Webpack will look in the dist folder for the file, but by default .md files don't get copied to the dist folder, meaning we need to create a rather ugly relative path.  There is a better way though.
+So that require statement is pretty ugly. Webpack will look in the dist folder for the file, but by default `.md` files don't get copied to the dist folder, meaning we need to create a rather ugly relative path.  There is a better way though.
 
 Create a file *pre-copy.json* in the config directory.  This will tell the build system to do some copying of files during the build phase.  The contents of the file should been
 
-    {
-        "copyTo":{"lib":["src/**/*.md"]},
-        "shouldFlatten": false
-    }
+```JSON
+{
+  "copyTo":{"lib":["src/**/*.md"]},
+  "shouldFlatten": false
+}
+```
 
 This says "copy everything in the source directory with a .md extension to the lib directory, and keep the same directory structure.
 
