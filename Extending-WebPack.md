@@ -4,7 +4,7 @@ As part of the SPFX tooling, we have tried to stick closely to using common open
 ## What is a [Webpack loader](https://webpack.github.io/docs/loaders.html)?
 There are many cases where one would like to import and utilize a non-JavaScript resource during development, typically this is done with images or templates. A [Webpack loader](https://webpack.github.io/docs/loaders.html) will convert the resource into something that can be utilized by your JS application. For example, a Markdown template may be compiled and converted to a text string, while a image resource may be converted to Base64 or the `require()` statement might return a path to that particular file.
 
-There are a number of useful loaders:
+There are a number of useful loaders, several of which are already used by the standard SPFx webpack configuration:
 * `css-loader`
 * `html-loader`
 * `markdown-loader`
@@ -42,12 +42,14 @@ build.configureWebpack.mergeConfig({
     generatedConfiguration.module.loaders.push([ 
       { test: /\.md$/, loader: "html!markdown" } 
     ]); 
+
     return generatedConfiguration; 
   } 
 });
 ```
 
-Notice that we simply push the loader config onto the list of existing loaders in the toolchain.
+Notice that we simply push the loader config onto the list of existing loaders in the toolchain. It's important to ensure that your `additionalConfiguration` function ends with the `return generatedConfiguration` line, as this function allows you to completely replace the Webpack configuration. Completely replacing the Webpack configuration is not recommended except in very advanced scenarios, however.
+
 #### Step 3 - update your code
 Create a file (say readme.md) in your src/webparts/helloworld folder (or whatever your folder name is) with some markdown in it.
 Next, add the following require line at the top of you HelloWorldWebPart.ts file after your imports statements
