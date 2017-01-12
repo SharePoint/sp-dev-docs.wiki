@@ -72,26 +72,25 @@ public render(): void {
 #### Step 4 - Go!
 run `gulp serve` and see your new part in action.
 
-#### Step 5 - One more thing
-So that require statement is pretty ugly. Webpack will look in the lib folder for the file, but by default `.md` files don't get copied to the lib folder, meaning we need to create a rather ugly relative path.  There is a better way though.
+#### Step 5 - one more thing
+So that require statement is pretty ugly. Webpack will look in the `lib` folder for the file, but by default `.md` files don't get copied to the `lib` folder, meaning we need to create a rather ugly relative path. There is a better way though.
 
-Create a file *pre-copy.json* in the config directory.  This will tell the build system to do some copying of files during the build phase.  The contents of the file should be:
+Create a file `copy-static-assets.json` in the `config` directory to tell the build system to copy some additional files from `src` to `lib`. By default, this build task copies files with extensions that the default SPFx Webpack configuration understands (like `png` and `json`), so we just need to tell it to also copy `md` files.
 
 ```JSON
 {
-  "copyTo": {
-    "lib": ["src/**/*.md"]
-  },
-  "shouldFlatten": false
+  "includeExtensions": [
+    "md"
+  ]
 }
 ```
 
-This says: "copy everything in the source directory with a .md extension to the lib directory, and keep the same directory structure."
+This says "copy everything in the source directory with a .md extension to the lib directory, and keep the same directory structure.
 
-Next, simplify the require statement to:
+Next, clean up your require statement to look like
 
-```typescript
-var html : any = require("./readme.md");
+```TypeScript
+const html: string = require("./readme.md");
 ```
-`CTRL+C` any running gulp serve task and rebuild (`gulp serve`) your project again.  You should see a readme.md file in your `lib` directory under `webparts\helloworld`.
 
+`ctrl+c` any running `gulp serve` task and rebuild (`gulp serve`) your project again. You should see a `readme.md` file in your lib directory under `webparts\helloworld`.
