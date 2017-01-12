@@ -1,8 +1,8 @@
-## Extending webpack in the build pipeline used in SPFX
+## Extending Webpack in the build pipeline used in SPFX
 As part of the SPFX tooling, we have tried to stick closely to using common open source tooling.  We've wrapped some of it up into a build pipeline that we use internally, and have [published it to GitHub] (https://github.com/Microsoft/web-build-tools).  One common request that has been made is to extend the [Webpack](https://webpack.github.io/) step of the build.
 
-## What is a [WebPack loader](https://webpack.github.io/docs/loaders.html)?
-There are many cases where one would like to import and utilize a non-JavaScript resource during development, typically this is done with images or templates. A [WebPack loader](https://webpack.github.io/docs/loaders.html) will convert the resource into something that can be utilized by your JS application. For example, a Markdown template may be compiled and converted to a text string, while a image resource may be converted to Base64 or the `require()` statement might return a path to that particular file.
+## What is a [Webpack loader](https://webpack.github.io/docs/loaders.html)?
+There are many cases where one would like to import and utilize a non-JavaScript resource during development, typically this is done with images or templates. A [Webpack loader](https://webpack.github.io/docs/loaders.html) will convert the resource into something that can be utilized by your JS application. For example, a Markdown template may be compiled and converted to a text string, while a image resource may be converted to Base64 or the `require()` statement might return a path to that particular file.
 
 There are a number of useful loaders:
 * `css-loader`
@@ -19,8 +19,8 @@ As an example, let's use the [markdown-loader package](https://www.npmjs.com/pac
 #### Step 1 - Install the package
 Let's reference markdown-loader in our project.
 `npm i --save markdown-loader `
-#### Step 2 - Configure WebPack 
-In the documentation of markdown-loader, it shows how to extend the webpack configuration. 
+#### Step 2 - Configure Webpack 
+In the documentation of markdown-loader, it shows how to extend the Webpack configuration. 
 
 ```JavaScript
 {
