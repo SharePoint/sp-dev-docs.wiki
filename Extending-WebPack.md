@@ -72,7 +72,7 @@ public render(): void {
 #### Step 4 - Go!
 run `gulp serve` and see your new part in action.
 
-#### Step 5 - one more thing
+#### Step 5 - One more thing!
 So that require statement is pretty ugly. Webpack will look in the `lib` folder for the file, but by default `.md` files don't get copied to the `lib` folder, meaning we need to create a rather ugly relative path. There is a better way though.
 
 Create a file `copy-static-assets.json` in the `config` directory to tell the build system to copy some additional files from `src` to `lib`. By default, this build task copies files with extensions that the default SPFx Webpack configuration understands (like `png` and `json`), so we just need to tell it to also copy `md` files.
