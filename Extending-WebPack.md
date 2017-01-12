@@ -19,7 +19,7 @@ As an example, let's use the [markdown-loader package](https://www.npmjs.com/pac
 #### Step 1 - Install the package
 Let's reference markdown-loader in our project.
 `npm i --save markdown-loader `
-#### Step 2 - set up webpack 
+#### Step 2 - Configure WebPack 
 In the documentation of markdown-loader, it shows how to extend the webpack configuration. 
 
 
@@ -40,25 +40,18 @@ In the documentation of markdown-loader, it shows how to extend the webpack conf
 
  Here's how to do that in the SPFX toolchain:
 
-Edit the gulpfile.js and add the following code right before build.initialize(gulp);
+Edit the gulpfile.js and add the following code right before `build.initialize(gulp);`:
 
-
-    build.configureWebpack.mergeConfig({ 
-
-        additionalConfiguration: (generatedConfiguration) => { 
-
-            generatedConfiguration.module.loaders.push([ 
-
-                { test: /\.md$/, loader: "html!markdown" } 
-
-            ]); 
-
-            return generatedConfiguration; 
-
-        } 
-
-    });
-
+```javascript
+build.configureWebpack.mergeConfig({ 
+  additionalConfiguration: (generatedConfiguration) => { 
+    generatedConfiguration.module.loaders.push([ 
+      { test: /\.md$/, loader: "html!markdown" } 
+    ]); 
+    return generatedConfiguration; 
+  } 
+});
+```
 
 Notice that we simply push the loader config onto the list of existing loaders in the toolchain.
 #### Step 3 - update your code
