@@ -22,25 +22,19 @@ Let's reference markdown-loader in our project.
 #### Step 2 - Configure WebPack 
 In the documentation of markdown-loader, it shows how to extend the webpack configuration. 
 
-
-    {
-
-        module: {
-
-            loaders: [
-
-                { test: /\.md$/, loader: "html!markdown" },
-
-            ]
-
-        }
-
-    }
-
+```JavaScript
+{
+  module: {
+    loaders: [
+      { test: /\.md$/, loader: "html!markdown" }
+    ]
+  }
+}
+```
 
  Here's how to do that in the SPFX toolchain:
 
-Edit the gulpfile.js and add the following code right before `build.initialize(gulp);`:
+Edit the `gulpfile.js` and add the following code right before `build.initialize(gulp);`:
 
 ```javascript
 build.configureWebpack.mergeConfig({ 
