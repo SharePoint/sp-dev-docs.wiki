@@ -1,0 +1,88 @@
+## Extending webpack in the build pipeline used in SPFX
+As part of the SPFX tooling, we have tried to stick closely to using common open source tooling.  We've wrapped some of it up into a build pipeline that we use internally, and have published it to github (https://github.com/Microsoft/web-build-tools).  One common request that has been made is to extend the webpack step of the build.  Here's how to do this.
+### using the Markdown-loader package
+As an example, let's use the markdown-loader package available here (https://www.npmjs.com/package/markdown-loader).  It's a library that allows you to reference an .md file and output it as HTML.
+#### Step 1 - grab the package
+Let's reference markdown-loader in our project.
+` npm i --save markdown-loader `
+#### Step 2 - set up webpack 
+In the documentation of markdown-loader, it shows how to extend the webpack configuration. 
+
+
+    {
+
+        module: {
+
+            loaders: [
+
+                { test: /\.md$/, loader: "html!markdown" },
+
+            ]
+
+        }
+
+    }
+
+
+ Here's how to do that in the SPFX toolchain:
+
+Edit the gulpfile.js and add the following code right before build.initialize(gulp);
+
+
+    build.configureWebpack.mergeConfig({ 
+
+        additionalConfiguration: (generatedConfiguration) => { 
+
+            generatedConfiguration.module.loaders.push([ 
+
+                { test: /\.md$/, loader: "html!markdown" } 
+
+            ]); 
+
+            return generatedConfiguration; 
+
+        } 
+
+    });
+
+
+Notice that we simply push the loader config onto the list of existing loaders in the toolchain.
+#### Step 3 - update your code
+Create a file (say readme.md) in your src/webparts/helloworld folder (or whatever your folder name is) with some markdown in it.
+Next, add the following require line at the top of you HelloWorldWebPart.ts file after your imports statements
+
+
+`
+var html : any = require("../../../src/webparts/helloworld/readme.md");
+`
+
+and reference it in your render method:
+
+    public render(): void {
+
+        this.domElement.innerHTML = html;
+
+    }
+
+
+#### Step 4 - go!
+run `gulp serve` and see your new part in action.
+
+#### Step 5 - one more thing
+So that require statement is pretty ugly.  Webpack will look in the dist folder for the file, but by default .md files don't get copied to the dist folder, meaning we need to create a rather ugly relative path.  There is a better way though.
+
+Create a file *pre-copy.json* in the config directory.  This will tell the build system to do some copying of files during the build phase.  The contents of the file should been
+
+    {
+        "copyTo":{"lib":["src/**/*.md"]},
+        "shouldFlatten": false
+    }
+
+This says "copy everything in the source directory with a .md extension to the lib directory, and keep the same directory structure.
+
+Next, clean up your require statement to look like
+
+    var html : any = require("./readme.md");
+
+ctrl-c any running gulp serve task and rebuild (`gulp serve`) your project again.  You should see a readme.md file in your lib directory under webparts\helloworld
+
