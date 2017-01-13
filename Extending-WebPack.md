@@ -5,10 +5,8 @@ As part of the SPFX tooling, we have tried to stick closely to using common open
 There are many cases where one would like to import and utilize a non-JavaScript resource during development, typically this is done with images or templates. A [Webpack loader](https://webpack.github.io/docs/loaders.html) will convert the resource into something that can be utilized by your JS application. For example, a Markdown template may be compiled and converted to a text string, while a image resource may be converted to Base64 or the `require()` statement might return a path to that particular file.
 
 There are a number of useful loaders, several of which are already used by the standard SPFx webpack configuration:
-* `css-loader`
 * `html-loader`
-* `markdown-loader`
-* `sass-loader`
+* `json-loader`
 * `loader-load-themed-styles`
 
 Writing loaders is a straightforward process which is [documented here](https://webpack.github.io/docs/loaders.html#writing-a-loader).
