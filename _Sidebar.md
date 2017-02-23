@@ -9,6 +9,7 @@
   * [Release Notes Drop 5](../wiki/Release-Notes-Drop-5)
   * [Release Notes Drop 6](../wiki/Release-Notes-Drop-6)
   * [Release Notes RC0](../wiki/Release-Notes-RC0)
+  * [Release Notes GA](../wiki/Release-Notes-GA)
 
 * Getting Started
   * [See dev.office.com/sharepoint](http://dev.office.com/sharepoint/docs/spfx/web-parts/get-started/build-a-hello-world-web-part)
