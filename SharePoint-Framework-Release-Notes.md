@@ -9,3 +9,4 @@
 * [Release Notes Drop 5](../wiki/Release-Notes-Drop-5)
 * [Release Notes Drop 6](../wiki/Release-Notes-Drop-6)
 * [Release Notes RC0](../wiki/Release-Notes-RC0)
+* [Release Notes GA](../wiki/Release-Notes-GA)
