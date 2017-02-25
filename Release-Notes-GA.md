@@ -9,8 +9,8 @@ You can get the updated npm packages and use them in the local workbench, and ev
 There are really two different things at play.  One is the code being available on all the farms, the second is the feature being enabled for a given tenant.  Similar to how the code rolls out across the farms, the feature will be rolled out to tenants.  We will start with the same first-release tenants (not users, tenants) that have SPFX today.  Over the course of a couple of weeks, it should roll to all tenants.  You will know if it has reached a given tenant because uploading the package into the app catalog will say it is valid.  Note that even tenants that don't have the ability to upload packages can still try out SPFX, they will just be limited to the local and hosted workbench (found at _layouts/15/workbench.aspx).
 
 # Getting the new bits
-If you already have the yeoman generator installed, uninstall it (npm uninstall -g @microsoft/generator-sharepoint)
-Install the latest version (1.0.0) (npm install -g @microsoft/generator-sharepoint)
+If you already have the yeoman generator installed, uninstall it (`npm uninstall -g @microsoft/generator-sharepoint`)
+Install the latest version (1.0.0) (`npm install -g @microsoft/generator-sharepoint@latest`)
 
 # Updating your existing projects
 As usual, it's probably cleanest to start fresh, but if you want to migrate an RC0 project, follow these steps.
