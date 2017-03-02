@@ -6,7 +6,7 @@ Turns out we can use the APIs we already have.  Here's what you do
 
 1 - Don't put any code in OnInit
 
-2 - In your propertyPaneSettings method, if you need additional data, kick off the request and at the end call this.refreshPropertyPane();  So something like this:
+2 - In your propertyPaneSettings method, if you need additional data, kick off the request and at the end call this.context.propertyPane.refresh();  So something like this:
 `
 
     if (!this.listsFetched) {
