@@ -22,3 +22,4 @@
   * [Fetching data for the property pane](../wiki/Async-data-fetch-in-the-property-pane)
   * [Extending WebPack](../wiki/Extending-Webpack)
   * [Feature XML](../wiki/SPFX-and-Feature-XML)
+  * [Library Versioning](../wiki/SPFX-and-Library-Versioning)
