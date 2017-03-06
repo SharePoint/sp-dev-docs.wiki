@@ -112,7 +112,6 @@ protected render(): void {
 ```
 
 ***Understanding this approach and its shortcomings***
-
     This approach has some shortcomings and it is best that the devlopers understand those before shipping web parts using this approach.
 
     - This approach only works if the Microsoft user experience (i.e. page and first party web parts) use uncoped version of Office UI Fabric Core.
