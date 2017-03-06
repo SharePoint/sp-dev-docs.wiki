@@ -94,7 +94,6 @@ In the short term we are planning to release the following updates:
   - The whole web part and its contents will allign to a specific version of Office UI Fabric Core the developer has chosen.
 
 ```Javascript```
-```
 import { SPComponentLoader } from '@microsoft/sp-loader';
 
 export default class MyWebPart {
