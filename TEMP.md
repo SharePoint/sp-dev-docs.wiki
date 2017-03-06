@@ -131,7 +131,6 @@ protected render(): void {
     will not affect your web part adversly.
 
   ```Javascript```
-  ```
   // Remember to explicitly add a dependency on a specific version of office-ui-fabric-react in your package.json file.
 
   // correct - static linking.
@@ -139,7 +138,6 @@ protected render(): void {
 
   // incorrect - dynamic linking.
   import { Button, ButtonType } from '@microsoft/office-ui-fabric-react';
-
   ```
 
 ***Understanding this approach and its shortcomings***
