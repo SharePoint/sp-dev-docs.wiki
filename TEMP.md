@@ -73,7 +73,7 @@ documentation on the web abould the solutions to the global namespace menace.
 
     ***Other key facts to understand***
 
-    - ***Loading order*** If two classes are applied on a element and they have the same specificity, the class that is 
+    ***Loading order*** If two classes are applied on a element and they have the same specificity, the class that is 
       loaded later take precedence. As shown in the code, the button will appear red. If the order of the style tags is
       changed, the button will appear green. This is an important concept and if not used correctly, the user
       experience can become load order dependent i.de. inconsistent.
