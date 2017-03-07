@@ -161,7 +161,6 @@ protected render(): void {
     following example, only ms-Fabric-core--v6 will get applied.
 
 ```HTML```
-```
 <div className={css('ms-Fabric-core--v6')}>
   { // Rest of the web part UI }
     { // inside of this SPExtension trying to use different Fabric core version does not work }
