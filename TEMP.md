@@ -167,7 +167,6 @@ protected render(): void {
     <div className={css('ms-Fabric-core--v8')}>
     </div>
 </div>
-```
 
 2. **Office UI Fabric React**:
 This section applies if you are building solutions in React. For non-React scenarios please refer to the next section.
@@ -195,7 +194,7 @@ This section applies if you are building solutions in React. For non-React scena
 
   // incorrect - dynamic linking.
   import { Button, ButtonType } from '@microsoft/office-ui-fabric-react';
-  ```
+
 
 ***Understanding this approach and its shortcomings***
 
@@ -221,7 +220,7 @@ should these solutions consume Fabric Core and how should they build components 
   // Remember to explicitly add a dependency on a specific version of office-ui-fabric-react in your package.json file.
 
   const buttonStyles = require('office-ui-fabric-react/lib/components/Button.css');
-  ```
+
 
 ***Understanding this approach and its shortcomings***
 
