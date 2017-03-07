@@ -79,7 +79,6 @@ documentation on the web abould the solutions to the global namespace menace.
       experience can become load order dependent i.de. inconsistent.
 
 ```HTML```
-```
 <style>
   .greenButton { color: green; }
 </style>
@@ -89,7 +88,6 @@ documentation on the web abould the solutions to the global namespace menace.
 <body>
   <button class="greenButton redButton"></button>
 </body>
-```
 
 **Scenarios that are not supported by Microsoft**
 
