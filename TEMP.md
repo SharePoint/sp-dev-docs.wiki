@@ -128,7 +128,6 @@ In the short term we are planning to release the following updates:
   - **Overriding** Fabric Core styles is not supported.  
 
 ```Javascript```
-```
 // Sample of how the scoping would work.
 import { SPComponentLoader } from '@microsoft/sp-loader';
 
