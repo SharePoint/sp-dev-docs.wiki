@@ -89,7 +89,7 @@ documentation on the web abould the solutions to the global namespace menace.
 <body>
   <button class="greenButton redButton"></button>
 </body>
-
+```
 
 **Scenarios that are not supported by Microsoft**
 
