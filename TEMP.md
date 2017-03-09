@@ -185,7 +185,7 @@ This section applies if you are building solutions in React. For non-React scena
   - **Theming** ??
 
 
-  ```Javascript```
+  ```Javascript
   // Remember to explicitly add a dependency on a specific version of office-ui-fabric-react in your package.json file.
 
   // correct - static linking.
@@ -193,7 +193,7 @@ This section applies if you are building solutions in React. For non-React scena
 
   // incorrect - dynamic linking.
   import { Button, ButtonType } from '@microsoft/office-ui-fabric-react';
-
+```
 
 ***Understanding this approach and its shortcomings***
 
@@ -215,11 +215,11 @@ should these solutions consume Fabric Core and how should they build components 
  - **Overriding** styles should be done using custom styles.
  - **Theming** ??
    
-  ```Javascript```
+  ```Javascript
   // Remember to explicitly add a dependency on a specific version of office-ui-fabric-react in your package.json file.
 
   const buttonStyles = require('office-ui-fabric-react/lib/components/Button.css');
-
+  ```
 
 ***Understanding this approach and its shortcomings***
 
