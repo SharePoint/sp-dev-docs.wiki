@@ -146,18 +146,17 @@ protected render(): void {
 ```
 
 ***Understanding this approach and its shortcomings***
-    This approach has some shortcomings and it is best that the devlopers understand those before shipping web parts 
-    using this approach.
+This approach has some shortcomings and it is best that the devlopers understand those before shipping web parts using this approach.
 
-    This approach only works if the Microsoft user experience (i.e. page and first party web parts) use uncoped version 
-    of Office UI Fabric Core. i.e. ms-Icon--list and the third paty web parts use only the scoped Office UI Fabric Core 
-    css as explained above. The reason being that the specificity of the scoped CSS applied on the web part overrides
-    unscoped CSS on the page. Please note, as explained above, if CSS spcificity of two classes is the same then their
-    loading order plays a role in how the css classes will be applied. The class that loads later will take precedence.
-    Hence, the higher specificity of the scoped css is important in getting a consistent experience.
+This approach only works if the Microsoft user experience (i.e. page and first party web parts) use uncoped version 
+of Office UI Fabric Core. i.e. ms-Icon--list and the third paty web parts use only the scoped Office UI Fabric Core 
+css as explained above. The reason being that the specificity of the scoped CSS applied on the web part overrides
+unscoped CSS on the page. Please note, as explained above, if CSS spcificity of two classes is the same then their
+loading order plays a role in how the css classes will be applied. The class that loads later will take precedence.
+Hence, the higher specificity of the scoped css is important in getting a consistent experience.
 
-    Further, multiple extensions, one contained in the other, cannot use different Fabric Core versions. i.e. in the 
-    following example, only ms-Fabric-core--v6 will get applied.
+Further, multiple extensions, one contained in the other, cannot use different Fabric Core versions. i.e. in the 
+following example, only ms-Fabric-core--v6 will get applied.
 
 ```HTML
 <div className={css('ms-Fabric-core--v6')}>
