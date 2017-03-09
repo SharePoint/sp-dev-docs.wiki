@@ -78,7 +78,7 @@ documentation on the web abould the solutions to the global namespace menace.
       changed, the button will appear green. This is an important concept and if not used correctly, the user
       experience can become load order dependent i.de. inconsistent.
 
-```HTML```
+```HTML
 <style>
   .greenButton { color: green; }
 </style>
@@ -159,13 +159,14 @@ protected render(): void {
     Further, multiple extensions, one contained in the other, cannot use different Fabric Core versions. i.e. in the 
     following example, only ms-Fabric-core--v6 will get applied.
 
-```HTML```
+```HTML
 <div className={css('ms-Fabric-core--v6')}>
   { // Rest of the web part UI }
     { // inside of this SPExtension trying to use different Fabric core version does not work }
     <div className={css('ms-Fabric-core--v8')}>
     </div>
 </div>
+```
 
 2. **Office UI Fabric React**:
 This section applies if you are building solutions in React. For non-React scenarios please refer to the next section.
