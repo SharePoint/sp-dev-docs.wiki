@@ -23,3 +23,4 @@
   * [Extending WebPack](../wiki/Extending-Webpack)
   * [Feature XML](../wiki/SPFX-and-Feature-XML)
   * [Library Versioning](../wiki/SPFX-and-Library-Versioning)
+  * [WebParts and NoScript sites](../wiki/How-to-block-webparts-from-noscript-sites)
