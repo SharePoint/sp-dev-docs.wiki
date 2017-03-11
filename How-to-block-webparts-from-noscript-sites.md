@@ -1,5 +1,5 @@
 # Keeping scriptable webparts off of NoScript sites
-As you may be aware, some sites are marked as not safe for scripting (noscript, although technically is a deny-ACL on Add/Customize Page).  If you create a webpart that allows for an author to write script, it's a good idea to not allow that webpart on that kind of site.  
+As you may be aware, some sites are marked as not safe for scripting ('noscript', although technically it is a deny-ACL on Add/Customize Page).  If you create a webpart that allows for an author to write script, it's a good idea to not allow that webpart on that kind of site.  
 
 Here's how to ensure that your new webpart can't be used on a noscript site.
 
