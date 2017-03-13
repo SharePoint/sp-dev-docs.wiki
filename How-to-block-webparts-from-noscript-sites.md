@@ -10,5 +10,7 @@ Here's how to ensure that your new webpart can't be used on a noscript site.
      ReturnIfCustomScriptDisabled="false" 
 + save the change in the zip file
 
+Also worth pointing out - the package has the property, but it gets promoted to a field in the component manifest list that an admin can set explicitly after the fact.
+
 ## Next steps
 The server component for this is done and has rolled out.  We were waiting for the build pieces to be done before discussing this, but with some sample parts being released that do this, it's a good idea to have the manual workaround documented first.  We'll have this in the build tools soon.
