@@ -2,13 +2,6 @@
   * [Why SPFx?](../wiki/Why-SPFx)
   * [API Docs](https://dev.office.com/sharepoint/reference/spdx/internal-modules)
 * [Release Notes](../wiki/SharePoint-Framework-Release-Notes)
-  * [Release Notes Drop 1](../wiki/Drop-1)
-  * [Release Notes Drop 2](../wiki/Release-Notes-Drop-2)
-  * [Release Notes Drop 3](../wiki/Release-Notes-Drop-3)
-  * [Release Notes Drop 4 and MDL2](../wiki/Release-Notes-Drop-4-and-MDL2)
-  * [Release Notes Drop 5](../wiki/Release-Notes-Drop-5)
-  * [Release Notes Drop 6](../wiki/Release-Notes-Drop-6)
-  * [Release Notes RC0](../wiki/Release-Notes-RC0)
   * [Release Notes GA](../wiki/Release-Notes-GA)
 
 * Getting Started
