@@ -3,7 +3,7 @@
   * [API Docs](https://dev.office.com/sharepoint/reference/spdx/internal-modules)
 * [Release Notes](../wiki/SharePoint-Framework-Release-Notes)
   * [Release Notes GA](../wiki/Release-Notes-GA)
-* [Extensions Dev Preview 1 Release Notes](../wiki/Release-Notes---Extensions-Dev-Preview-Drop-1)
+  * [Extensions Dev Preview 1 Release Notes](../wiki/Release-Notes---Extensions-Dev-Preview-Drop-1)
 
 * Getting Started
   * [See dev.office.com/sharepoint](http://dev.office.com/sharepoint/docs/spfx/web-parts/get-started/build-a-hello-world-web-part)
