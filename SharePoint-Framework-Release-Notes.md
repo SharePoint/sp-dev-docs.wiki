@@ -1,4 +1,4 @@
-## Developer Preview Release Notes
+## Release Notes
 
 * [Release Notes Drop 1](../wiki/Drop-1)
 * [Release Notes Drop 2](../wiki/Release-Notes-Drop-2)
@@ -8,3 +8,4 @@
 * [Release Notes Drop 6](../wiki/Release-Notes-Drop-6)
 * [Release Notes RC0](../wiki/Release-Notes-RC0)
 * [Release Notes GA](../wiki/Release-Notes-GA)
+* [Release Notes Extensions Developer Preview](https://github.com/SharePoint/sp-dev-docs/wiki/Release-Notes---Extensions-Dev-Preview-Drop-1)
