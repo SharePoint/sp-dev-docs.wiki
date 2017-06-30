@@ -1,6 +1,6 @@
 * [SharePoint Framework](../wiki/Home)
   * [Why SPFx?](../wiki/Why-SPFx)
-  * [API Docs](https://dev.office.com/sharepoint/reference/spdx/internal-modules)
+  * [API Docs](https://dev.office.com/sharepoint/reference/spfx/sharepoint-framework-reference-overview)
 * [Release Notes](../wiki/SharePoint-Framework-Release-Notes)
   * [Release Notes GA](../wiki/Release-Notes-GA)
   * [Extensions Dev Preview 1 Release Notes](../wiki/Release-Notes---Extensions-Dev-Preview-Drop-1)
