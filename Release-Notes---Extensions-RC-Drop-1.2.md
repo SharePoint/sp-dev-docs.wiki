@@ -25,7 +25,7 @@ this.context.application.navigatedEvent.add(this, myCallbackFunction);
  
 Since this is the first API version of events, expect there to be some amount of refinement between this build and the final supported version.  Please provide feedback if you have questions or suggestions on improvements.
  
-# General SFX enhancements
+# General SPFX enhancements
  
 ## Updated compiler and typings
 We've moved to Typescript 2.4 as well as React 15 typings.  The changes in TS2.4 aren't as extreme as in earlier compiler updates. 
