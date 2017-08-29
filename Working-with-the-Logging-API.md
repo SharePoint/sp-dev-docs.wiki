@@ -5,9 +5,9 @@ Here is how you go about using it.
 1st - reference the Log class.
 
 `
-import{
+import {
   Log
-} from '@microsoft/sp-client-base';
+} from '@microsoft/sp-core-library';
 `
 
 2nd - Log your message from your WebPart
