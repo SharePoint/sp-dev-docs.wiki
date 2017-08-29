@@ -10,6 +10,8 @@ If you find issues or have new ideas and suggestions for SharePoint Framework, m
 
 ## Releases
 
+* **August 29th, 2017**
+   * **SharePoint Framework Extensions - Release Candidate**. [See the release notes here](https://github.com/SharePoint/sp-dev-docs/wiki/Release-Notes---Extensions-RC-Drop-1.2)
 * **June 6th, 2017** 
    * **SharePoint Framework Extensions Developer Preview**. [See the release notes here](https://github.com/SharePoint/sp-dev-docs/wiki/Release-Notes---Extensions-Dev-Preview-Drop-1)
 * **Feb 23rd, 2017**
@@ -25,7 +27,11 @@ If you find issues or have new ideas and suggestions for SharePoint Framework, m
 
 * [Background and Philosophy](http://dev.office.com/sharepoint/docs/spfx/sharepoint-framework-overview)
 * [Design Great Web Parts](http://dev.office.com/sharepoint/docs/spfx/web-parts/basics/design-considerations-for-web-parts)
-* [API Docs](https://sharepoint.github.io/)
+* [API Docs](https://dev.office.com/sharepoint/reference/spfx/sharepoint-framework-reference-overview)
+
+Join on bi-weekly **SharePoint Framework Special Interest Group community calls** with latest on SharePoint Framework from engineering and live demos from both Microsoft engineering and from community members.
+
+* Download invite for the bi-weekly call from https://aka.ms/sppnp-js-sig-call (recurrent .ics)
 
 ## Updates & Feedback
 
@@ -42,7 +48,7 @@ Provide Feedback:
 
 ## Deployment Status
 
-The SharePoint Framework is generally available in Office 365.
+The SharePoint Framework is generally available in Office 365. SharePoint Framework Extensions are in Release Candidate status and available from first release tenants for preview usage.
 
 ## Have Fun
 
