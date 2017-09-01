@@ -12,7 +12,7 @@
   * [Working with the Logging API](https://github.com/SharePoint/sp-dev-docs/wiki/Working-with-the-Logging-API)
   * [Known issues](http://dev.office.com/sharepoint/docs/spfx/web-parts/basics/known-issues)
 * Tech Notes
-  * [ServiceScope API](../wiki/Tech-Note:-ServiceScope-API)
+  * [ServiceScope API](https://dev.office.com/sharepoint/reference/spfx/sp-core-library/class/servicescope)
   * [Fetching data for the property pane](../wiki/Async-data-fetch-in-the-property-pane)
   * [Extending WebPack](../wiki/Extending-Webpack)
   * [Feature XML](../wiki/SPFX-and-Feature-XML)
