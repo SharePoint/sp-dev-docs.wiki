@@ -2,6 +2,7 @@
 
 This page is not kept up to date anymore. Both web parts are Extensions are now Generally Available!
 
+> [Overview of the SharePoint Framewor](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview)
 
 ***
 
