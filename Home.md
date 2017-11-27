@@ -1,33 +1,25 @@
 # Welcome to the SharePoint Framework!
 
-The SharePoint Framework (SPFx) is a page and part model that enables client-side development for building SharePoint experiences. It facilitates easy integration with the SharePoint data, and provides support for open source tooling development.
+The SharePoint Framework (SPFx) is a page and part model that enables client-side development for building SharePoint experiences. It facilitates easy integration with the SharePoint data and provides support for open source tooling development.
 
 Please check the latest documentation around SharePoint Framework from dev.office.com
 
-* [SharePoint Framework Documentation](https://dev.office.com/sharepoint/docs/spfx/sharepoint-framework-overview)
+* [SharePoint Framework Documentation](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview)
 
 If you find issues or have new ideas and suggestions for SharePoint Framework, make sure you submit them [here](https://github.com/SharePoint/sp-dev-docs/issues). We’ll also be monitoring [#spfx](http://sharepoint.stackexchange.com/tags/spfx/), [#spfx-webparts](http://sharepoint.stackexchange.com/tags/spfx-webparts/), and [#spfx-tooling](http://sharepoint.stackexchange.com/tags/spfx-tooling/) at [SharePoint StackExchange](http://sharepoint.stackexchange.com/) as well.
-
-## Releases
-
-* **August 29th, 2017**
-   * **SharePoint Framework Extensions - Release Candidate**. [See the release notes here](https://github.com/SharePoint/sp-dev-docs/wiki/Release-Notes---Extensions-RC-Drop-1.2)
-* **June 6th, 2017** 
-   * **SharePoint Framework Extensions Developer Preview**. [See the release notes here](https://github.com/SharePoint/sp-dev-docs/wiki/Release-Notes---Extensions-Dev-Preview-Drop-1)
-* **Feb 23rd, 2017**
-   * **GA Drop is available**.  [See the release notes here](https://github.com/SharePoint/sp-dev-docs/wiki/Release-Notes-GA)    
    
 ## Get Started 
 
-* [Setup your Office 365 Developer Tenant](http://dev.office.com/sharepoint/docs/spfx/set-up-your-developer-tenant)
-* [Setup your Machine](http://dev.office.com/sharepoint/docs/spfx/set-up-your-development-environment)
-* [Go build your first web part](http://dev.office.com/sharepoint/docs/spfx/web-parts/get-started/build-a-hello-world-web-part)
+* [Setup your Office 365 Tenant](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-developer-tenant)
+* [Setup your Machine](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-development-environment)
+* [Go build your first web part](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/get-started/build-a-hello-world-web-part)
+* [Go build your first Extension](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/extensions/get-started/build-a-hello-world-extension)
 
 ## Learn More
 
-* [Background and Philosophy](http://dev.office.com/sharepoint/docs/spfx/sharepoint-framework-overview)
-* [Design Great Web Parts](http://dev.office.com/sharepoint/docs/spfx/web-parts/basics/design-considerations-for-web-parts)
-* [API Docs](https://dev.office.com/sharepoint/reference/spfx/sharepoint-framework-reference-overview)
+* [Background and Philosophy](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview)
+* [Design Great Web Parts](https://docs.microsoft.com/en-us/sharepoint/dev/design/design-a-web-part)
+* [API Docs](https://docs.microsoft.com/en-us/javascript/api/overview/sharepoint)
 
 Join on bi-weekly **SharePoint Framework Special Interest Group community calls** with latest on SharePoint Framework from engineering and live demos from both Microsoft engineering and from community members.
 
@@ -48,7 +40,7 @@ Provide Feedback:
 
 ## Deployment Status
 
-The SharePoint Framework is generally available in Office 365. SharePoint Framework Extensions are in Release Candidate status and available from first release tenants for preview usage.
+The SharePoint Framework is generally available in Office 365 with web parts and extensions. 
 
 ## Have Fun
 
