@@ -1,5 +1,11 @@
 ## Release Notes
 
+This page is not kept up to date anymore. Both web parts are Extensions are now Generally Available!
+
+
+***
+
+
 * [Release Notes Drop 1](../wiki/Drop-1)
 * [Release Notes Drop 2](../wiki/Release-Notes-Drop-2)
 * [Release Notes Drop 3](../wiki/Release-Notes-Drop-3)
