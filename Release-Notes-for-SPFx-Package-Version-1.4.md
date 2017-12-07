@@ -4,11 +4,11 @@
 #### All Projects
 + Replace @types/es6-collections with the typescript compiler's built-in es2015.collection library
 + Remove beta tags from some APIs that are now officially supported
-#### @microsoft/Sp-tslint-rules
+#### @microsoft/sp-tslint-rules
 + Introduce a new "no-require-ensure" rule to facilitate deprecating require.ensure() in favor of the "import" keyword
-#### @microsoft/Sp-build-web
+#### @microsoft/sp-build-web
 + Enable build assets to be incorporated into the *.sppkg file and hosted by SharePoint  
-#### @microsoft/Sp-build-core-tasks
+#### @microsoft/sp-build-core-tasks
 + Add "asyncComponents" option to config.json. This setting can be used to avoid imports that would cause a library to be accidentally loaded synchronously instead of asynchronously
 + Deprecate the UNIT_TEST webpack macro, because this practice made it too easy to accidentally include test code in a production bundle
 + Fix an issue where the --locale parameter isn't respected
@@ -16,9 +16,9 @@
 + Fix a minor issue with icon URL generation where icon URLs would be missing the CDN prefix
 + Introduce the ability to specify a relative path to an icon in a web part or extension manifest
 + Update webpack loaders to get rid of the deprecation warning
-####  @microsoft/Loader-cased-file
+####  @microsoft/loader-cased-file
 + Update dependencies and fix a few issues that were causing warnings
-####  @microsoft/Generator-sharepoint
+####  @microsoft/generator-sharepoint
 + Update the generator work with older versions of the config.json file, because automatically upgrading it interfered with older branches such as on-premises
 + Include missing "ajv" dependency in the generated template
 + Remove outdated JSON schema settings
@@ -33,28 +33,28 @@
 + Add launch.json and extensions.json to the generator SharePoint solution
 ++Update the Yeoman generator to use sp-office-ui-fabric-core instead of directly referencing office-ui-fabric
 + Update generator's React typings to use a newer react-dom, and remove the deprecated react-addons packages
-####  @microsoft/Sp-client-preview
+####  @microsoft/sp-client-preview
 + Replace @types/es6-collections with the typescript compiler's built-in es2015.collection library
-####  @microsoft/Sp-core-library
+####  @microsoft/sp-core-library
 + Deprecated IServiceCollection and UrlQueryParameterCollection
-####  @microsoft/Sp-http
+####  @microsoft/sp-http
 + Promote SPHttpClientBatch from @alpha to @beta
 + Initial beta release of SPHttpHeader enum and SPHttpClientResponse.correlationId property
-#### @microsoft/Sp-loader
+#### @microsoft/sp-loader
 + Disallow loading of components built using SPFx preview releases prior to 1.0 
-####  @microsoft/Sp-module-interfaces
+####  @microsoft/sp-module-interfaces
 + Add preloadListItemProperties to the preloadOptions section of the client-side application manifest
 + Add a "tags" property to the web part manifest
 + Introduce the ability to specify a relative path to an icon in a webpart or extension manifest
 + Enable the "preloadComponents" field to be used with other client-side component manifest types 
-####  @microsoft/Sp-webpart-base
+####  @microsoft/sp-webpart-base
 + Add shouldNotPersist to IWebPartPropertyMetadata to allow marking web part properties that should not persist on the server
 + Fix an issue where the property pane didn't refresh properly
 + Deprecate IWebPartContext
 + Fix an issue with ariaLabel functionality in property pane button
 + Fix an Internet Explorer compatibility issue when a checkbox has a long title
 + Remove @beta designation for WebPartContext
-####  @microsoft/Sp-lodash-subset
+####  @microsoft/sp-lodash-subset
 + Add escaperegex() function
 + Use lodash-cli to significantly reduce the bundle size for sp-lodash-subset
 + Add find() function
