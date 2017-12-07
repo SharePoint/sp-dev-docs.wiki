@@ -31,7 +31,7 @@
 + Fix an issue with data bindings for the Knockout web part template
 + Add a suppression for the "CSS class 'ms-Grid' is not camelCase" warning caused by Fabric
 + Add launch.json and extensions.json to the generator SharePoint solution
-++Update the Yeoman generator to use sp-office-ui-fabric-core instead of directly referencing office-ui-fabric
++ Update the Yeoman generator to use sp-office-ui-fabric-core instead of directly referencing office-ui-fabric
 + Update generator's React typings to use a newer react-dom, and remove the deprecated react-addons packages
 ####  @microsoft/sp-client-preview
 + Replace @types/es6-collections with the typescript compiler's built-in es2015.collection library
