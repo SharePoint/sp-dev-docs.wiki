@@ -1,17 +1,10 @@
 * [SharePoint Framework](../wiki/Home)
   * [Why SPFx?](../wiki/Why-SPFx)
-  * [API Docs](https://dev.office.com/sharepoint/reference/spfx/sharepoint-framework-reference-overview)
+  * [API Docs](https://docs.microsoft.com/en-us/javascript/api/overview/sharepoint)
 
 * Getting Started
-  * [See dev.office.com/sharepoint](http://dev.office.com/sharepoint/docs/spfx/web-parts/get-started/build-a-hello-world-web-part)
-* Basics
-    * [See dev.office.com/sharepoint](http://dev.office.com/sharepoint/docs/spfx/web-parts/basics/design-considerations-for-web-parts)
+  * [See dev.office.com/sharepoint](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-development-environment)
+  * [Building your first SPFx web part](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-development-environment)
+  * [Building your first SPFx extension](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/extensions/get-started/build-a-hello-world-extension)
   * [Working with the Logging API](https://github.com/SharePoint/sp-dev-docs/wiki/Working-with-the-Logging-API)
   * [Known issues](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/known-issues-and-common-questions)
-* Tech Notes
-  * [ServiceScope API](https://dev.office.com/sharepoint/reference/spfx/sp-core-library/class/servicescope)
-  * [Fetching data for the property pane](../wiki/Async-data-fetch-in-the-property-pane)
-  * [Extending WebPack](../wiki/Extending-Webpack)
-  * [Feature XML](../wiki/SPFX-and-Feature-XML)
-  * [Library Versioning](../wiki/SPFX-and-Library-Versioning)
-  * [WebParts and NoScript sites](../wiki/How-to-block-webparts-from-noscript-sites)
