@@ -8,3 +8,5 @@
   * [Building your first SPFx extension](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/extensions/get-started/build-a-hello-world-extension)
   * [Working with the Logging API](https://github.com/SharePoint/sp-dev-docs/wiki/Working-with-the-Logging-API)
   * [Known issues](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/known-issues-and-common-questions)
+
+* [SharePoint Dev Roadmap](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/roadmap)
