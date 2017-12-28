@@ -7,7 +7,7 @@
 * Basics
     * [See dev.office.com/sharepoint](http://dev.office.com/sharepoint/docs/spfx/web-parts/basics/design-considerations-for-web-parts)
   * [Working with the Logging API](https://github.com/SharePoint/sp-dev-docs/wiki/Working-with-the-Logging-API)
-  * [Known issues](http://dev.office.com/sharepoint/docs/spfx/web-parts/basics/known-issues)
+  * [Known issues](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/known-issues-and-common-questions)
 * Tech Notes
   * [ServiceScope API](https://dev.office.com/sharepoint/reference/spfx/sp-core-library/class/servicescope)
   * [Fetching data for the property pane](../wiki/Async-data-fetch-in-the-property-pane)
