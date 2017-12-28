@@ -1,5 +1,6 @@
 * [SharePoint Framework](../wiki/Home)
-  * [Why SPFx?](../wiki/Why-SPFx)
+  * [Overview](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview)
+  * [Enterprise Guidance](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/enterprise-guidance)
   * [API Docs](https://docs.microsoft.com/en-us/javascript/api/overview/sharepoint)
 
 * Getting Started
