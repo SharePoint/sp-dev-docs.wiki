@@ -1,13 +1,5 @@
 # What is new in this release?
 
-####  Node 8 and NPM 6 support
-Support of Node 8 and NPM 6 is now available in SPFx. 
-However, the support for http/2 feature is not yet embedded in the Yeomen configuration. To enable that you have multiple options:
-+ run Gulp Sever with the NODE_NO_HTTP2=1 option
-+ entering the following node in the package.json file
-+ + "scripts": {
-    "dev" : "set NODE_NO_HTTP2=1&& gulp serve",
-+ 
 
 ####  @microsoft/sp-http
 + Initial alpha release of AadTokenProvider class
