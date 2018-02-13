@@ -1,5 +1,14 @@
 # What is new in this release?
 
+####  Node 8 and NPM 6 support
+Support of Node 8 and NPM 6 is now available in SPFx. 
+However, the support for http/2 feature is not yet embedded in the Yeomen configuration. To enable that you have multiple options:
++ run Gulp Sever with the NODE_NO_HTTP2=1 option
++ entering the following node in the package.json file
++ + "scripts": {
+    "dev" : "set NODE_NO_HTTP2=1&& gulp serve",
++ 
+
 ####  @microsoft/sp-http
 + Initial alpha release of AadTokenProvider class
 + Initial beta release of AadHttpClient class
@@ -31,3 +40,4 @@ to other services such as PowerBI, Sway, Exchange, Yammer, etc.
 AadTokenProvider is replacing the /_api.SP.OAuth.Token/Acquire endpoint
 for authentication with ADAL.js. At some point in the near future, when Azure AD v2.0
 can support the same scenarios as the original version, we will switch to MSAL.
+
