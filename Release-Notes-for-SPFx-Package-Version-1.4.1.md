@@ -1,5 +1,13 @@
 # What is new in this release?
 
+####  Node 8 and NPM 6 support
+Support of Node 8 and NPM 6 is now available in SPFx. 
+This fixes the issue reported here: https://github.com/SharePoint/sp-dev-docs/issues/1002
+
+####  Other relevant fixes
+Fixed issue in the generator that prevented activation of new versions of SPFx packages  
+Issue reported here: https://github.com/SharePoint/sp-dev-docs/issues/775
+
 
 ####  @microsoft/sp-http
 + Initial alpha release of AadTokenProvider class
