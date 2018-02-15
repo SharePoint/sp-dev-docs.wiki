@@ -41,7 +41,7 @@ Provide Feedback:
 
 ## Release notes
 
-* [1.4.1 Release notes](Release-Notes-for-SPFx-Package-Version-1.4.1.md)  - 15th of February 2018
+* [1.4.1 Release notes](./Release-Notes-for-SPFx-Package-Version-1.4.1.md)  - 15th of February 2018
 * [1.4 Release notes](Release-Notes-for-SPFx-Package-Version-1.4.md) - 7th of December 2017
 * [1.0 (GA) Release notes](Release-Notes-GA.md) - 23rd of February 2017
 
