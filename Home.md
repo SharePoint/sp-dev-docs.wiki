@@ -1,8 +1,8 @@
 # Welcome to the SharePoint Framework!
 
-The SharePoint Framework (SPFx) is a page and part model that enables client-side development for building SharePoint experiences. It facilitates easy integration with the SharePoint data and provides support for open source tooling development.
+The SharePoint Framework (SPFx) is a page and extension model that enables client-side development for building SharePoint experiences. It facilitates easy integration with the SharePoint data and provides support for open source tooling development.
 
-Please check the latest documentation around SharePoint Framework from dev.office.com
+Please check the latest documentation around SharePoint Framework from docs.microsoft.com.
 
 * [SharePoint Framework Documentation](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview)
 
@@ -38,10 +38,14 @@ Provide Feedback:
 * [SharePoint StackExchange](http://sharepoint.stackexchange.com/) (please use [#spfx](http://sharepoint.stackexchange.com/tags/spfx/), [#spfx-webparts](http://sharepoint.stackexchange.com/tags/spfx-webparts/), and [#spfx-tooling](http://sharepoint.stackexchange.com/tags/spfx-tooling/) tags)
 * [SharePoint Developer UserVoice](https://sharepoint.uservoice.com/forums/329220-sharepoint-dev-platform)
 
-## Deployment Status
 
-The SharePoint Framework is generally available in Office 365 with web parts and extensions. 
+## Release notes
+
+* [1.4.1 Release notes](Release-Notes-for-SPFx-Package-Version-1.4.1.md)  - 15th of February 2018
+* [1.4 Release notes](Release-Notes-for-SPFx-Package-Version-1.4.md) - 7th of December 2017
+* [1.0 (GA) Release notes](Release-Notes-GA.md) - 23rd of February 2017
+
 
 ## Have Fun
 
-We look forward to seeing what you build! Please tweet us at @OfficeDev or @SharePoint with the #SPFx tag!
+We look forward to seeing what you build! Please tweet us at [@OfficeDev](https://twitter.com/officedev) or [@SharePoint](https://twitter.com/sharepoint) with the #SPFx tag!
