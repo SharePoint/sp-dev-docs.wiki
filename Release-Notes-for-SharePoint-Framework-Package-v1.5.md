@@ -54,7 +54,7 @@ There have been some updates that explicitly require updates to packages:
 + Fixed issues around sp-dialog and other packages not working correctly in the workbench
 + Added 10 additional tslint rules from tslint-microsoft-config to detect common security vulnerabilities
 + Fixed an issue in package-solution where warnings were causing the build to incorrectly fail
-+ added a pre-webpack task extensibility point
++ Added a pre-webpack task extensibility point
 
 ### What's coming next?
 
