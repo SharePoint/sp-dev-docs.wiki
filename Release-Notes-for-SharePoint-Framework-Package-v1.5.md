@@ -24,8 +24,8 @@ This dev preview is mostly focused on the underlying data model. No first party 
 
 We're still working on the end user experience but wanted developers to try this out in the meantime.  You can find tutorials and examples from following locations:
 
-- [Introduction to Dynamic Data](#)
-- [Dynamic Data sample in React](#)
+- [Introduction to Dynamic Data](https://aka.ms/spfx15-dd)
+- [Dynamic Data sample in React](https://github.com/SharePoint/sp-dev-fx-webparts/tree/master/samples/react-events-dynamicdata)
 
 ###  More Package Manager support
 
