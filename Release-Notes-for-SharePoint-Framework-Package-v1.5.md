@@ -12,10 +12,6 @@ You can create solutions that use the beta APIs in one of two ways.  You can run
 
 This is somewhat different than your typical approach, due to the fact that while there are occasionally entire packages that are in beta, it's also common for some beta APIs to be in existing ship packages. It's also not necessarily true that it is a beta version of the next release, as a feature may stay in the preview for more than one release.
 
-## So what version is getting released?
-
-Today, we will only be releasing the `-plusbeta` versions of the packages. We need to go and update all the documentation, tutorials and videos.  Once all of that is ready for publication, we'll release the 1.5.0 packages as well.
-
 # What is New in This Release
 
 ###  Developer preview of Dynamic Data
