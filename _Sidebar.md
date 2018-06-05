@@ -2,6 +2,7 @@
   * [Overview](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview)
   * [Enterprise Guidance](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/enterprise-guidance)
   * [API Docs](https://docs.microsoft.com/en-us/javascript/api/overview/sharepoint)
+  * [v1.5 Release notes](Release-Notes-for-SharePoint-Framework-Package-v1.5)
 
 * Getting Started
   * [See dev.office.com/sharepoint](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-development-environment)
