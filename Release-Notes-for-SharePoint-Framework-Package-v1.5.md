@@ -39,6 +39,8 @@ For example:
 yo @microsoft/sharepoint --package-manager pnpm
 ```
 
+> See [SPFx Yeoman documentation](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/toolchain/scaffolding-projects-using-yeoman-sharepoint-generator) for more support.
+
 ### Support for customized Yeoman Generators
 
 We have reworked the generator to follow best practices.  This should allow you to leverage our generator for your own custom generators.
