@@ -1,16 +1,18 @@
 # What is new in this release?
 
-Key changes are around introduction of new _plusbeta_ model and numerous other improvements and additional capabilities.
+Key changes are around the introduction of the new _plusbeta_ model and numerous other improvements and additional capabilities.
 
 # What is -plusbeta?
 
 ## Ship vs. Beta APIs are now separate packages
 
-Starting with the 1.5.0 release, the packages will only contain the final public APIs in the d.ts files.  All beta APIs are removed, and you will need to explicitly choose the packages that contain the beta APIs in them.  In order to use these beta APIs, you need to use the `1.5.0-plusbeta` versions of the packages.  Note that there is only one version of `@microsoft/generator-sharepoint` , and it is capable of creating both beta and not beta solutions.
+Starting with the 1.5.0 release, the packages will only contain the final public APIs in the d.ts files.  All beta APIs are removed, and you will need to explicitly choose the packages that contain the beta APIs in them.  In order to use these beta APIs, you need to use the `1.5.0-plusbeta` versions of the packages.  Note that there is only one version of `@microsoft/generator-sharepoint`, and it is capable of creating both beta and not beta solutions.
 
 You can create solutions that use the beta APIs in one of two ways.  You can run the yeoman generator and add a `--plusbeta` flag in the command line, and it will create a *package.json* file with the `-plusbeta` versions already, or you can simply update the references in *package.json* to use the -plusbeta version.
 
 This is somewhat different than your typical approach, due to the fact that while there are occasionally entire packages that are in beta, it's also common for some beta APIs to be in existing ship packages. It's also not necessarily true that it is a beta version of the next release, as a feature may stay in the preview for more than one release.
+
+> See [Try SharePoint Framework preview capabilities](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/try-preview-capabilities) for more details on the `plusbeta ` option.
 
 # What is New in This Release
 
@@ -39,11 +41,11 @@ For example:
 yo @microsoft/sharepoint --package-manager pnpm
 ```
 
-> See [SPFx Yeoman documentation](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/toolchain/scaffolding-projects-using-yeoman-sharepoint-generator) for more support.
+> See [SPFx Yeoman documentation](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/toolchain/scaffolding-projects-using-yeoman-sharepoint-generator) for more details on the `package-manager` command line support.
 
 ### Support for customized Yeoman Generators
 
-We have reworked the generator to follow best practices.  This should allow you to leverage our generator for your own custom generators.
+We have reworked the generator to follow best practices.  This should allow you to leverage our generator for your own custom generators. We will start new open-source initiative on this under the SharePoint Dev community (PnP) to offer new supported platforms like Angular Elements and Vue.js. 
 
 ### Other minor changes
 
@@ -62,5 +64,7 @@ Next version will be 1.6.0 and we are planning to have at least following featur
  
 + A package to help get browser notifications when another user updates a library (socket.io)
 + The ability to deploy an extension tenant-wide
++ GA of Graph and 3rd party API execution from the SPFx solution
++ GA of Dialog Framework
 + Support for React 16
 + ... and more ...
