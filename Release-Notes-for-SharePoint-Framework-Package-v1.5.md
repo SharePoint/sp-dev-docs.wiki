@@ -57,6 +57,19 @@ There have been some updates that explicitly require updates to packages:
 + Added 10 additional tslint rules from tslint-microsoft-config to detect common security vulnerabilities
 + Fixed an issue in package-solution where warnings were causing the build to incorrectly fail
 
+### How to migrate
++ Update your package.json file to point to the desired version of the @microsoft packages that currently point to 1.4.1 (or whatever version of the framework you were using).  You'll want 1.5.0 or 1.5.0-plusbeta
++ Make sure your package.json file has the following in its dependencies
+`    "@types/webpack-env": "1.13.1",
+    "@types/es6-promise": "0.0.33"`
++ Make sure your tsconfig.json file has the following in it's types section:
+`    "types": [
+      "es6-promise",
+      "webpack-env"
+    ],`
++ delete your node_modules and your package-lock.json file
++ install using your favourite package manager (npm, pnpm or yarn)
+
 ### What's coming next?
 
 Next version will be 1.6.0 and we are planning to have at least following features (subject to change):
