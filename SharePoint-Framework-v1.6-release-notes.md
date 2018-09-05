@@ -1,6 +1,6 @@
-# Release notes for 1.6.0
+# Release notes for SharePoint Framework 1.6
 
-Hello, and welcome to SharePoint Framework Release 1.6.0
+Hello, and welcome to SharePoint Framework Release 1.6
 
 In this release are two main features: The final release of the **WebAPI feature** first previewed in 1.4.1, and a new feature that allows for **extensions to be configured tenant wide** without a need for activating or configuring every site.
 
