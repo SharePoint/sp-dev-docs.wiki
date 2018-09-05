@@ -36,4 +36,5 @@ We found some classes in the `sp-dialog` package that were marked as Beta.  We h
 ## How to migrate to 1.6.0
 As usual, update your package.json files to point to the 1.6.0 version.  You'll need to make the changes laid out in the Build and Tooling changes section.
 
-
+## What is going away in the future:
+This is the last release where the build tools will support Node 6.
