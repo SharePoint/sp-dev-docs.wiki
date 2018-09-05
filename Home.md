@@ -40,6 +40,7 @@ Provide Feedback:
 
 
 ## Release notes
+* [1.6 Release notes](v-1.6-release-notes) - 5th of September 2018
 * [1.5.1 Release notes](Release-Notes-for-SPFx-Package-Version-1.5.1.md) - 25th of June 2018
 * [1.5 Release notes](Release-Notes-for-SharePoint-Framework-Package-v1.5.md) - 5th of June 2018
 * [1.4.1 Release notes](Release-Notes-for-SPFx-Package-Version-1.4.1.md)  - 15th of February 2018
