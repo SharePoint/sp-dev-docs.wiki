@@ -10,7 +10,7 @@ For the **WebAPI** feature, there are a few changes introduced in the GA (genera
 
 - [Connect to Azure AD-secured APIs in SharePoint Framework solutions](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/use-aadhttpclient).  
 
-On a related note, **any permissions that were granted previous to the 1.6.0 release will need to be re-granted**, as we have changed which AAD application is used.
+> On a related note, **any permissions that were granted previous to the 1.6.0 release will need to be re-granted**, as we have changed which AAD application is used.
 
 * Use the `MSGraphHttpClient`. It exists on the context of your component (web part or extension).  Note that for performance reasons, the full code is loaded on demand, so it is accessed via a promise.
 * **Stop** using `GraphHttpClient` (if you haven't already stopped).  Sometime in the next month or so we will remove it completely from our code.  Any solutions that you have that use it will stop working.
