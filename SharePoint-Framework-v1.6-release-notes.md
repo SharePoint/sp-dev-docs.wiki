@@ -12,9 +12,9 @@ For the **WebAPI** feature, there are a few changes introduced in the GA (genera
 
 > IMPORTANT - **any permissions that were granted previous to the 1.6.0 release will need to be re-granted**, as we have changed which AAD application is used.
 
-* Use the `MSGraphHttpClient`. It exists on the context of your component (web part or extension).  Note that for performance reasons, the full code is loaded on demand, so it is accessed via a promise.
+* Use the `MSGraphClient`. It exists on the context of your component (web part or extension).  Note that for performance reasons, the full code is loaded on demand, so it is accessed via a promise.
 * **Stop** using `GraphHttpClient` (if you haven't already stopped).  Sometime in the next month or so we will remove it completely from our code.  Any solutions that you have that use it will stop working.
-* Similar to `MSGraphHttpClient`, there is a general `AadHttpClient` off the context for making calls to AAD secured endpoints, as well as an AadTokenProvider that you can use to get auth tokens manually.
+* Similar to `MSGraphClient`, there is a general `AadHttpClient` off the context for making calls to AAD secured endpoints, as well as an AadTokenProvider that you can use to get auth tokens manually.
 
 
 ## New for 1.6.0 - Tenant Wide Deployment of extensions.
