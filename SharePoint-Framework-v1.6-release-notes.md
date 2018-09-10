@@ -25,10 +25,11 @@ You can now make tenant-wide configurations for extensions.  The easiest way (as
 
 ## Build and tooling changes in 1.6.0
 
-We are trying to move away from some of the wrappers around common build tools.  The first two are the tslint and ts compiler steps.  Because of these changes, your previous code will not compile without a couple of changes.  
+We are trying to move away from some of the wrappers around common build tools.  The first two are the tslint and ts compiler steps.  Because of these changes, your previous code will not compile without a few of changes.  
 
 * First, you need to have a .ts file at the root of the source directory (by default, we now create one under \src called index.ts that is empty).
 * Second, the `tslint.json` file has changed location (from **\config** to the root of the project) as well as format.  It is now just a standard tslint.json file. The easiest thing to do is create a new project and copy the tslint.json file from it.
+* Third, grab the tsconfig.json file from the root of the new project in step 2, and copy it to the root of the original project.  If you have made change to the tsconfig.json file, you'll want to merge them.
 
 ### Other smaller changes:
 We found some classes in the `sp-dialog` package that were marked as Beta.  We have moved them to the public.
