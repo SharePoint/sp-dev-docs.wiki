@@ -67,3 +67,5 @@ private _handlePlaceholderChange(){
   }
 }
 ```
+
+We will continue to see how we can make this code easier for you to write, but for now this pattern is the safest thing (and it will continue to be the safest).
