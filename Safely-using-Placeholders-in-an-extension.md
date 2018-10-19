@@ -54,7 +54,7 @@ private _handlePlaceholderChange(){
   } else {
     // We have a placeholder - let's make sure that it still exists.
     let index:number = this.context.placeholderProvider.placeholderNames.indexOf(PlaceholderName.Top);
-    if ( isNaN(index) || index < 0)
+    if ( index < 0)
     {
         // The placeholder is no longer here.
         this._topPlaceholder.dispose();
