@@ -2,8 +2,7 @@
   * [Overview](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview)
   * [Enterprise Guidance](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/enterprise-guidance)
   * [API Docs](https://docs.microsoft.com/en-us/javascript/api/overview/sharepoint)
-  * [v1.6 Release notes](SharePoint-Framework-v1.6-release-notes)
-  * [Note regarding Placeholders](Safely-using-Placeholders-in-an-extension)
+  * [v1.7 Release notes](SharePoint-Framework-v1.7-release-notes)
 
 * Getting Started
   * [See dev.office.com/sharepoint](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-development-environment)
