@@ -28,6 +28,8 @@ _Remember to use the --plusbeta option in the generator or reference the -plusbe
 
 For the **Dynamic Data** feature, we've made a number of improvements in the GA (general availability) work.
 
+- [Connect SharePoint Framework components using dynamic data](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/dynamic-data) 
+
 ### Author configuration
 
 The main bulk of the additions between developer preview and GA are around the property pane.  There are a variety of classes introduced to support this, including 
@@ -45,22 +47,39 @@ On the underlying data side of things, the `DynamicDataSourceManager` now expose
 The first built-in datasource is the page context data source.  It is a simplified version of the current PageContext object, returning things like the current user, list, site, etc.  Other data source (like the list / document library web part) will follow.
 
 ## 2019 Support
+
 When you target 2019, you get public/GA feature set from the 2019 product.  This is the public/GA code from version 1.4.1 of the framework
 
 ## SPFx for Teams Tabs (Developer Preview)
+
 You can now create teams tabs solutions using SPFx.  All the build tools, packaging, hosting, CDN and authentication stays the same.  There is now a property available on the context object called `microsoftTeams` that exposes the Teams sdk object.  From there, if your solution is being hosted as a Teams app, you will have access to the full Teams context object, containing things like the team name, ID, channel, etc.  Just side-load a teamsApp.zip file with the manifest we provide in the Yeoman generated project.  For more information, you can look at the latest tutorial here (**link coming soon**)
 
+- [Building Microsoft Teams Tabs using SharePoint Framework](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/integrate-with-teams-introduction)
+- [Building Microsoft Teams tab using SharePoint Framework - Tutorial](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/get-started/using-web-part-as-ms-teams-tab) 
+
 ## Teams-based Apps in SharePoint (Developer Preview)
+
 If you have created a provider-hosted teams tab solution, you can now upload the solution directly to the SharePoint app catalog, and the tab will be available as a webpart.  The latest teams sdk has a SharePoint context object available that provides the same PageContext object that you have access to in SharePoint (the initial release of the teams SDK has it typed as any, a future release of the sdk will have the full interface.  However, the object will be the same).  For a better experience, you can host this provider hosted app in the new *Full page app* feature.
 
+- [Hosting Microsoft Teams Tabs as a solution in SharePoint](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/using-teams-solutions-in-sharepoint)
+
 ## Full page apps (Developer Preview)
-One thing that has been asked for quite a while is the ability to create full page apps in SPFx.  We think we have a better solution, which is to create a page layout that hosts a single webpart that covers the entire content area of the page.  Things like navigation and the header still exist, and follow the form and style of the rest of the site (so an app page in a communications site won't have left nav, while an app page in a teamsite will).  In the future, as extensions expand and allow for other customizations, those customizations will carry over.  This will mean that you as a developer only need to focus on your content, and not do a bunch of work to try and make the app page look like every other page in the system, handle fast-page navigation, handle application customizers, etc.  There is a property on the `BaseWebPartContext` object called `formFactor` that will let you know if you know if you are full size or standard.  To create an app page, see here.  (**Link coming soon**)
+
+One thing that has been asked for quite a while is the ability to create full page apps in SPFx.  We think we have a better solution, which is to create a page layout that hosts a single webpart that covers the entire content area of the page.  Things like navigation and the header still exist, and follow the form and style of the rest of the site (so an app page in a communications site won't have left nav, while an app page in a teamsite will).  In the future, as extensions expand and allow for other customizations, those customizations will carry over.  This will mean that you as a developer only need to focus on your content, and not do a bunch of work to try and make the app page look like every other page in the system, handle fast-page navigation, handle application customizers, etc.  There is a property on the `BaseWebPartContext` object called `formFactor` that will let you know if you know if you are full size or standard.  To create an app page, see here.
+
+- [Using single part app pages in SharePoint Online](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/single-part-app-pages)
 
 ## Domain Isolated WebParts (Developer Preview)
-From the beginning of SPFx, we've always stated that iFrames have a purpose, but that the primary solution didn't need them.  Now that the framework has matured, it's time to unlock the scenarios where iFrames were important - namely, when you need a different level of permissions for a webpart than the rest of the page/tenancy.  Building on the Web API feature from 1.6, by setting the `isDomainIsolated` property in your package-solution.json file tp true.  When you do this, all webparts in the solution will run in a separate domain with it's own set of permissions.  The framework will handle the creation of the iFrame, passing data back and forth to allow the property pane to work correctly, etc.  You manage the permissions for this solution in the same admin page that you manage the SPFx permissions for the rest of the tenancy.  In this developer preview, dynamic data across webparts from the main page and a domain isolated webpart is not supported.
+
+From the beginning of SPFx, we've always stated that iFrames have a purpose, but that the primary solution didn't need them.  Now that the framework has matured, it's time to unlock the scenarios where iFrames were important - namely, when you need a different level of permissions for a webpart than the rest of the page/tenancy.  Building on the Web API feature from 1.6, by setting the `isDomainIsolated` property in your package-solution.json file tp true.  When you do this, all web parts in the solution will run in a separate domain with it's own set of permissions.  The framework will handle the creation of the iFrame, passing data back and forth to allow the property pane to work correctly, etc.  You manage the permissions for this solution in the same admin page that you manage the SPFx permissions for the rest of the tenancy.  In this developer preview, dynamic data across webparts from the main page and a domain isolated webpart is not supported.
+
+- [Isolated web parts](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/isolated-web-parts)
 
 ## ListSubscriptions in the browser (Developer Preview)
+
 The newly published `@microsoft\sp-list-subscription` package allows you to register for browser events when an underlying library is updated.  You provide the library information and a callback function, and when the library is updated, your callback will be called.  See this tutorial for a full example (**Link coming soon**)
+
+- [Subscribe to list notifications](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/subscribe-to-list-notifications)
 
 ## Other changes:
 
