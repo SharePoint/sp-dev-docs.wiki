@@ -70,6 +70,7 @@ We have made a couple of methods on the `SPComponentLoader` public.  `getManifes
 
 ## What's removed
 We have removed support for Node 6 in this release.
+We have removed the previously deprecated use of MSGraphClient from sp-client-preview.  You should use the GA version from 1.6 that is in the sp-http package.
 
 ## How to migrate to 1.7.0
 As usual, update your package.json files to point to the 1.7.0 version.  If you are migrating from a version earlier than 1.6.0, you'll need to make the changes laid out in the Build and Tooling changes section of the 1.6.0 release notes.
