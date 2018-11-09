@@ -29,6 +29,7 @@ _Remember to use the --plusbeta option in the generator or reference the -plusbe
 For the **Dynamic Data** feature, we've made a number of improvements in the GA (general availability) work.
 
 - [Connect SharePoint Framework components using dynamic data](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/dynamic-data) 
+- [Sample client-side web part using Dynamic Data in 1.7](https://github.com/SharePoint/sp-dev-fx-webparts/tree/master/samples/react-events-dynamicdata)
 
 ### Author configuration
 
@@ -80,6 +81,7 @@ From the beginning of SPFx, we've always stated that iFrames have a purpose, but
 The newly published `@microsoft\sp-list-subscription` package allows you to register for browser events when an underlying library is updated.  You provide the library information and a callback function, and when the library is updated, your callback will be called.  See this tutorial for a full example (**Link coming soon**)
 
 - [Subscribe to list notifications](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/subscribe-to-list-notifications)
+- [Code sample showing how ListSubscriptions work](https://github.com/SharePoint/sp-dev-fx-webparts/tree/master/samples/react-realtime-documents)
 
 ## Other changes:
 
