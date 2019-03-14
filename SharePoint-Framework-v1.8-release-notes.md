@@ -12,9 +12,12 @@ We’re excited to release the following features:
 - **Support for Section background styling on modern pages**
 - **Deprecating legacy Fabric CSS consumption**
 
-_Beta features are only available when specifying the `--plusbeta` option in the generator or specifying the plusbeta versions as dependencies in your package.json._
+_Beta features (preview capabilities) are only available when specifying the `--plusbeta` option in the generator or specifying the plusbeta versions as dependencies in your package.json._
+
+Notice that we will be releasing more updated documentation and guidance videos during upcoming days and weeks. Your feedback on needed assets and topics is more than welcome. If you find any issues related to this release, please do use the [sp-dev-docs issue list](https://github.com/SharePoint/sp-dev-docs/issues) for sharing your findings with Microsoft and others in the community. 
 
 ##  SPFx development for Teams tabs
+
 Teams Tabs solutions using SPFx is now fully supported.  Add `‘TeamsTab’` to the `supportedHosts` property in the web part manifest and deploy it to the app catalog.  From there, you can choose the solution and click the "Sync to Teams" button.  The web part will now appear as an app in teams.  When a web part is hosted in a Teams Tab it will have access to the Teams SDK via the web part context.  There are the following changes from the beta release in 1.7:
 - Initial configuration and subsequent configuration is handled using the Property Pane
 - The manifest property `canUpdateConfiguration` can be set to false to disable configuration after the initial configuration
@@ -23,6 +26,11 @@ Teams Tabs solutions using SPFx is now fully supported.  Add `‘TeamsTab’` to
 - Update teams-js to 1.4.1
 - Locale is driven by the current Teams Locale
 
+See more from 
+
+* Building Microsoft Teams Tabs using SharePoint Framework
+* Building Microsoft Teams tab using SharePoint Framework - Tutorial
+* Create Microsoft Teams manifest manually for a web part and deploy it to Microsoft Teams
 
 ## App Pages
 We frequently receive requests to have a single-page-app framework in SPFx.  We hope App Pages will meet the majority of the goals around SPAs while providing a similar development model and user experience.  App pages are a new SharePoint modern page layout, which hosts a single web part on the entire page; keeping the look and feel (navigation, header, theme, etc.) consistent.  Adding `’SharePointFullPage’` to the `supportedHosts` property of the web part manifest will add an App Page with the web part option when creating a new page.  The web part can be configured (unless the `canUpdateConfiguration` property is `false`), but the page layout / content cannot be modified.  
