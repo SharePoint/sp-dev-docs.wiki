@@ -73,7 +73,9 @@ Note that the compiler you use needs to be reflected in your `tsconfig.json` fil
 
 ## Deprecating legacy Fabric CSS consumption
 
-Since the 1.0 release of SPFx, we have added a bunch of Fabric CSS to the page. Although we have changed how Fabric CSS works since then, we continued adding the old version of Fabric CSS to the page. This wound up adding a considerable about of unneeded CSS. Starting with SPFx 1.8.0, solutions will no longer load the old Fabric CSS. If your solution still needs the pre-1.8.0 behavior, add `”loadLegacyFabricCss”: true` to your component manifest.  If your styles are not working correctly after upgrading to 1.8.0, you might need to switch this setting.
+Since the 1.0 release of SPFx, we have added a bunch of Fabric CSS to the page. Although we have changed how Fabric CSS works since then, we continued adding the old version of Fabric CSS to the page. This wound up adding a considerable about of unneeded CSS. Starting with SPFx 1.8.0, solutions will no longer load the old Fabric CSS. 
+
+If your solution still needs the pre-1.8.0 behavior, add `”loadLegacyFabricCss”: true` to your component manifest.  If your styles are not working correctly after upgrading to 1.8.0, you might need to switch this setting.
 
 ## Web part variant theming in SharePoint modern pages
 
@@ -84,38 +86,44 @@ See more from:
 * [Supporting section backgrounds](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/guidance/supporting-section-backgrounds)
 
 ## Removing PropertyPane code out of sp-webpart-base
-We are moving the property pane code to a different package (@microsoft/sp-property-pane) that contains all the property pane logic that previously existed in @microsoft/sp-webpart-base.  Solutions that are currently running will continue to work (we will forward the calls approperiately), but the public property pane APIs on the sp-webpart-base are deprecated in 1.8, and will be removed in the 1.9 release.  Your code changes simple needs to change the imported package.  They have the exact same types and signatures; they are just located in a different package.  This allows us to only load the property pane code (and all its dependent packages) only when needed.
+
+We are moving the property pane code to a different package (`@microsoft/sp-property-pane`) that contains all the property pane logic that previously existed in @microsoft/sp-webpart-base.  Solutions that are currently running will continue to work (we will forward the calls appropriately), but the public property pane APIs on the `sp-webpart-base` are deprecated in 1.8, and will be removed in the 1.9 release.  
+
+Your code changes simple needs to change the imported package. They have the exact same types and signatures; they are just located in a different package.  This allows us to only load the property pane code (and all its dependent packages) only when needed.
 
 ## How to migrate to 1.8.0
 
-- update package.json and change all the references to 1.7.0 or 1.7.1 packages and have them reference 1.8.0
-- Make sure that there is an entry in the devDependency section of package.json referencing `"@microsoft/sp-tslint-rules": "1.8.0"` 
-- Add a rush-stack-compiler package as a dev dependency.  To use TypeScript 2.7, add the following line: `"@microsoft/rush-stack-compiler-2.7": "0.4.0"`,  To use TypeScript 3.3, add the line `"@microsoft/rush-stack-compiler-3.3": "0.1.7"`
-- Next, you need to update your tsconfig.json file to extend the TypeScript configuration for your version of the rush-stack-compiler.  You do this by modifying the top of the file as follows:
+1. update `package.json` and change all the references from 1.7.0 or 1.7.1 packages and have them reference 1.8.0
+
+1. Make sure that there is an entry in the `devDependency` section of `package.json` referencing `"@microsoft/sp-tslint-rules": "1.8.0"` 
+
+1. Add a `rush-stack-compiler` package as a dev dependency. To use TypeScript 2.7, add the following line: `"@microsoft/rush-stack-compiler-2.7": "0.4.0"`,  To use TypeScript 3.3, add the line `"@microsoft/rush-stack-compiler-3.3": "0.1.7"`
+
+1. Next, you need to update your tsconfig.json file to extend the TypeScript configuration for your version of the rush-stack-compiler.  You do this by modifying the top of the file as follows:
 For rush-stack-compiler-2.7, the top of the tsconfig.json file would look like
-```
+    ```
     {
        "extends": "./node_modules/@microsoft/rush-stack-compiler-2.7/includes/tsconfig-web.json", 
        "compilerOptions": {
            ...
-```
-for rush-stack-compiler-3.3, the top of the tsconfig.json file would look like
-```  
+    ```
+    for rush-stack-compiler-3.3, the top of the tsconfig.json file would look like
+    ```  
     {
        "extends": "./node_modules/@microsoft/rush-stack-compiler-3.3/includes/tsconfig-web.json", 
        "compilerOptions": {
            ...
-```
+    ```
 
-- Fix all the new and interesting tslint errors that are now getting raised with a newer compiler.  For large projects, this might take a while.  The default behavior of the TS compilers is getting stricter, but your code will be the better for it.
+1. Fix all the new and interesting tslint errors that are now getting raised with a newer compiler.  For large projects, this might take a while.  The default behavior of the TS compilers is getting stricter, but your code will be the better for it.
 
 ## Known issues and limitations
 
-The new end user experience to create app pages is dependent on the new Add a Page experience in modern pages.  This is being rolled out now but release in your tenant may be a few days behind.
+The new end-user experience to create app pages is dependent on the new Add a Page experience in modern pages. This is being rolled out now but release in your tenant may be a few days behind.
 
 As mentioned in the Typescript support section, some of the more recent builds of the rush-stack-compiler that we use are having problems.  The earlier versions work.  We will publish updates and notifications when this is addressed.
 
-The updated provider hosted model (using the teams SDK) is still in preview.
+The updated provider hosted model for hosting Microsoft Teams solutions in SharePoint Online (using the teams SDK) is still in preview. 
 
 Dynamic data support for isolated domain parts is limited to the page context data source.  Full support for dynamic data across the iFrame boundary will come in a future update.
 
