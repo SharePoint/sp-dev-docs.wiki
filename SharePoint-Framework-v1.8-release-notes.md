@@ -28,9 +28,9 @@ Teams Tabs solutions using SPFx is now fully supported.  Add `‘TeamsTab’` to
 
 See more from 
 
-* Building Microsoft Teams Tabs using SharePoint Framework
-* Building Microsoft Teams tab using SharePoint Framework - Tutorial
-* Create Microsoft Teams manifest manually for a web part and deploy it to Microsoft Teams
+* [Building Microsoft Teams Tabs using SharePoint Framework](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/integrate-with-teams-introduction)
+* [Building Microsoft Teams tab using SharePoint Framework - Tutorial](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/get-started/using-web-part-as-ms-teams-tab)
+* [Create Microsoft Teams manifest manually for a web part and deploy it to Microsoft Teams](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/guidance/creating-team-manifest-manually-for-webpart)
 
 ## App Pages
 We frequently receive requests to have a single-page-app framework in SPFx.  We hope App Pages will meet the majority of the goals around SPAs while providing a similar development model and user experience.  App pages are a new SharePoint modern page layout, which hosts a single web part on the entire page; keeping the look and feel (navigation, header, theme, etc.) consistent.  Adding `’SharePointFullPage’` to the `supportedHosts` property of the web part manifest will add an App Page with the web part option when creating a new page.  The web part can be configured (unless the `canUpdateConfiguration` property is `false`), but the page layout / content cannot be modified.  
