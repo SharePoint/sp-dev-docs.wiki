@@ -5,18 +5,12 @@ Hello, and welcome to SharePoint Framework Release 1.8!
 We’re excited to release the following features:
 
 - **SPFx development of Teams Tabs** 
-
 - **App Pages**
-
-- **Webparts in Isolated Domains**
-
+- **Web parts in Isolated Domains**
 - **Library Components (preview)**
-
 - **Support for TypeScript 2.7, 2.9 and 3.x**
-
 - **Support for Section background styling on modern pages**
-
-- **Deprecating legacy Fabric css consumption**
+- **Deprecating legacy Fabric CSS consumption**
 
 _Beta features are only available when specifying the `--plusbeta` option in the generator or specifying the plusbeta versions as dependencies in your package.json._
 
@@ -48,11 +42,11 @@ In this release, we've done work to separate out the version of typescript from 
 ## Deprecating legacy Fabric css consumption
 Since the 1.0 release of SPFx, we have added a bunch of Fabric CSS to the page.  Although we have changed how Fabric CSS works since then, we continued adding the old version of Fabric CSS to the page.  This wound up adding a considerable about of unneeded CSS.  Starting with SPFx 1.8.0, solutions will no longer load the old Fabric CSS.  If your solution still needs the pre-1.8.0 behavior, add `”loadLegacyFabricCss”: true` to your component manifest.  If your styles are not working correctly after upgrading to 1.8.0, you might need to switch this setting.
 
-## Web part variant themeing in SharePoint modern pages
+## Web part variant theming in SharePoint modern pages
 SharePoint modern pages recently released a feature to have section background colors.  Web parts can update their theming to reflect the background color the web part is rendering over.  Setting the `supportsThemeVariants` property in the web part manifest to `true` will disable the default behavior of always rendering a white background.  Web parts can then use the SPFx `ThemeProvider` to be notified of background color changes.
 
 ## Removing PropertyPane code out of sp-webpart-base
-We are moving the property pane code to a different package (@microsoft/sp-property-pane) that contains all the property pane logic that previously existed in @microsoft/sp-webpart-base.  Solutions that are currently running will continue to work (we will forward the calls approperiately), but the public property pane APIs on the sp-webpart-base are deprecated in 1.8, and will be removed in the 1.9 release.  Your code change simple needs to change the imported package.  They have the exact same types and signatures, they are just located in a different package.  This allows us to only load the property pane code(and all it's dependent packages) only when needed.
+We are moving the property pane code to a different package (@microsoft/sp-property-pane) that contains all the property pane logic that previously existed in @microsoft/sp-webpart-base.  Solutions that are currently running will continue to work (we will forward the calls approperiately), but the public property pane APIs on the sp-webpart-base are deprecated in 1.8, and will be removed in the 1.9 release.  Your code changes simple needs to change the imported package.  They have the exact same types and signatures; they are just located in a different package.  This allows us to only load the property pane code (and all its dependent packages) only when needed.
 
 ## How to migrate to 1.8.0
 
@@ -79,11 +73,11 @@ for rush-stack-compiler-3.3, the top of the tsconfig.json file would look like
 
 ## Known issues and limitations
 
-The new end user experience to create app pages is dependent on the new Add a Page experience in modern pages.  This is being rolled out now, but release in your tenant may be a few days behind.
+The new end user experience to create app pages is dependent on the new Add a Page experience in modern pages.  This is being rolled out now but release in your tenant may be a few days behind.
 
 As mentioned in the Typescript support section, some of the more recent builds of the rush-stack-compiler that we use are having problems.  The earlier versions work.  We will publish updates and notifications when this is addressed.
 
-The updated provider hosted model (using the teams sdk) is still in preview.
+The updated provider hosted model (using the teams SDK) is still in preview.
 
 Dynamic data support for isolated domain parts is limited to the page context data source.  Full support for dynamic data across the iFrame boundary will come in a future update.
 
