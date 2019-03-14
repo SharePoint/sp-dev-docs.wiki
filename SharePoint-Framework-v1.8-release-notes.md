@@ -26,15 +26,21 @@ Teams Tabs solutions using SPFx is now fully supported.  Add `‘TeamsTab’` to
 - Update teams-js to 1.4.1
 - Locale is driven by the current Teams Locale
 
-See more from 
+See more from: 
 
 * [Building Microsoft Teams Tabs using SharePoint Framework](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/integrate-with-teams-introduction)
 * [Building Microsoft Teams tab using SharePoint Framework - Tutorial](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/get-started/using-web-part-as-ms-teams-tab)
 * [Create Microsoft Teams manifest manually for a web part and deploy it to Microsoft Teams](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/guidance/creating-team-manifest-manually-for-webpart)
 
 ## App Pages
+
 We frequently receive requests to have a single-page-app framework in SPFx.  We hope App Pages will meet the majority of the goals around SPAs while providing a similar development model and user experience.  App pages are a new SharePoint modern page layout, which hosts a single web part on the entire page; keeping the look and feel (navigation, header, theme, etc.) consistent.  Adding `’SharePointFullPage’` to the `supportedHosts` property of the web part manifest will add an App Page with the web part option when creating a new page.  The web part can be configured (unless the `canUpdateConfiguration` property is `false`), but the page layout / content cannot be modified.  
 The end user creation of app pages should rolling out later this month with the new page creation experience.  In the meantime, there is a static page (located at _layouts/15/appPageHost.aspx?componentId=yourComponentGuidHere) that will host any component in an app page.  This page is rolling out now, and should be available at release time, or a day or two later, depending on your tenant.
+
+See more from: 
+
+* [Using single part app pages in SharePoint Online](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/single-part-app-pages)
+
 
 ## Domain isolated web parts
 Domain isolated web parts
