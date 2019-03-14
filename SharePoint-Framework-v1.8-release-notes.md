@@ -43,12 +43,21 @@ See more from:
 
 
 ## Domain isolated web parts
-Domain isolated web parts
+
 SPFx components running inside the current page is simple and fast.  However, there are scenarios where a stronger level of isolation is desired.  Domain isolated web parts run in an iframe with a separate domain, which can have different permissions from the host page.  This allows, for example, a web part to access the current user’s email without giving all code running in the tenant the same level of access.  The domain and its AAD app is created and managed for the tenant - the tenant admin will need to approve the permissions requested by the solution.  For end users, the web part looks and behaves like any other web part.  _At this time, domain isolated web parts only support Dynamic Data in the Page Context.  Full part-to-part communication will come in a future update._
 
+See more from: 
+
+* [Isolated web parts](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/isolated-web-parts)
 
 ## Library Components (Preview)
-You can now create libraries that other SPFx components can reference.  They are a bit tricky to use, so we will be publishing a separate document that describes them in more detail.  The trick is that you need to publish your library to an npm feed (internal is fine) in order to consume it. *This is currently in preview.*
+
+You can now create libraries that other SPFx components can reference.  They are a bit tricky to use, so we will be publishing a separate document that describes them in more detail.  The trick is that you need to publish your library to an npm feed (internal is fine) in order to consume it. *This is currently in preview*.
+
+See more from: 
+
+* [Using library component type in SharePoint Framework](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/library-component-overview)
+* [Building solutions with the library component type in SharePoint Framework](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/library-component-tutorial)
 
 ## Support for TypeScript 2.7, 2.9 and 3.x
 In this release, we've done work to separate out the version of typescript from the version of the SPFx framework you are using.  You can now specify the version of TS you want to use separate from the build system itself.  You can use any compiler listed under at https://www.npmjs.com/search?q=%40microsoft%2Frush-stack-compiler .  Note that the compiler you use needs to be reflected in your tsconfig.json file, with a reference to   "extends": "./node_modules/@microsoft/rush-stack-compiler-2.7/includes/tsconfig-web.json", that matches the version of the rush-stack-compiler you include.  *We noticed at the last moment that some of the recent versions of the rush-stack-compiler packages aren't working correctly.  If you find that the npm install gives warnings regarding peer dependencies for TypeScript, and the build fails with complaints of not finding a compiler, use an earlier version of the package.  For example, version 0.5.7 of the rush-stack-compiler-2.7 package works, version 0.6.8 of the rush-stack-compiler-2.9 package works, 0.5.9 of the rush-stack-compiler-3.0 package works, and 0.1.7 of the rush-stack-compiler-3.3 package works.*
