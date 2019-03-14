@@ -37,7 +37,7 @@ See more from:
 
 We frequently receive requests to have a single-page-app framework in SPFx.  We hope App Pages will meet the majority of the goals around SPAs while providing a similar development model and user experience.  App pages are a new SharePoint modern page layout, which hosts a single web part on the entire page; keeping the look and feel (navigation, header, theme, etc.) consistent.  Adding `’SharePointFullPage’` to the `supportedHosts` property of the web part manifest will add an App Page with the web part option when creating a new page. 
 
-The web part can be configured (unless the `canUpdateConfiguration` property is `false`), but the page layout / content cannot be modified. The end user creation of app pages should rolling out later this month with the new page creation experience.  In the meantime, there is a static page (located at _layouts/15/appPageHost.aspx?componentId=yourComponentGuidHere) that will host any component in an app page.  This page is rolling out now, and should be available at release time, or a day or two later, depending on your tenant.
+The web part can be configured (unless the `canUpdateConfiguration` property is `false`), but the page layout/content cannot be modified. The end user creation of app pages should be rolling out later this month with the new page creation experience.  In the meantime, there is a static page (located at _layouts/15/appPageHost.aspx?componentId=yourComponentGuidHere) that will host any component in an app page.  This page is rolling out now and should be available at release time, or a day or two later, depending on your tenant.
 
 See more from: 
 
@@ -46,7 +46,9 @@ See more from:
 
 ## Domain isolated web parts
 
-SPFx components running inside the current page is simple and fast.  However, there are scenarios where a stronger level of isolation is desired.  Domain isolated web parts run in an iframe with a separate domain, which can have different permissions from the host page.  This allows, for example, a web part to access the current user’s email without giving all code running in the tenant the same level of access.  The domain and its AAD app is created and managed for the tenant - the tenant admin will need to approve the permissions requested by the solution.  For end users, the web part looks and behaves like any other web part.  _At this time, domain isolated web parts only support Dynamic Data in the Page Context.  Full part-to-part communication will come in a future update._
+SPFx components running inside the current page is simple and fast.  However, there are scenarios where a stronger level of isolation is desired.  Domain isolated web parts run in an iframe with a separate domain, which can have different permissions from the host page.  This allows, for example, a web part to access the current user’s email without giving all code running in the tenant the same level of access. 
+
+The domain and its AAD app are created and managed for the tenant - the tenant admin will need to approve the permissions requested by the solution.  For end users, the web part looks and behaves like any other web part.  _At this time, domain isolated web parts only support Dynamic Data in the Page Context.  Full part-to-part communication will come in a future update._
 
 See more from: 
 
@@ -62,13 +64,24 @@ See more from:
 * [Building solutions with the library component type in SharePoint Framework](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/library-component-tutorial)
 
 ## Support for TypeScript 2.7, 2.9 and 3.x
-In this release, we've done work to separate out the version of typescript from the version of the SPFx framework you are using.  You can now specify the version of TS you want to use separate from the build system itself.  You can use any compiler listed under at https://www.npmjs.com/search?q=%40microsoft%2Frush-stack-compiler .  Note that the compiler you use needs to be reflected in your tsconfig.json file, with a reference to   "extends": "./node_modules/@microsoft/rush-stack-compiler-2.7/includes/tsconfig-web.json", that matches the version of the rush-stack-compiler you include.  *We noticed at the last moment that some of the recent versions of the rush-stack-compiler packages aren't working correctly.  If you find that the npm install gives warnings regarding peer dependencies for TypeScript, and the build fails with complaints of not finding a compiler, use an earlier version of the package.  For example, version 0.5.7 of the rush-stack-compiler-2.7 package works, version 0.6.8 of the rush-stack-compiler-2.9 package works, 0.5.9 of the rush-stack-compiler-3.0 package works, and 0.1.7 of the rush-stack-compiler-3.3 package works.*
 
-## Deprecating legacy Fabric css consumption
-Since the 1.0 release of SPFx, we have added a bunch of Fabric CSS to the page.  Although we have changed how Fabric CSS works since then, we continued adding the old version of Fabric CSS to the page.  This wound up adding a considerable about of unneeded CSS.  Starting with SPFx 1.8.0, solutions will no longer load the old Fabric CSS.  If your solution still needs the pre-1.8.0 behavior, add `”loadLegacyFabricCss”: true` to your component manifest.  If your styles are not working correctly after upgrading to 1.8.0, you might need to switch this setting.
+In this release, we've done work to separate out the version of typescript from the version of the SPFx framework you are using.  You can now specify the version of TS you want to use separate from the build system itself.  You can use any compiler listed under at https://www.npmjs.com/search?q=%40microsoft%2Frush-stack-compiler .  
+
+Note that the compiler you use needs to be reflected in your `tsconfig.json` file, with a reference to `"extends": "./node_modules/@microsoft/rush-stack-compiler-2.7/includes/tsconfig-web.json"`, that matches the version of the rush-stack-compiler you include.  
+
+*We noticed at the last moment that some of the recent versions of the rush-stack-compiler packages aren't working correctly. If you find that the npm install gives warnings regarding peer dependencies for TypeScript, and the build fails with complaints of not finding a compiler, use an earlier version of the package. For example, version 0.5.7 of the rush-stack-compiler-2.7 package works, version 0.6.8 of the rush-stack-compiler-2.9 package works, 0.5.9 of the rush-stack-compiler-3.0 package works, and 0.1.7 of the rush-stack-compiler-3.3 package works.*
+
+## Deprecating legacy Fabric CSS consumption
+
+Since the 1.0 release of SPFx, we have added a bunch of Fabric CSS to the page. Although we have changed how Fabric CSS works since then, we continued adding the old version of Fabric CSS to the page. This wound up adding a considerable about of unneeded CSS. Starting with SPFx 1.8.0, solutions will no longer load the old Fabric CSS. If your solution still needs the pre-1.8.0 behavior, add `”loadLegacyFabricCss”: true` to your component manifest.  If your styles are not working correctly after upgrading to 1.8.0, you might need to switch this setting.
 
 ## Web part variant theming in SharePoint modern pages
+
 SharePoint modern pages recently released a feature to have section background colors.  Web parts can update their theming to reflect the background color the web part is rendering over.  Setting the `supportsThemeVariants` property in the web part manifest to `true` will disable the default behavior of always rendering a white background.  Web parts can then use the SPFx `ThemeProvider` to be notified of background color changes.
+
+See more from: 
+
+* [Supporting section backgrounds](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/guidance/supporting-section-backgrounds)
 
 ## Removing PropertyPane code out of sp-webpart-base
 We are moving the property pane code to a different package (@microsoft/sp-property-pane) that contains all the property pane logic that previously existed in @microsoft/sp-webpart-base.  Solutions that are currently running will continue to work (we will forward the calls approperiately), but the public property pane APIs on the sp-webpart-base are deprecated in 1.8, and will be removed in the 1.9 release.  Your code changes simple needs to change the imported package.  They have the exact same types and signatures; they are just located in a different package.  This allows us to only load the property pane code (and all its dependent packages) only when needed.
