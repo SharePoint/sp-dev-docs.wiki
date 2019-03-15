@@ -69,7 +69,7 @@ In this release, we've done work to separate out the version of typescript from 
 
 Note that the compiler you use needs to be reflected in your `tsconfig.json` file, with a reference to `"extends": "./node_modules/@microsoft/rush-stack-compiler-2.7/includes/tsconfig-web.json"`, that matches the version of the rush-stack-compiler you include.  
 
-*We noticed at the last moment that some of the recent versions of the rush-stack-compiler packages aren't working correctly. If you find that the npm install gives warnings regarding peer dependencies for TypeScript, and the build fails with complaints of not finding a compiler, use an earlier version of the package. For example, version 0.5.7 of the rush-stack-compiler-2.7 package works, version 0.6.8 of the rush-stack-compiler-2.9 package works, 0.5.9 of the rush-stack-compiler-3.0 package works, and 0.1.7 of the rush-stack-compiler-3.3 package works.*
+*We noticed at the last moment that some of the recent versions of the rush-stack-compiler packages aren't working correctly. If you find that the npm install gives warnings regarding peer dependencies for TypeScript, and the build fails with complaints of not finding a compiler, use an earlier version of the package. For example, version 0.5.7 of the rush-stack-compiler-2.7 package works, version 0.6.8 of the rush-stack-compiler-2.9 package works, 0.5.9 of the rush-stack-compiler-3.0 package works, and 0.1.6 of the rush-stack-compiler-3.3 package works.*
 
 ## Deprecating legacy Fabric CSS consumption
 
