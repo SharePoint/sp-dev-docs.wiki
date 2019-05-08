@@ -36,4 +36,4 @@ This is a minor patch release that mostly focuses on build and tooling issues, w
 
 * Improvements to the SharePoint administration API management page (avoiding duplicate and redundant rows).
 
-* Fix an issue where the `DynamicDataSharedDepth` property would not work with 1.8.1 ([#3820](https://github.com/SharePoint/sp-dev-docs/issues/3679)).
+* Fix an issue where the `DynamicDataSharedDepth` property would not work with 1.8.1 ([#3820](https://github.com/SharePoint/sp-dev-docs/issues/3820)).
