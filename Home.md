@@ -40,6 +40,7 @@ Provide Feedback:
 
 
 ## Release notes
+* [1.9 Release notes](SharePoint-Framework-v1.9-release-notes) - 23rd of July 2019
 * [1.8 Release notes](SharePoint-Framework-v1.8-release-notes) - 8th of March 2019
 * [1.7 Release notes](SharePoint-Framework-v1.7-release-notes) - 8th of November 2018
 * [1.6 Release notes](SharePoint-Framework-v1.6-release-notes) - 5th of September 2018
