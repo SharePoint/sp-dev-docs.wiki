@@ -1,5 +1,7 @@
 # Welcome to the SharePoint Framework!
 
+## We are pulling the 1.9.0 packages from NPM. There were a couple of problems with it that we can't work around from the service, and we don't want to have customers have a sub-par experience.  We'll have an update that clears up the hosted workbench and API surface soon.  Sorry for the inconvenience.
+
 The SharePoint Framework (SPFx) is a page and extension model that enables client-side development for building SharePoint experiences. It facilitates easy integration with the SharePoint data and provides support for open source tooling development.
 
 Please check the latest documentation around SharePoint Framework from docs.microsoft.com.
