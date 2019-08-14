@@ -1,6 +1,6 @@
-# Release notes for SharePoint Framework 1.9.0
+# Release notes for SharePoint Framework 1.9.1
 
-Hello, and welcome to SharePoint Framework Release 1.9.0!
+Hello, and welcome to SharePoint Framework Release 1.9.1!
 
 This is a minor release that sees the **Library component moved to General Availability**, and the tooling move from WebPack 3 to **WebPack 4**. There are some minor changes in support for the **Teams SDK** as well.
 
@@ -16,9 +16,9 @@ This is a minor release that sees the **Library component moved to General Avail
 	
 * We continue to improve the admin experience around approving API requests in the service.
 
-## How to migrate from 1.8.2 to 1.9:
+## How to migrate from 1.8.2 to 1.9.1:
 
-1. Update package.json and change all the references from 1.8.2 packages and have them reference 1.9.0
+1. Update package.json and change all the references from 1.8.2 packages and have them reference 1.9.1
 1. Run `npm install`
 
 If you are doing this to existing solution which you had already executed install command, it's recommended to fully delete the solution specific node_modules folder.
