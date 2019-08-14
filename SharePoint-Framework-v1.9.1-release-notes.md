@@ -26,3 +26,8 @@ If you are doing this to existing solution which you had already executed instal
 ## Found some issues? 
 
 Please do report any issues you might find to the [sp-dev-docs issue list](https://github.com/SharePoint/sp-dev-docs/issues), so that we can help addressing them. Thanks
+
+
+## What happened to 1.9 release?
+
+There was an issue around local workbench with the 1.9 release, so it was pulled and now replaced with 1.9.1 release. Issue was not critical, but as it caused confusion, we wanted to ensure that usage is smooth without any additional hacks or other adjustments.
