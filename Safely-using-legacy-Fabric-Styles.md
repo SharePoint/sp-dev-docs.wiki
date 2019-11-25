@@ -2,7 +2,7 @@ If your SPFx solution is reliant on legacy Fabric core styles as documented [her
 
 For solutions using SPFx `< 1.8.2`, no action is required to use legacy Fabric core styles.
 
-For solutions using SPFx `>= 1.8.2`, ensure that the solution manifest demands legacy Fabric core styles be loaded onto the page. This is done by specifying `loadLegacyFabricCss: true` in the solution manifest.
+For solutions using SPFx `>= 1.8.2`, ensure that the webpart manifest demands legacy Fabric core styles be loaded onto the page. This is done by specifying `loadLegacyFabricCss: true` in the solution manifest.
 
 Until recently, a host page bug was present where legacy Fabric core styles were loaded unscoped. Therefore, if another solution demanded the styles, then all other solutions on the page were able to use them. This led to solutions working "by chance" when not rendered in isolation.
 
