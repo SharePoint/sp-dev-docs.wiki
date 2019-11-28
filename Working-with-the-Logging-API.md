@@ -1,4 +1,4 @@
-The SharePoint Framework contains a logging API that can be used to log messages during the lifecycle of your webpart.  The API documentation is here - https://sharepoint.github.io/classes/_sp_client_base_.log.html .  The logging levels are fairly standard, with Verbose being the least important, followed by Info, Warning and Error.
+The SharePoint Framework contains a logging API that can be used to log messages during the lifecycle of your webpart.  The API documentation is here - https://docs.microsoft.com/en-us/javascript/api/sp-core-library/log?view=sp-typescript-latest.  The logging levels are fairly standard, with Verbose being the least important, followed by Info, Warning and Error.
 
 Here is how you go about using it.
 
