@@ -38,8 +38,9 @@ Provide Feedback:
 * [SharePoint StackExchange](http://sharepoint.stackexchange.com/) (please use [#spfx](http://sharepoint.stackexchange.com/tags/spfx/), [#spfx-webparts](http://sharepoint.stackexchange.com/tags/spfx-webparts/), and [#spfx-tooling](http://sharepoint.stackexchange.com/tags/spfx-tooling/) tags)
 * [SharePoint Developer UserVoice](https://sharepoint.uservoice.com/forums/329220-sharepoint-dev-platform)
 
-
 ## Release notes
+
+* [1.10 Release notes](SharePoint-Framework-v1.10-release-notes) - 7th of January 2020
 * [1.9.1 Release notes](SharePoint-Framework-v1.9.1-release-notes) - 14th of August 2019
 * [1.8 Release notes](SharePoint-Framework-v1.8-release-notes) - 8th of March 2019
 * [1.7 Release notes](SharePoint-Framework-v1.7-release-notes) - 8th of November 2018
@@ -49,7 +50,6 @@ Provide Feedback:
 * [1.4.1 Release notes](Release-Notes-for-SPFx-Package-Version-1.4.1.md)  - 15th of February 2018
 * [1.4 Release notes](Release-Notes-for-SPFx-Package-Version-1.4.md) - 7th of December 2017
 * [1.0 (GA) Release notes](Release-Notes-GA.md) - 23rd of February 2017
-
 
 ## Have Fun
 
