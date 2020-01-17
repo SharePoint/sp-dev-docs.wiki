@@ -11,4 +11,9 @@
   * [Working with the Logging API](https://github.com/SharePoint/sp-dev-docs/wiki/Working-with-the-Logging-API)
   * [Known issues](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/known-issues-and-common-questions)
 
+* [Issue List](Issue-List)
+  * [Issue list labels](Issue-List-Labels)
+  * [How to Create a Good Issue](How-to-Create-Good-Issues)
+  * [How to Create a Good Pull Request (PR)](How-to-Create-Good-Pull-Requests)
+
 * [SharePoint Dev Roadmap](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/roadmap)
