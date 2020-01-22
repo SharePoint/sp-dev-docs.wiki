@@ -6,7 +6,7 @@ On this page, learn how we use the issue list in this repo, including:
 - [What doesn't belong in the issue list](#what-doesnt-belong-in-the-issue-list)
 - [Our approach to closed issues](#our-approach-to-closed-issues)
 - [Our approach to locked issues](#our-approach-to-locked-issues)
-- [List automation - the SP Dev Docs bot](#list-automation---the-sp-dev-docs-bot)
+- [List automation - the SP Dev Docs bot](##list-automation---the-msft-github-bot-bot)
 - [Special actions](#special-actions)
 
 ## How we use the issue list
