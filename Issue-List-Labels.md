@@ -1,6 +1,6 @@
 We use labels to classify and categorize issues in this list & strive to classify every issue. Each label has a brief description explaining what it means. You can find those here: **[/SharePoint/sp-dev-docs/labels](/SharePoint/sp-dev-docs/labels)**.
 
-On this page we provide a bit more information on specific labels.
+On this page, we provide a bit more information on specific labels.
 
 ## Needs: Attention
 
@@ -20,13 +20,17 @@ For more guidance, see the page [How to create a good issue](How-to-Create-Good-
 
 ## Needs: Reproduce Steps
 
-Similar to the **Needs: Context Detail** label, this label is used when we can't reproduce an error or problem the OP submitted. In those cases, we're asking for detailed steps to help us replicate the problem. If we can't replicate it, its very hard to help.
+Similar to the **Needs: Context Detail** label, this label is used when we can't reproduce an error or problem the OP submitted. In those cases, we're asking for detailed steps to help us replicate the problem. If we can't replicate it, it is very hard to help.
 
 For more guidance, see the page [How to create a good issue](How-to-Create-Good-Issues).
 
 ## Needs: Triage
 
-Every issue added to the list gets this label. We use this label to identify new issues that have been submitted. Once we triage the issue by either addressing the topic, and/or adding additional labels to classify it, we'll remove the *triage* label.
+Every issue added to the list gets this label. We use this label to identify new issues that have been submitted. Once we triage the issue by either addressing the topic and/or adding additional labels to classify it, we'll remove the *triage* label.
+
+## status:duplicate
+
+Having multiple issues open on the same root problem/bug/error results in a poor experience. This is true not just for the people trying to identify or work the problem as well as those monitoring the status of the issues. As such, if an issue is deemed to be a duplicate post of another issue, we will add a comment with the correct issue to use, add this label, and close the issue.
 
 ## status:tracked
 
@@ -34,13 +38,13 @@ This label indicates Microsoft is tracking the issue in their internal systems. 
 
 ## type:incomplete-issue
 
-This label indicates your issue needs more detail. New issues contain a template with sections you should fill out. Each of these sections also contain some blockquoted sections with guidelines. If you didn't complete the these sections, we'll classify your issue with this tag & include the **Needs: Author Feedback** label.
+This label indicates your issue needs more detail. New issues contain a template with sections you should fill out. Each of these sections also contains some blockquoted sections with guidelines. If you didn't complete these sections, we'll classify your issue with this tag & include the **Needs: Author Feedback** label.
 
 Before we can look at your issue, you need to finish submitting it. For more guidance, see the page [How to create a good issue](How-to-Create-Good-Issues).
 
 ## type:invalid-not-dev-issue
 
-We recognize the issue may be a real problem, but unfortunately there's not much we can do about it here. This repo is for SharePoint development and SharePoint developer issues. Anything outside that topic will get this label.
+We recognize the issue may be a real problem, but unfortunately, there's not much we can do about it here. This repo is for SharePoint development and SharePoint developer issues. Anything outside that topic will get this label.
 
 All capability question/discussion questions, or topics related to SharePoint administration & end-user topics should be submitted to the [SharePoint TechCommunity](https://techcommunity.microsoft.com/t5/SharePoint/ct-p/SharePoint) forum.
 
