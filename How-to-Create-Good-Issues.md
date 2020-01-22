@@ -2,6 +2,7 @@
 
 - [Create a good title](#create-a-good-title)
 - [Fill out all sections (and remove guidance)](#fill-out-all-sections-and-remove-guidance)
+- [Include context](#include-context)
 - [Use markdown formatting](#use-markdown-formatting)
 - [Use code formatting (inline & blocks)](#use-code-formatting-inline--blocks)
 - [Referencing additional materials](#referencing-additional-materials)
@@ -42,6 +43,17 @@ These sections aren't there to make it hard to create issues. They are there to 
 
 - ignore the sections and post your issue at will
 - leave the "helper" text - it serves no use in the issue other than helping you create a good issue
+
+## Include context
+
+Building off the section [Fill out all sections (and remove guidance)](#fill-out-all-sections-and-remove-guidance), please provide as much context about your issue as possible. We'll almost always ask for context when you submit an issue that's an error or bug report.
+
+Bug reports & generic issues have a section for **Environment details**... please ensure you complete this section by adding / removing what we've provided. We're specificaly interested in:
+
+- **OS**: *e.g. Windows 10, MacOS 10.15.x*
+- **Framework**: *e.g. .NET Framework v3.x, .NET Core v3.x, Node.js v6/v8/v10/v12*
+- **Browser(s)**: *e.g. Chrome v79, Safari v22, FireFox v31, IE v11, Edge, Chromium Edge v79*
+- **Tooling**: *e.g. VS Code, SPFx v1.10.0, Visual Studio 2019*
 
 ## Use markdown formatting
 

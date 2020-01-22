@@ -68,7 +68,7 @@ Issues that have been closed for at least 7 days are locked automatically. We pr
 
 If you believe an issue was locked prematurely/incorrectly, follow the same guidance above for closed issues: create a new issue and reference the locked issue.
 
-## List automation - the SP Dev Docs bot
+## List automation - the "msft-github-bot" bot
 
 There is a special process hooked up to the issue list that automates some tasks for us. This activity is performed by the @msft-github-bot. Some of the things it does:
 
@@ -76,6 +76,16 @@ There is a special process hooked up to the issue list that automates some tasks
 - close issues when they're tagged with certain labels
 - tag issues with certain labels when issues become stale
 - lock issues that have been closed for a period of time
+
+Refer to the following sections for details on some of these automations:
+
+### No response from the original issue author
+
+At times we will ask the original poster (OP) of an issue for additional information on the issue they created. We do this by tagging the issue with the **Needs: Author Feedback** label.
+
+If the OP doesn't respond within seven (7) days, the bot will add a reminder commend and the label **no-recent-activity** label to the issue.
+
+If the OP still doesn't respond in another (7) days, the bot will automatically close the issue.
 
 ## Special actions
 
