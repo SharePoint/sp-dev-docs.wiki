@@ -91,7 +91,9 @@ If the OP still doesn't respond in another (7) days, the bot will automatically 
 
 This section details specific actions taken on the issue list.
 
-### January 2020 - Closed all old & un-tracked issues
+### January 22, 2020 - Closed all old & un-tracked issues
+
+> These changes were discussed in a PnP call on January 23, 2020. [Jump to the 15:28 part of the PnP call recording where it was discussed](https://www.youtube.com/watch?v=JAY58CaCgsY&feature=youtu.be&t=928).
 
 In January 2020, we initiated a cleanup project on our issue list. The motivation was to remove old issues that had no activity for over six months and were not being tracked by the Microsoft SharePoint engineering team.
 
