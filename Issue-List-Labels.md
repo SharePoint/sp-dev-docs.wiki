@@ -46,7 +46,7 @@ Before we can look at your issue, you need to finish submitting it. For more gui
 
 We recognize the issue may be a real problem, but unfortunately, there's not much we can do about it here. This repo is for SharePoint development and SharePoint developer issues. Anything outside that topic will get this label.
 
-All capability question/discussion questions, or topics related to SharePoint administration & end-user topics should be submitted to the [SharePoint TechCommunity](https://techcommunity.microsoft.com/t5/SharePoint/ct-p/SharePoint) forum.
+All capability question/discussion questions, or topics related to SharePoint administration & end-user topics should be reported through the support user interface available in the tenant admin settings. You can also have a discussion and ask questions at the [SharePoint TechCommunity](https://techcommunity.microsoft.com/t5/SharePoint/ct-p/SharePoint) forum.
 
 When we tag an issue with this label, the bot will leave a message explaining this and automatically close it.
 
