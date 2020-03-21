@@ -48,6 +48,7 @@ What types of things belong on the issue list?
 Equally important to what belongs in the issue list are those things that shouldn't be in the list. This includes the following things:
 
 - Anything not directly related to SharePoint development topics
+- Anything that is a SharePoint product issue
 - Anything feature requests / suggestions (*those go on the [SharePoint Dev Platform UserVoice](https://sharepoint.uservoice.com/forums/329220-sharepoint-dev-platform)*)
 - Anything directly related to another project (*for example, [PnP PowerShell](https://github.com/sharepoint/pnp-powershell/issues) issues should be posted to that project's [issue list](https://github.com/sharepoint/pnp-powershell/issues)*)
   - *When possible, we'll transfer issues from this repo's issue list to the correct repo. However, we can only do this for repos in the same SharePoint Github organization.*
