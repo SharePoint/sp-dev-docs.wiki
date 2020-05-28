@@ -77,6 +77,12 @@ Since the 1.0 release of SPFx, we have added a bunch of Fabric CSS to the page. 
 
 If your solution still needs the pre-1.8.0 behavior, add `”loadLegacyFabricCss”: true` to your component manifest.  If your styles are not working correctly after upgrading to 1.8.0, you might need to switch this setting.
 
+Alternatively, your solution can import the Fabric.css stylesheet like so:
+
+```tsx
+import 'office-ui-fabric-react/dist/css/fabric.css';
+```
+
 ## Web part variant theming in SharePoint modern pages
 
 SharePoint modern pages recently released a feature to have section background colors.  Web parts can update their theming to reflect the background color the web part is rendering over.  Setting the `supportsThemeVariants` property in the web part manifest to `true` will disable the default behavior of always rendering a white background.  Web parts can then use the SPFx `ThemeProvider` to be notified of background color changes.
