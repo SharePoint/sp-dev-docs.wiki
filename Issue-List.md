@@ -61,7 +61,7 @@ Like most public repos on GitHub, we consider **closed** issues as a completed c
 
 Closed issues are not monitored for future comments. If you believe an issue was closed prematurely/incorrectly, please don't leave a comment on it... no one managing the list will see it.
 
-Instead, create a new issue and reference the old issue using GitHub's automatic linking feature. Simply reference an issue with the `#` prefix (for example, issue 0000 would be `#0000`). This will also create a backlink from the the target issue to your new issue.
+Instead, create a new issue and reference the old issue using GitHub's automatic linking feature. Simply reference an issue with the `#` prefix (for example, issue 0000 would be `#0000`). This will also create a backlink from the target issue to your new issue.
 
 ## Our approach to locked issues
 
@@ -84,7 +84,7 @@ Refer to the following sections for details on some of these automations:
 
 At times we will ask the original poster (OP) of an issue for additional information on the issue they created. We do this by tagging the issue with the **Needs: Author Feedback** label.
 
-If the OP doesn't respond within seven (7) days, the bot will add a reminder commend and the label **no-recent-activity** label to the issue.
+If the OP doesn't respond within seven (7) days, the bot will add a reminder comment and the label **no-recent-activity** label to the issue.
 
 If the OP still doesn't respond in another (7) days, the bot will automatically close the issue.
 
