@@ -125,12 +125,12 @@ If you include the code language identifier, GitHub will apply syntax formatting
 
   Language   | Language identifier
 ------------ | --------------------
-C#           | `cs` / `csharp`
-Command line | `shell`
+C#           | `csharp`
+Command line | `console`
 HTTP         | `http`
-JavaScript   | `js` / `javascript`
+JavaScript   | `javascript`
 JSON         | `json`
-TypeScript   | `ts` / `typescript`
+TypeScript   | `typescript`
 XML          | `xml`
 
 ## Referencing additional materials
