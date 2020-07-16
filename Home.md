@@ -6,7 +6,7 @@ Please check the latest documentation around SharePoint Framework from docs.micr
 
 * [SharePoint Framework Documentation](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview)
 
-If you find issues or have new ideas and suggestions for SharePoint Framework, make sure you submit them [here](https://github.com/SharePoint/sp-dev-docs/issues). We’ll also be monitoring [#spfx](http://sharepoint.stackexchange.com/tags/spfx/), [#spfx-webparts](http://sharepoint.stackexchange.com/tags/spfx-webparts/), and [#spfx-tooling](http://sharepoint.stackexchange.com/tags/spfx-tooling/) at [SharePoint StackExchange](http://sharepoint.stackexchange.com/) as well.
+If you find issues or have new ideas and suggestions for SharePoint Framework, make sure you submit them [here](https://github.com/SharePoint/sp-dev-docs/issues).
    
 ## Get Started 
 
@@ -27,10 +27,10 @@ Join on bi-weekly **SharePoint Framework Special Interest Group community calls*
 
 ## Updates & Feedback
 
-To keep track of improvements to the Office 365 Framework, please take a look at:
+To keep track of improvements to the SharePoint Framework, please take a look at:
 
-* [@SharePoint](https://twitter.com/sharepoint) and [@OfficeDev](https://twitter.com/officedev) on Twitter
-* [Office Developer Blog](http://dev.office.com/blogs)
+* [@SharePoint](https://twitter.com/sharepoint) and [@Microsoft365Dev](https://twitter.com/microsoft365dev) on Twitter
+* [Microsoft 365 Developer Blog](https://aka.ms/m365pnp-blog)
 
 Provide Feedback:
 
@@ -40,6 +40,7 @@ Provide Feedback:
 
 ## Release notes
 
+* [1.11 Release notes](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/release-1.11.0) - 16th of July 2020
 * [1.10 Release notes](SharePoint-Framework-v1.10-release-notes) - 7th of January 2020
 * [1.9.1 Release notes](SharePoint-Framework-v1.9.1-release-notes) - 14th of August 2019
 * [1.8 Release notes](SharePoint-Framework-v1.8-release-notes) - 8th of March 2019
@@ -53,4 +54,4 @@ Provide Feedback:
 
 ## Have Fun
 
-We look forward to seeing what you build! Please tweet us at [@OfficeDev](https://twitter.com/officedev) or [@SharePoint](https://twitter.com/sharepoint) with the #SPFx tag!
+We look forward to seeing what you build! Please tweet us at [@Microsoft365dev](https://twitter.com/microsoft365dev) or [@SharePoint](https://twitter.com/sharepoint) with the #SPFx tag!
