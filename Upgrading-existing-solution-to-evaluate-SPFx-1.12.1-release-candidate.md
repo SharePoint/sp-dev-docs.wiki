@@ -1,7 +1,5 @@
 # Notes on evaluating SPFx 1.12.1 release candidate
 
-**Important:** SPFx 1.12.1 RC is still pending NPMJS publish (4/8/21).
-
 ## Upgrading an existing solution to evaluate SPFx 1.12.1 RC
 
 1. Modify the solution's SPFx package versions in package.json to latest `1.12.1-rc.x` e.g. `1.12.1-rc.0`.
