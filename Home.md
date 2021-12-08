@@ -1,6 +1,6 @@
 # Welcome to the SharePoint Framework!
 
-* [Here is a link to the latest information around spfx](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/roadmap)
+* [Here is a link to the latest information around SPFx](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/roadmap)
 
 The SharePoint Framework (SPFx) is a page and extension model that enables client-side development for building SharePoint experiences. It facilitates easy integration with the SharePoint data and provides support for open source tooling development.
 
