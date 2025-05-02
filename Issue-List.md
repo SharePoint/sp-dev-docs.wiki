@@ -63,6 +63,8 @@ Closed issues are not monitored for future comments. If you believe an issue was
 
 Instead, create a new issue and reference the old issue using GitHub's automatic linking feature. Simply reference an issue with the `#` prefix (for example, issue 0000 would be `#0000`). This will also create a backlink from the target issue to your new issue.
 
+We also frequently close issues which have been opened more than 1 year before, without active movement or updates from engineering.
+
 ## Our approach to locked issues
 
 Issues that have been closed for at least 7 days are locked automatically. We primarily lock issues to prevent people from adding comments that generally won't be seen by anyone.
